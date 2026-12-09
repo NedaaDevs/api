@@ -29,6 +29,17 @@ describe("stats snapshot payload", () => {
 		expect(payload.countingSince).toBeNull();
 	});
 
+	test("carries the counters and the catalogue, no request data", () => {
+		expect(Object.keys(buildPayload()).sort()).toEqual([
+			"catalog",
+			"countingSince",
+			"editionDownloads",
+			"generatedAt",
+			"recitations",
+			"schemaVersion",
+		]);
+	});
+
 	test("lists every published recitation, zero-filled", () => {
 		const { recitations } = buildPayload();
 

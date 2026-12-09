@@ -4,7 +4,6 @@ import { audio } from "@/modules/quran/quran.audio";
 import {
 	COUNTER_PERIODS,
 	type CounterPeriod,
-	type Period,
 	StatsService,
 } from "@/modules/stats/stats.service";
 
@@ -14,7 +13,6 @@ const SNAPSHOT_KEY = "stats.json";
 // Bump when a field is removed or changes meaning, so a reader can refuse a
 // shape it doesn't know instead of printing the wrong number.
 const SCHEMA_VERSION = 2;
-const PERIODS = ["24h", "7d", "30d"] satisfies Period[];
 
 // Published only — the page must not advertise staged recitations users can't
 // see in the app yet.
@@ -68,23 +66,11 @@ const buildCatalog = () => {
 	};
 };
 
+// The public file carries the two opt-in counters and the catalogue, nothing
+// else. Request totals, latency and probe counts stay behind the admin routes:
+// most logged requests are health pings and scanners, so those numbers don't
+// describe app use, and the module names are route segments.
 export const buildPayload = () => {
-	const periods = {} as Record<
-		Period,
-		{ requests: number; availabilityPct: number; p50Ms: number; p95Ms: number }
-	>;
-	for (const period of PERIODS) {
-		const summary = StatsService.getSummary(period);
-		periods[period] = {
-			requests: summary.totalRequests,
-			// serverErrorRate is 0 (not NaN) when totalRequests is 0, so this
-			// naturally lands on 100 with zero traffic.
-			availabilityPct: Number((100 * (1 - summary.serverErrorRate)).toFixed(3)),
-			p50Ms: summary.p50Ms,
-			p95Ms: summary.p95Ms,
-		};
-	}
-
 	// Lifetime ("all" — durable per-id counters, unaffected by the 90-day
 	// raw-row sweep) ranks each list; every entry also carries every other
 	// counter window (day/week/month/year) as a trend signal.
@@ -132,22 +118,13 @@ export const buildPayload = () => {
 		.sort((a, b) => b[1].all - a[1].all)
 		.map(([version, downloads]) => ({ version, downloads }));
 
-	const monthly = StatsService.getSummary("30d");
-
 	return {
 		schemaVersion: SCHEMA_VERSION,
 		generatedAt: new Date().toISOString(),
 		countingSince: StatsService.getCountingSince(),
-		periods,
-		lifetimeRequests: StatsService.getLifetimeRequests(),
 		catalog: buildCatalog(),
 		recitations,
 		editionDownloads,
-		// Counts only — no latency/error data goes public.
-		requestsByModule: Object.fromEntries(
-			monthly.modules.map((m) => [m.module, m.count]),
-		),
-		intrusionAttempts: monthly.intrusionAttempts,
 	};
 };
 
