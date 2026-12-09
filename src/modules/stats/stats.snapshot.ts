@@ -11,6 +11,9 @@ import {
 const FIRST_RUN_DELAY_MS = 30_000;
 const RUN_INTERVAL_MS = 3_600_000;
 const SNAPSHOT_KEY = "stats.json";
+// Bump when a field is removed or changes meaning, so a reader can refuse a
+// shape it doesn't know instead of printing the wrong number.
+const SCHEMA_VERSION = 2;
 const PERIODS = ["24h", "7d", "30d"] satisfies Period[];
 
 // Published only — the page must not advertise staged recitations users can't
@@ -21,14 +24,20 @@ const PUBLISHED_IDS = new Set(
 	),
 );
 
-// Display names for the public top list. Consumers get localised names rather
+// Display names for the public list. Consumers get localised names rather
 // than having to reverse-engineer them from the slug — the names live here, so
-// this is where they should be resolved.
+// this is where they should be resolved. `granularity` is what tells apart two
+// recitations of one reciter in one style (per-ayah vs per-surah audio).
 const RECITATION_META = new Map(
 	audio.reciters.flatMap((r) =>
 		r.recitations.map((rec) => [
 			rec.id,
-			{ nameEn: r.nameEnglish, nameAr: r.nameArabic, style: rec.style },
+			{
+				nameEn: r.nameEnglish,
+				nameAr: r.nameArabic,
+				style: rec.style,
+				granularity: rec.granularity,
+			},
 		]),
 	),
 );
@@ -59,7 +68,7 @@ const buildCatalog = () => {
 	};
 };
 
-const buildPayload = () => {
+export const buildPayload = () => {
 	const periods = {} as Record<
 		Period,
 		{ requests: number; availabilityPct: number; p50Ms: number; p95Ms: number }
@@ -87,7 +96,8 @@ const buildPayload = () => {
 		all: 0,
 	};
 
-	// Published-only, top 5.
+	// Every published recitation, 0-filled — a top-N cut would hide the ones
+	// nobody plays, which is the half of the picture that decides what to add.
 	const playWindows = new Map<string, Record<CounterPeriod, number>>();
 	for (const period of COUNTER_PERIODS) {
 		for (const { recitationId, plays } of StatsService.getRecitationPlays(
@@ -98,21 +108,12 @@ const buildPayload = () => {
 			playWindows.set(recitationId, windows);
 		}
 	}
-	const topRecitations = [...playWindows.entries()]
-		.filter(([recitationId, w]) => w.all > 0 && PUBLISHED_IDS.has(recitationId))
-		.sort((a, b) => b[1].all - a[1].all)
-		.slice(0, 5)
-		.map(([recitationId, plays]) => {
+	const recitations = [...playWindows.entries()]
+		.filter(([recitationId]) => PUBLISHED_IDS.has(recitationId))
+		.sort((a, b) => b[1].all - a[1].all || a[0].localeCompare(b[0]))
+		.flatMap(([recitationId, plays]) => {
 			const meta = RECITATION_META.get(recitationId);
-			return {
-				recitationId,
-				// Falling back to the slug keeps the field present even for an id
-				// that outlives its catalogue entry.
-				nameEn: meta?.nameEn ?? recitationId,
-				nameAr: meta?.nameAr ?? recitationId,
-				style: meta?.style ?? "",
-				plays,
-			};
+			return meta ? [{ recitationId, ...meta, plays }] : [];
 		});
 
 	// All editions 0-filled (via the "all" window) — the edition set is tiny
@@ -134,11 +135,13 @@ const buildPayload = () => {
 	const monthly = StatsService.getSummary("30d");
 
 	return {
+		schemaVersion: SCHEMA_VERSION,
 		generatedAt: new Date().toISOString(),
+		countingSince: StatsService.getCountingSince(),
 		periods,
 		lifetimeRequests: StatsService.getLifetimeRequests(),
 		catalog: buildCatalog(),
-		topRecitations,
+		recitations,
 		editionDownloads,
 		// Counts only — no latency/error data goes public.
 		requestsByModule: Object.fromEntries(

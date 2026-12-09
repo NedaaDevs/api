@@ -447,6 +447,20 @@ export abstract class StatsService {
 		);
 	}
 
+	// First UTC day either counter recorded anything, so a reader can tell a
+	// lifetime total from "since last month". Null before the first event.
+	static getCountingSince(): string | null {
+		StatsService.flush();
+
+		return (
+			StatsService.db
+				.query<{ day: string | null }, []>(
+					"SELECT MIN(day) as day FROM stats_daily WHERE key LIKE 'plays:%' OR key LIKE 'downloads:%'",
+				)
+				.get()?.day ?? null
+		);
+	}
+
 	static getSummary(period: Period) {
 		StatsService.flush();
 
