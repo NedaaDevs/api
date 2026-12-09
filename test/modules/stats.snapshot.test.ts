@@ -1,5 +1,7 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
+import { Value } from "@sinclair/typebox/value";
 import { audio } from "@/modules/quran/quran.audio";
+import { StatsSnapshotSchema } from "@/modules/stats/stats.schemas";
 import { StatsService } from "@/modules/stats/stats.service";
 import { buildPayload } from "@/modules/stats/stats.snapshot";
 
@@ -29,15 +31,13 @@ describe("stats snapshot payload", () => {
 		expect(payload.countingSince).toBeNull();
 	});
 
-	test("carries the counters and the catalogue, no request data", () => {
-		expect(Object.keys(buildPayload()).sort()).toEqual([
-			"catalog",
-			"countingSince",
-			"editionDownloads",
-			"generatedAt",
-			"recitations",
-			"schemaVersion",
-		]);
+	test("matches the published schema, which admits no request data", () => {
+		const payload = buildPayload();
+
+		expect([...Value.Errors(StatsSnapshotSchema, payload)]).toEqual([]);
+		expect(
+			Value.Check(StatsSnapshotSchema, { ...payload, lifetimeRequests: 1 }),
+		).toBe(false);
 	});
 
 	test("lists every published recitation, zero-filled", () => {
@@ -86,7 +86,9 @@ describe("stats snapshot payload", () => {
 
 	test("reports the first day a counter recorded anything", () => {
 		const today = new Date().toISOString().slice(0, 10);
+		const payload = buildPayload();
 
-		expect(buildPayload().countingSince).toBe(today);
+		expect(payload.countingSince).toBe(today);
+		expect(Value.Check(StatsSnapshotSchema, payload)).toBe(true);
 	});
 });

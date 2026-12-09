@@ -95,7 +95,58 @@ export const StatsRequestsResponse = t.Object({
 	),
 });
 
+const CounterWindows = t.Object(
+	{
+		day: t.Number(),
+		week: t.Number(),
+		month: t.Number(),
+		year: t.Number(),
+		all: t.Number(),
+	},
+	{ additionalProperties: false },
+);
+
+// The public file, not a route response: the snapshot job writes it to object
+// storage. Closed objects on purpose — a field has to be added here before it
+// can be published, so request or latency data can't ride along by accident.
+export const StatsSnapshotSchema = t.Object(
+	{
+		schemaVersion: t.Literal(2),
+		generatedAt: t.String({ format: "date-time" }),
+		countingSince: t.Nullable(t.String({ format: "date" })),
+		catalog: t.Object(
+			{
+				reciters: t.Number(),
+				recitations: t.Number(),
+				audioGB: t.Number(),
+			},
+			{ additionalProperties: false },
+		),
+		recitations: t.Array(
+			t.Object(
+				{
+					recitationId: t.String(),
+					nameEn: t.String(),
+					nameAr: t.String(),
+					style: t.String(),
+					granularity: t.Union([t.Literal("ayah"), t.Literal("surah")]),
+					plays: CounterWindows,
+				},
+				{ additionalProperties: false },
+			),
+		),
+		editionDownloads: t.Array(
+			t.Object(
+				{ version: t.String(), downloads: CounterWindows },
+				{ additionalProperties: false },
+			),
+		),
+	},
+	{ additionalProperties: false },
+);
+
 export type StatsSummary = Static<typeof StatsSummaryResponse>;
 export type StatsRecitations = Static<typeof StatsRecitationsResponse>;
 export type StatsQuranDownloads = Static<typeof StatsQuranDownloadsResponse>;
 export type StatsRequests = Static<typeof StatsRequestsResponse>;
+export type StatsSnapshot = Static<typeof StatsSnapshotSchema>;

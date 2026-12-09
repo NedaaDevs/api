@@ -1,6 +1,7 @@
 import { S3Client } from "bun";
 import { env } from "@/config/env";
 import { audio } from "@/modules/quran/quran.audio";
+import type { StatsSnapshot } from "@/modules/stats/stats.schemas";
 import {
 	COUNTER_PERIODS,
 	type CounterPeriod,
@@ -10,9 +11,6 @@ import {
 const FIRST_RUN_DELAY_MS = 30_000;
 const RUN_INTERVAL_MS = 3_600_000;
 const SNAPSHOT_KEY = "stats.json";
-// Bump when a field is removed or changes meaning, so a reader can refuse a
-// shape it doesn't know instead of printing the wrong number.
-const SCHEMA_VERSION = 2;
 
 // Published only — the page must not advertise staged recitations users can't
 // see in the app yet.
@@ -70,7 +68,7 @@ const buildCatalog = () => {
 // else. Request totals, latency and probe counts stay behind the admin routes:
 // most logged requests are health pings and scanners, so those numbers don't
 // describe app use, and the module names are route segments.
-export const buildPayload = () => {
+export const buildPayload = (): StatsSnapshot => {
 	// Lifetime ("all" — durable per-id counters, unaffected by the 90-day
 	// raw-row sweep) ranks each list; every entry also carries every other
 	// counter window (day/week/month/year) as a trend signal.
@@ -119,7 +117,9 @@ export const buildPayload = () => {
 		.map(([version, downloads]) => ({ version, downloads }));
 
 	return {
-		schemaVersion: SCHEMA_VERSION,
+		// Bump with the schema when a field is removed or changes meaning, so a
+		// reader can refuse a shape it doesn't know.
+		schemaVersion: 2,
 		generatedAt: new Date().toISOString(),
 		countingSince: StatsService.getCountingSince(),
 		catalog: buildCatalog(),
