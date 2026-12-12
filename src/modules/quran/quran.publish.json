@@ -47,7 +47,7 @@
 				],
 				"timings": {
 					"bytes": 1235296,
-					"url": "audio/abdul-basit-abdul-samad-murattal/timings-1.0.0.json",
+					"url": "timings/abdul-basit-abdul-samad/murattal/hafs/timings-1.0.0.json",
 					"version": "1.0.0"
 				}
 			},
@@ -138,7 +138,7 @@
 				],
 				"timings": {
 					"bytes": 1209076,
-					"url": "audio/abdur-rahman-as-sudais-recitation/timings-1.0.0.json",
+					"url": "timings/abdur-rahman-as-sudais/murattal/hafs/quran-com/timings-1.0.0.json",
 					"version": "1.0.0"
 				}
 			},
@@ -165,7 +165,7 @@
 				],
 				"timings": {
 					"bytes": 1220462,
-					"url": "audio/abu-bakr-al-shatri-murattal-hafs-952/timings-1.0.0.json",
+					"url": "timings/abu-bakr-al-shatri/murattal/hafs/timings-1.0.0.json",
 					"version": "1.0.0"
 				}
 			},
@@ -278,7 +278,7 @@
 				],
 				"timings": {
 					"bytes": 1219947,
-					"url": "audio/khalifa-al-tunaiji-murattal/timings-1.0.0.json",
+					"url": "timings/khalifa-al-tunaiji/murattal/hafs/timings-1.0.0.json",
 					"version": "1.0.0"
 				}
 			},
@@ -349,7 +349,7 @@
 				],
 				"timings": {
 					"bytes": 1228473,
-					"url": "audio/minshawi-murattal/timings-1.0.0.json",
+					"url": "timings/minshawi/murattal/hafs/ayah/timings-1.0.0.json",
 					"version": "1.0.0"
 				}
 			},
@@ -460,7 +460,7 @@
 				],
 				"timings": {
 					"bytes": 1217092,
-					"url": "audio/saad-al-ghamdi-murattal/timings-1.0.0.json",
+					"url": "timings/saad-al-ghamdi/murattal/hafs/timings-1.0.0.json",
 					"version": "1.0.0"
 				}
 			},
@@ -508,7 +508,7 @@
 					385359, 260806, 306363, 135419, 253701, 330188
 				],
 				"timings": {
-					"url": "audio/maher-al-mu-aiqly-murattal-hafs-948/timings-1.0.0.json",
+					"url": "timings/maher-al-muaiqly/murattal/hafs/timings-1.0.0.json",
 					"version": "1.0.0",
 					"bytes": 1206346
 				}
@@ -574,7 +574,7 @@
 		"bytes": 3149994,
 		"schema": 2,
 		"sha256": "2efe8a20df785ea0a9a161fea6e15fb6883242b9ac68e41ebb3ba25ce24d95c9",
-		"url": "content/quran-2026-06-16.zip",
+		"url": "db/quran-2026-06-16.zip",
 		"version": "2026-06-16"
 	},
 	"editions": {

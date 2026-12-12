@@ -115,7 +115,7 @@ const AudioTimingsSchema = t.Object({
 // A reciter's complete audio set in one style. `granularity` "ayah" = per-ayah
 // files (reader + listen); "surah" = one gapless file per surah (listen-only).
 const RecitationSchema = t.Object({
-	id: t.String(), // recitation slug; also the R2 folder (e.g. "minshawi-murattal")
+	id: t.String(), // recitation slug; keys downloads and play stats
 	style: t.String(), // "Murattal" | "Mujawwad" | "Tajweed" | ...
 	riwayah: t.String(), // "hafs" | ...
 	granularity: t.Union([t.Literal("ayah"), t.Literal("surah")]),

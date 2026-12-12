@@ -185,7 +185,7 @@ describe("GET /v3/quran/manifest", () => {
 					content: {
 						version: "2026-06-16",
 						schema: 2,
-						url: "content/quran-2026-06-16.zip",
+						url: "db/quran-2026-06-16.zip",
 						bytes: 4096,
 						sha256: "abc123",
 					},
@@ -195,7 +195,7 @@ describe("GET /v3/quran/manifest", () => {
 		const res = await probe.handle(new Request("http://localhost/m"));
 		expect(res.status).toBe(200);
 		const body = await res.json();
-		expect(body.content.url).toBe("content/quran-2026-06-16.zip");
+		expect(body.content.url).toBe("db/quran-2026-06-16.zip");
 		expect(body.content.schema).toBe(2);
 		expect(body.content.sha256).toBe("abc123");
 	});

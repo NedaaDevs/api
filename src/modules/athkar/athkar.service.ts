@@ -39,7 +39,7 @@ const manifestCache = new CacheService<ReciterManifest>({
 	ttl: CACHE_TTL.ATHKAR_MANIFEST,
 });
 
-const recitersBase = `${env.CDN_URL}/reciters`;
+const recitersBase = `${env.CDN_URL}/athkar/audio`;
 
 const CATALOG: ReciterCatalog = {
 	version: 1,
