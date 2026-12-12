@@ -5,6 +5,7 @@ import publishData from "@/modules/quran/quran.publish.json";
 import type {
 	QuranContent,
 	QuranEdition,
+	QuranEngine,
 	QuranManifest,
 	QuranOrnaments,
 } from "./quran.schemas";
@@ -19,6 +20,7 @@ const publish = publishData as {
 	editions: Record<string, EditionPublish>;
 	ornaments: QuranOrnaments;
 	content?: QuranContent;
+	engine?: QuranEngine;
 };
 
 // Merge identity with generated publish data. Editions without publish data yet
@@ -35,6 +37,7 @@ const MANIFEST: QuranManifest = {
 	ornaments: publish.ornaments,
 	// Omitted entirely until quran.publish.json carries a content block.
 	...(publish.content && { content: publish.content }),
+	...(publish.engine && { engine: publish.engine }),
 	audio,
 };
 

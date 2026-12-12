@@ -103,6 +103,22 @@ const ContentSchema = t.Object({
 	sha256: t.String(),
 });
 
+// Engine page data: one zip of per-page files, checked file by file after unzip.
+const EngineFileSchema = t.Object({
+	name: t.String(), // path inside the install folder
+	bytes: t.Integer({ minimum: 0 }),
+	sha256: t.String(),
+});
+const EngineSchema = t.Object({
+	dataVersion: t.String(), // install folder name; a new value is a new download
+	pages: t.Object({
+		url: t.String(), // relative to manifest.baseUrl
+		bytes: t.Integer({ minimum: 1 }),
+		sha256: t.String(),
+		files: t.Array(EngineFileSchema, { minItems: 1 }),
+	}),
+});
+
 // Per-word timing artifact (QUL segments) for read-along word highlighting.
 // Ayah-granular recitations only — a gapless surah file has no per-ayah offsets
 // to anchor per-word segments against.
@@ -156,6 +172,8 @@ export const QuranManifestResponse = t.Object({
 	ornaments: OrnamentsSchema,
 	// Shared Quran content DB; absent until the content layer has been uploaded.
 	content: t.Optional(ContentSchema),
+	// Engine page data; absent until a data set is uploaded.
+	engine: t.Optional(EngineSchema),
 	// Recitation audio; absent until at least one reciter is defined.
 	audio: t.Optional(AudioSchema),
 });
@@ -169,6 +187,7 @@ export type QuranPreview = Static<typeof PreviewSchema>;
 export type QuranOrnaments = Static<typeof OrnamentsSchema>;
 export type QuranOrnamentOption = Static<typeof OrnamentOptionSchema>;
 export type QuranContent = Static<typeof ContentSchema>;
+export type QuranEngine = Static<typeof EngineSchema>;
 export type QuranAudio = Static<typeof AudioSchema>;
 export type QuranAudioReciter = Static<typeof AudioReciterSchema>;
 export type QuranRecitation = Static<typeof RecitationSchema>;

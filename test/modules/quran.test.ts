@@ -88,6 +88,22 @@ describe("GET /v3/quran/manifest", () => {
 		}
 	});
 
+	test("engine block passes the app's checks", async () => {
+		const { body } = await getManifest();
+		const { dataVersion, pages } = body.engine;
+		expect(dataVersion).toMatch(/^(?!.*\.\.)[A-Za-z0-9][\w.-]*$/);
+		expect(pages.url).toStartWith(`engine/${dataVersion}/`);
+		expect(pages.sha256).toMatch(/^[0-9a-f]{64}$/);
+		expect(pages.files.length).toBeGreaterThan(0);
+		const names = new Set<string>();
+		for (const f of pages.files) {
+			expect(f.name).toMatch(/^(?!.*\.\.)[\w.-]+(?:\/[\w.-]+)*$/);
+			expect(f.sha256).toMatch(/^[0-9a-f]{64}$/);
+			names.add(f.name);
+		}
+		expect(names.size).toBe(pages.files.length);
+	});
+
 	test("every edition has previews for the fixed page set", async () => {
 		const { body } = await getManifest();
 		for (const e of body.editions) {
