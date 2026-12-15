@@ -126,6 +126,8 @@ const AudioTimingsSchema = t.Object({
 	url: t.String(), // relative to manifest.baseUrl
 	version: t.String(),
 	bytes: t.Integer({ minimum: 0 }),
+	// "word" carries per-word times; "ayah" carries only each ayah's start and end.
+	level: t.Union([t.Literal("word"), t.Literal("ayah")]),
 });
 
 // A reciter's complete audio set in one style. `granularity` "ayah" = per-ayah

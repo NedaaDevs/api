@@ -11,7 +11,7 @@ type RecitationPublish = {
 	bytesApprox?: number;
 	ayahCount?: number;
 	surahBytes?: number[];
-	timings?: { url: string; version: string; bytes: number };
+	timings?: QuranRecitation["timings"];
 };
 const publish = publishData as {
 	audio?: { recitations?: Record<string, RecitationPublish> };

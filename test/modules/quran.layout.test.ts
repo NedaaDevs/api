@@ -28,6 +28,12 @@ describe("CDN layout", () => {
 		}
 	});
 
+	test("every published timings file states its level", () => {
+		for (const { rec } of recordings) {
+			if (rec.timings) expect(["word", "ayah"]).toContain(rec.timings.level);
+		}
+	});
+
 	test("the content database is published under db/", () => {
 		expect(publishData.content.url).toStartWith("db/");
 	});
