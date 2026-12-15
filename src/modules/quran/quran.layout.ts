@@ -4,8 +4,8 @@
 const RECORDING_SOURCE: Readonly<Record<string, string>> = {
 	"minshawi-murattal": "ayah",
 	"muhammad-siddiq-al-minshawy-murattal": "surah",
-	"abdul-rahman-al-sudais-murattal-hafs-951": "tarteel",
-	"abdur-rahman-as-sudais-recitation": "quran-com",
+	"abdul-rahman-al-sudais-murattal-hafs-951": "1",
+	"abdur-rahman-as-sudais-recitation": "2",
 };
 
 type RecordingKey = { id: string; style: string; riwayah: string };

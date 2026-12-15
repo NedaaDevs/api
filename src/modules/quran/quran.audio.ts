@@ -12,6 +12,8 @@ type RecitationPublish = {
 	ayahCount?: number;
 	surahBytes?: number[];
 	timings?: QuranRecitation["timings"];
+	// Uploaded but not served until tested; moves to `timings` to go live.
+	stagedTimings?: QuranRecitation["timings"];
 };
 const publish = publishData as {
 	audio?: { recitations?: Record<string, RecitationPublish> };
@@ -79,6 +81,15 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				fileFormat: "mp3",
 				ayahCount: 6236,
 				published: true,
+			},
+			{
+				id: "mahmoud-husary-muallim",
+				style: "Muallim",
+				riwayah: "hafs",
+				granularity: "ayah",
+				fileFormat: "mp3",
+				ayahCount: 6236,
+				published: false,
 			},
 		],
 	},
