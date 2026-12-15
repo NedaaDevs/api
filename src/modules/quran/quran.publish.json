@@ -805,9 +805,9 @@
 	"engine": {
 		"dataVersion": "v0.7.0",
 		"pages": {
-			"url": "engine/v0.7.0/engine-pages-v0.7.0.zip",
-			"bytes": 44952250,
-			"sha256": "5cbd0bf5c27d46abbbecaaef111a95f6fdb92ed388a8167a3db3405e43bf2068",
+			"url": "engine/v0.7.0/pages.zip",
+			"bytes": 50539914,
+			"sha256": "d13d95347fd90f75c39393b523feaacdc8a11d70ff6cb6c88187c1009bae8976",
 			"files": [
 				{
 					"name": "001.qvp",
@@ -6873,6 +6873,6046 @@
 					"name": "VERSION.json",
 					"bytes": 174792,
 					"sha256": "3c15632c4fa62f7f8d480fa9f3dacdc213e900727c3f0aa08187d83a3fbc2748"
+				},
+				{
+					"name": "001.qvl",
+					"bytes": 3690,
+					"sha256": "718c66b8d883070c5313ccd198fdf3b0c750d591a081f9c70ad9d6e365131f4c"
+				},
+				{
+					"name": "001.tajweed.json",
+					"bytes": 1958,
+					"sha256": "59932c500292eb2386ebd3a6183dacc713312ee7a023c926705363ff421d97e8"
+				},
+				{
+					"name": "002.qvl",
+					"bytes": 3988,
+					"sha256": "d4a59af0936e1134467738b602f7313222619d571f247fe7bccf4c5622497a21"
+				},
+				{
+					"name": "002.tajweed.json",
+					"bytes": 2280,
+					"sha256": "ea2e5a253ac8861ef9aad1ae8c4273a6ec819a66724c86ee463acb432f60d55a"
+				},
+				{
+					"name": "003.qvl",
+					"bytes": 12993,
+					"sha256": "655992363f93f2ded7ac58dd7401cbc7489073e0d5f3ea15d4b5a68011abf973"
+				},
+				{
+					"name": "003.tajweed.json",
+					"bytes": 6950,
+					"sha256": "1742c557d20046f176bb4dff85ce9f8c48de23f2c184d339fd526e4743e2f4a2"
+				},
+				{
+					"name": "004.qvl",
+					"bytes": 13745,
+					"sha256": "b09c9c3479bd4358fc2e14efdd69146c45cde6bcac907dfdb4cd3fd0bdbc72cf"
+				},
+				{
+					"name": "004.tajweed.json",
+					"bytes": 9404,
+					"sha256": "fc88dc7d3ba048a9c907c4cb0955a8974a28353b4e51d0fe8b2baf898cc58645"
+				},
+				{
+					"name": "005.qvl",
+					"bytes": 12333,
+					"sha256": "df61ad3ad675eb296821273cc97b22ab4e3c9041bb09e6ed9ab29b4e8baeef64"
+				},
+				{
+					"name": "005.tajweed.json",
+					"bytes": 8054,
+					"sha256": "090b19874254c6b2cd35d29fbf5dd8a4a2c9ae51339efad865a64e14df393add"
+				},
+				{
+					"name": "006.qvl",
+					"bytes": 14868,
+					"sha256": "1edb7817a3bab2fbcc543182cfb033255fa2ff802e21833b211f23bdb1436764"
+				},
+				{
+					"name": "006.tajweed.json",
+					"bytes": 7939,
+					"sha256": "d9852ca2c5461c03255d5c61e302437900c4ec425737985bfc589078314699e9"
+				},
+				{
+					"name": "007.qvl",
+					"bytes": 15061,
+					"sha256": "65ed1a8f0a6e507d54d9506731256d2c48434b86eb193a453c4e7bf97783e75a"
+				},
+				{
+					"name": "007.tajweed.json",
+					"bytes": 8212,
+					"sha256": "ab98d5f19fc82b5e9a66c69b9ea2458a6941f0c5120727805e35053a9edc00ad"
+				},
+				{
+					"name": "008.qvl",
+					"bytes": 14323,
+					"sha256": "7df572205333b8b367c8ff971ab083b09c37051e9a69eeda49f0a1412df5a7a2"
+				},
+				{
+					"name": "008.tajweed.json",
+					"bytes": 7050,
+					"sha256": "510bbf9b7b4ed1e844940c27662475fee418a6bf2a873032dfe7fc70f50afa33"
+				},
+				{
+					"name": "009.qvl",
+					"bytes": 13596,
+					"sha256": "84f6b95f2d983ea04f0069271e3e2d8f88aac567bc1c55620f993c48d0d91d08"
+				},
+				{
+					"name": "009.tajweed.json",
+					"bytes": 8351,
+					"sha256": "f92250a77db12c9a340358655848314a57454e06250209484eb449e64b191f37"
+				},
+				{
+					"name": "010.qvl",
+					"bytes": 14039,
+					"sha256": "3d8a6ba07ea778127e5051bd1770072426519955d193667ccd426535e4cf2ee1"
+				},
+				{
+					"name": "010.tajweed.json",
+					"bytes": 8363,
+					"sha256": "6bf551ec1f95270715477a7bae7d99bd3d3e92f1614900cf5636802d02f956a4"
+				},
+				{
+					"name": "011.qvl",
+					"bytes": 15004,
+					"sha256": "0b4f88858cac23b45891af43381f5c9f4671660466b2836b73131dbacc6715e9"
+				},
+				{
+					"name": "011.tajweed.json",
+					"bytes": 7539,
+					"sha256": "4ca94b378b424e3248ef6c6a770ef0add11a9632c500e6c14b12119af74fd5bf"
+				},
+				{
+					"name": "012.qvl",
+					"bytes": 13172,
+					"sha256": "e8f8ec2ef745f4415216a19290c7d64b109ee08ae2c7c4fdc6db81e30a41ed0b"
+				},
+				{
+					"name": "012.tajweed.json",
+					"bytes": 6935,
+					"sha256": "32336960606b3583773f453dd4b4f59788cc174ea5ec5f12986580813d30bc5d"
+				},
+				{
+					"name": "013.qvl",
+					"bytes": 13761,
+					"sha256": "4555d2d3082ab5804303db757de8406ef968fee792cd97b19f718b7a9cd7a314"
+				},
+				{
+					"name": "013.tajweed.json",
+					"bytes": 7165,
+					"sha256": "c99b3e84f96f901d6acd0eab5361b05d1b03f31916da3b595a96ffee0624c504"
+				},
+				{
+					"name": "014.qvl",
+					"bytes": 13490,
+					"sha256": "6010f8f644eeb852c83fbfebefd07b9c049a0ea8f5c1b2b318c77a212aa745a1"
+				},
+				{
+					"name": "014.tajweed.json",
+					"bytes": 7818,
+					"sha256": "5f7e833a4ff9b23bd8c1006d0cb8c88ad2ea47f848ef43b1cfbd99f184bdf629"
+				},
+				{
+					"name": "015.qvl",
+					"bytes": 12980,
+					"sha256": "c7e86c920841a253ee41c5071aebcdbe035b011a5d294d151d2883f21902b4a1"
+				},
+				{
+					"name": "015.tajweed.json",
+					"bytes": 7313,
+					"sha256": "218ffd8557be9e836b253e72913ad228a2c5c36a05a7b6db0ca5c03dc9d4c01c"
+				},
+				{
+					"name": "016.qvl",
+					"bytes": 13100,
+					"sha256": "828b858c9213dd358e43ba8d1a50aed640b9306e3cd2248fe599d2fd9cfde450"
+				},
+				{
+					"name": "016.tajweed.json",
+					"bytes": 6730,
+					"sha256": "40ac31118092d21b53540ae87dc10c96ee1882849f2970637f272ab7d1101774"
+				},
+				{
+					"name": "017.qvl",
+					"bytes": 12848,
+					"sha256": "98403c29160f80664b3ad6861d646eac3ebfde1d64e1c0a7118669caa61a3ccb"
+				},
+				{
+					"name": "017.tajweed.json",
+					"bytes": 7730,
+					"sha256": "13d233eed61438ff365dab88f634f99432f294438949f1d941d5537b11e6a668"
+				},
+				{
+					"name": "018.qvl",
+					"bytes": 13642,
+					"sha256": "908f18620b17e6e9f7a847fdee6a68436079c64ac6ef248ce324524339355de0"
+				},
+				{
+					"name": "018.tajweed.json",
+					"bytes": 8822,
+					"sha256": "7d466cdfaef23be4ec40d7787bfcbe376610da3fd225f4d6b548c9c69fe06d07"
+				},
+				{
+					"name": "019.qvl",
+					"bytes": 15017,
+					"sha256": "97ec059887168f440f8c92c7d86cad050092320fd9441f9b00d98a4cb021b266"
+				},
+				{
+					"name": "019.tajweed.json",
+					"bytes": 10164,
+					"sha256": "e8a272d163188d05e2270e6784d67c951db84baa8f0c60f9cf05ebcc056be15e"
+				},
+				{
+					"name": "020.qvl",
+					"bytes": 14397,
+					"sha256": "f3546174be78a1996980bec918c905ed8587f8ade3198702c099cfac4717c1e8"
+				},
+				{
+					"name": "020.tajweed.json",
+					"bytes": 7871,
+					"sha256": "cc803f5940abeebe5b251ff43b3a3dc3d9246be9ab2ec20464957c0ff53b33af"
+				},
+				{
+					"name": "021.qvl",
+					"bytes": 13603,
+					"sha256": "db907ad7324e2cf0c2b38ac89923ace01158d1f3b26158a3038ea18b153ec630"
+				},
+				{
+					"name": "021.tajweed.json",
+					"bytes": 7406,
+					"sha256": "af1f71cd9ec9880c7e707f254750c192bd5dafbe12087bec624fc1dc777bcd1b"
+				},
+				{
+					"name": "022.qvl",
+					"bytes": 14388,
+					"sha256": "2f29b7dc9451e29b381bc9538eb1dd13638ba1f564554c87529e9657715c2805"
+				},
+				{
+					"name": "022.tajweed.json",
+					"bytes": 9044,
+					"sha256": "97ad3803e4865b5862303b977756a4745101a2a615f377e56bf6803b2e4cb525"
+				},
+				{
+					"name": "023.qvl",
+					"bytes": 13973,
+					"sha256": "5fea81463b9c56b6e7f0979c452b074d268966d5ae4362fed1743c38c4f7b918"
+				},
+				{
+					"name": "023.tajweed.json",
+					"bytes": 7062,
+					"sha256": "67ba686fcceed6ee4421832934255971e59e015699958f68b54325da01f0ea1a"
+				},
+				{
+					"name": "024.qvl",
+					"bytes": 13969,
+					"sha256": "edfea8b1b4b784f9406cf645fd62a02093824b2008bfe36a45abc06f65e1432b"
+				},
+				{
+					"name": "024.tajweed.json",
+					"bytes": 8679,
+					"sha256": "3ae273993c64f18cfe296add1715ba38dde9f38c6a33e4d4f7886815fe4f0fea"
+				},
+				{
+					"name": "025.qvl",
+					"bytes": 13344,
+					"sha256": "e7023cad4df47cfa863bb8c70c964580ad4ee3270f3cfb204537ef56684ef8e3"
+				},
+				{
+					"name": "025.tajweed.json",
+					"bytes": 9286,
+					"sha256": "60fdd4adf4a6f419c7fc6e969b5066ea8aefb16c28871d75051e0e964056441a"
+				},
+				{
+					"name": "026.qvl",
+					"bytes": 13500,
+					"sha256": "983356cf159117d38591a3af182001d194c097f942806084a18283b6ae999cf9"
+				},
+				{
+					"name": "026.tajweed.json",
+					"bytes": 7844,
+					"sha256": "fe07999ae592e5e950350410a8a2640391574cd369763c9fb9f1a8cb69eee8f6"
+				},
+				{
+					"name": "027.qvl",
+					"bytes": 14498,
+					"sha256": "fb439d916fae9f98655de58b2820c042f03e5e9de5605884e4add91ee59e4c6d"
+				},
+				{
+					"name": "027.tajweed.json",
+					"bytes": 8592,
+					"sha256": "1995d5fb6d7b35b8836c145ffcb4b00a84f0351e76e06ba4fb94df32172dadeb"
+				},
+				{
+					"name": "028.qvl",
+					"bytes": 12848,
+					"sha256": "1dc69bc444f6375c0c3625f5f554ba8fbbef28a89427979f66ec6346934e23ce"
+				},
+				{
+					"name": "028.tajweed.json",
+					"bytes": 6649,
+					"sha256": "de0d576cad654ab0ec0b2c96c69e7e6d61844d08c87d9380642664e919661ad1"
+				},
+				{
+					"name": "029.qvl",
+					"bytes": 14065,
+					"sha256": "955df39c6f5dfe71764c4f3202e572f187e190842ca6974cda4a762473082373"
+				},
+				{
+					"name": "029.tajweed.json",
+					"bytes": 8086,
+					"sha256": "02179fc22547f5b33909e28b195e9c3177cbc89d876e969ff48d203f4247d4b0"
+				},
+				{
+					"name": "030.qvl",
+					"bytes": 16862,
+					"sha256": "e250067d1356dba8c321899e953ebdfe3a2f93b0b2f4137b6a15890471ce92a6"
+				},
+				{
+					"name": "030.tajweed.json",
+					"bytes": 9845,
+					"sha256": "47b921c0d79c48d8b38904ee0528ece8e13c58c23e88294862cf40c75226704e"
+				},
+				{
+					"name": "031.qvl",
+					"bytes": 11504,
+					"sha256": "f7c8ad352d651c83d7110f142a46ee9926f1f38d7d2ed9e7ae54db4b92213552"
+				},
+				{
+					"name": "031.tajweed.json",
+					"bytes": 8866,
+					"sha256": "8e9b3642c76318f41b88ea3e15865a0ba5cbba143635fe11545eb47c2e8d68be"
+				},
+				{
+					"name": "032.qvl",
+					"bytes": 12603,
+					"sha256": "ed55c0a981798c47643cf333a12af9b19e2989b8f851392bb0e6f8bc1d995cde"
+				},
+				{
+					"name": "032.tajweed.json",
+					"bytes": 8468,
+					"sha256": "163305ea1cc960845de5f528967f4778dd03843d23b7ada764ac4f5788c53694"
+				},
+				{
+					"name": "033.qvl",
+					"bytes": 15186,
+					"sha256": "c242974ed7c570677576a9dfa4d6e3cce57168eebbe91aeaf8176c666f2a91fe"
+				},
+				{
+					"name": "033.tajweed.json",
+					"bytes": 10333,
+					"sha256": "0bfb5634824d39bd047b1da91153a5d444c8efbcd72d8b3c53fbb10849bae1bd"
+				},
+				{
+					"name": "034.qvl",
+					"bytes": 13578,
+					"sha256": "0477c3585a7805d689a2dfdd6313e5bc06c54e069dd8704dea7092da46399b62"
+				},
+				{
+					"name": "034.tajweed.json",
+					"bytes": 7122,
+					"sha256": "f7e9f5c6157c6d9b331c741da3767ac7e460e43bfc6e22039faadb8bdf1f1a94"
+				},
+				{
+					"name": "035.qvl",
+					"bytes": 14331,
+					"sha256": "058b3d4d7f9a0b0859b4fe96b6b1d848a5b7ab1604c3940b02ec4d38596ad3c2"
+				},
+				{
+					"name": "035.tajweed.json",
+					"bytes": 9221,
+					"sha256": "6397ab06d338dc926e136b3eb644d9e6feb58afd39ae48b9c81d3a9afff9c4f0"
+				},
+				{
+					"name": "036.qvl",
+					"bytes": 15987,
+					"sha256": "7607c07de126dabd4f49f6e9a6b90774e977f5fdae5f414dc12fc451ea7b408d"
+				},
+				{
+					"name": "036.tajweed.json",
+					"bytes": 10233,
+					"sha256": "955575bced3749478c4ea990e5bb0be1c27d809863c085417734d13f51209de2"
+				},
+				{
+					"name": "037.qvl",
+					"bytes": 15596,
+					"sha256": "ecc9c9f4fdabd32aa85261d85b493f67f54dabc3d1ee3867bd365e6109e94834"
+				},
+				{
+					"name": "037.tajweed.json",
+					"bytes": 8955,
+					"sha256": "0d19fc8a518299453c6a9810602a7667bc63ea4f2fd82d210d6b0f13f05d80ea"
+				},
+				{
+					"name": "038.qvl",
+					"bytes": 14476,
+					"sha256": "b0f9a42267c6bc4a30252757421804e54cb93350b1702ef101f9593d28d4f30f"
+				},
+				{
+					"name": "038.tajweed.json",
+					"bytes": 9925,
+					"sha256": "48001915f66239b9e8d1a5d317281d03bc989921fb5927fa4565108fc925a7f0"
+				},
+				{
+					"name": "039.qvl",
+					"bytes": 12697,
+					"sha256": "fb588e2d50f379b7aad8b7875c0e32eb990d36c99ae3a770a4255c970484e7c5"
+				},
+				{
+					"name": "039.tajweed.json",
+					"bytes": 7869,
+					"sha256": "783bce6c453c7913d563ea3e52c1723c4c2b88ff281ed9ef0abc22a6c5d06674"
+				},
+				{
+					"name": "040.qvl",
+					"bytes": 13082,
+					"sha256": "afb132c8c447dd1f1a94cdb10db1f5543521945e47ec6ccab198b35cc90822d5"
+				},
+				{
+					"name": "040.tajweed.json",
+					"bytes": 7067,
+					"sha256": "ac12465ed55259376889521f2476d281caa8ccd9b2bfb8c6ad48013b2cdeb223"
+				},
+				{
+					"name": "041.qvl",
+					"bytes": 12404,
+					"sha256": "00fbaac287114bf3f6225c72c1afed1a3738a59fcef8b5934693a6cc9e914bac"
+				},
+				{
+					"name": "041.tajweed.json",
+					"bytes": 7434,
+					"sha256": "07c813ab0f2ceb0d4d1bd7a9b2ae882262ca99fed2985d6cbaad227f56fb18a6"
+				},
+				{
+					"name": "042.qvl",
+					"bytes": 14557,
+					"sha256": "96d456be762c9eeafd52f991f0a1967a2150ebd6d80d82a7cb1b03a58b64fb89"
+				},
+				{
+					"name": "042.tajweed.json",
+					"bytes": 8994,
+					"sha256": "0ad2bea2b507b5a4884be39bd1bb92e52b5243a89ac2906a818d90db11d66b13"
+				},
+				{
+					"name": "043.qvl",
+					"bytes": 12759,
+					"sha256": "a67a0f3616252332bd130b4650ed0f0d8e6741257689c43b10b53bda0120a0ee"
+				},
+				{
+					"name": "043.tajweed.json",
+					"bytes": 8319,
+					"sha256": "f52bdd3cadefe51d97011844c3bc629bea83cac3b9c174ee5bd99cf5ef37518a"
+				},
+				{
+					"name": "044.qvl",
+					"bytes": 14142,
+					"sha256": "e0540380d16b326dacacaf62017c677be36343ea50c34eac5413623a704ca1f2"
+				},
+				{
+					"name": "044.tajweed.json",
+					"bytes": 8710,
+					"sha256": "05854d026ea9252ccb9064ffdc18a01c413cdebde9633a7e12f0804db6a02fb2"
+				},
+				{
+					"name": "045.qvl",
+					"bytes": 13628,
+					"sha256": "14170f4c6569467d2332ea302dc6f1c07aaac24bbdd286aaa15e98ea6d704db8"
+				},
+				{
+					"name": "045.tajweed.json",
+					"bytes": 8911,
+					"sha256": "3040ca38f1f397ee2b5e786145f3da8a6557d4211ce24f05b02eeedbdf3faecc"
+				},
+				{
+					"name": "046.qvl",
+					"bytes": 12828,
+					"sha256": "0105e2afc89a8a5e94d3b74763890ce8fd7a15e5c3b03dbd960d8ca0202b9b45"
+				},
+				{
+					"name": "046.tajweed.json",
+					"bytes": 7362,
+					"sha256": "f9b34296b4858c7b8f42fd38df2fcc0c2d7350e67587c46189a1c28ab82be0fd"
+				},
+				{
+					"name": "047.qvl",
+					"bytes": 12841,
+					"sha256": "3695dba748fa0c59b39fd2255ea417f38f3b1b7eeab559fcc1e1f3088b6713ee"
+				},
+				{
+					"name": "047.tajweed.json",
+					"bytes": 8351,
+					"sha256": "ad0981d489003ee6cbcb1b754c1cf23d678c83017ce508376498b83b589b5bc6"
+				},
+				{
+					"name": "048.qvl",
+					"bytes": 13788,
+					"sha256": "d6accf9ef7932d98235055553982da3cc9c818cf8c4b22cb36ea2bf8302181e2"
+				},
+				{
+					"name": "048.tajweed.json",
+					"bytes": 6905,
+					"sha256": "5bd26df2941df84a2486a328f1fd110fc65d512c5a398e1bfb4c814271b1f07c"
+				},
+				{
+					"name": "049.qvl",
+					"bytes": 14520,
+					"sha256": "34b5b3028792b1a97af44e8e356b7bfd8a763043a772592f708db35df22c2034"
+				},
+				{
+					"name": "049.tajweed.json",
+					"bytes": 7235,
+					"sha256": "b79a02a97810f69722921bd69776724e9eb78f54c255f51512fef19eb3adb2d3"
+				},
+				{
+					"name": "050.qvl",
+					"bytes": 12884,
+					"sha256": "4e55999741bda1724f55de61f94ffa4d3df113b08213ebd55e0915a8a114fecf"
+				},
+				{
+					"name": "050.tajweed.json",
+					"bytes": 7825,
+					"sha256": "497f24096d8e052bc58b6e51cfb255891aa7a6771a1c613481086d37e53eb318"
+				},
+				{
+					"name": "051.qvl",
+					"bytes": 13059,
+					"sha256": "200da33286d2b70f66f439b8ce74e2a80b96aab5f2f88dda012270a972841650"
+				},
+				{
+					"name": "051.tajweed.json",
+					"bytes": 8251,
+					"sha256": "bb70e53ab3e65e8d1079a4b8c2d49f41727092755c377fc09d51489c45bbe491"
+				},
+				{
+					"name": "052.qvl",
+					"bytes": 13691,
+					"sha256": "26084a197635f652cd0b3ad997743d5044ba9538e1c0e42f6bc033e73f09dae6"
+				},
+				{
+					"name": "052.tajweed.json",
+					"bytes": 7836,
+					"sha256": "74b6f67ecf29d4b951d791b09ac7d0e954f8f0e2b6a7db83d1482fb5ce8ffaf7"
+				},
+				{
+					"name": "053.qvl",
+					"bytes": 13927,
+					"sha256": "3b0d4edcad2a0a02ee09c924b6fc918d3204c4aa1e390016e678bdccd124166a"
+				},
+				{
+					"name": "053.tajweed.json",
+					"bytes": 7630,
+					"sha256": "99d46e23567d0c37eca2da21c5d96f80a2df61b8f2b045947ceab713e17035b0"
+				},
+				{
+					"name": "054.qvl",
+					"bytes": 14890,
+					"sha256": "e393b219b75f6b7df2d4b675848663bdd3fcfb889f1a2a11199619ba69eed31a"
+				},
+				{
+					"name": "054.tajweed.json",
+					"bytes": 9114,
+					"sha256": "b6395137a3b94221778b9148f3b2a23e64173d3158e6d829e7e010f3309daa5c"
+				},
+				{
+					"name": "055.qvl",
+					"bytes": 14073,
+					"sha256": "f534277939292c487daae44a1feeea2e37d73b91a67fcc02fd9024e902069c6e"
+				},
+				{
+					"name": "055.tajweed.json",
+					"bytes": 8379,
+					"sha256": "361f107369c1169fe074bee65cd3fd07ad8cfa7d5cd445267aec20a16b55ca95"
+				},
+				{
+					"name": "056.qvl",
+					"bytes": 13221,
+					"sha256": "599cf3301c1b72f21e3849cd9ebe5db9be332493767ad692ade2b7a970051eae"
+				},
+				{
+					"name": "056.tajweed.json",
+					"bytes": 7673,
+					"sha256": "4feff29ecbad50f5846963c17c2445b0ebe8153300b3aefe5716a8ad5971bb2d"
+				},
+				{
+					"name": "057.qvl",
+					"bytes": 13788,
+					"sha256": "f671afeaee7407b4244268d5215a0f2d8899f8159ec867ae0d4fe09dc1aad8bf"
+				},
+				{
+					"name": "057.tajweed.json",
+					"bytes": 7388,
+					"sha256": "28e3f6a71c2d6de21565abb8684ad52b4d19bee31ac2283d83b4228c033fc18d"
+				},
+				{
+					"name": "058.qvl",
+					"bytes": 14597,
+					"sha256": "687991f896bf8dc3b69fc3dda6e113f27d694a5d8a648301b49ae5bf76c6f5c3"
+				},
+				{
+					"name": "058.tajweed.json",
+					"bytes": 7144,
+					"sha256": "2d3add26f3f00300313b0726fb9814d85cde71f8b48a2051767357ffaa3c9472"
+				},
+				{
+					"name": "059.qvl",
+					"bytes": 14233,
+					"sha256": "14ee3b401b73517eb26eb799a2e77d8a82712c5e4400f0d2dadd2d801800a339"
+				},
+				{
+					"name": "059.tajweed.json",
+					"bytes": 7521,
+					"sha256": "89aad3e2b05e6cfd678067bcd4925fd07c33473f7bd832d1cc6db784906107c6"
+				},
+				{
+					"name": "060.qvl",
+					"bytes": 13675,
+					"sha256": "f6c7342261ce4da2865a07b7687325bc2d96f8e8621c4ae2a08a4dd0c9454dc2"
+				},
+				{
+					"name": "060.tajweed.json",
+					"bytes": 7327,
+					"sha256": "f0bec704ab8dbc5d18f97bcdfd17a03dea4b64ab795013d379c8e5e259ad8e24"
+				},
+				{
+					"name": "061.qvl",
+					"bytes": 13247,
+					"sha256": "98a09841a3780233c17a91afa0b267be129cceb298a8ce86289ea644210691e5"
+				},
+				{
+					"name": "061.tajweed.json",
+					"bytes": 8117,
+					"sha256": "d3541f0077de605912bd2256c76e6603edc8d81d7f8a4df206fbe1429dfc95e1"
+				},
+				{
+					"name": "062.qvl",
+					"bytes": 14804,
+					"sha256": "40a7f7d043d8338bde8de9251d15d30be0b80ff09f190a774e782d281d90929d"
+				},
+				{
+					"name": "062.tajweed.json",
+					"bytes": 8598,
+					"sha256": "ed9b0f34963de7ce198a13ef205beeb3056297619617cb6a0e0fbfa81214d317"
+				},
+				{
+					"name": "063.qvl",
+					"bytes": 15260,
+					"sha256": "e38facca51c8df4dc5dffe6b825b6963f400b96def4d01c982204d2478c5b983"
+				},
+				{
+					"name": "063.tajweed.json",
+					"bytes": 7801,
+					"sha256": "f359a0ab7c68dedfe802116dc25e70fe7abaed2ffbfbf63c8c56df243753c0eb"
+				},
+				{
+					"name": "064.qvl",
+					"bytes": 13069,
+					"sha256": "20c9a16c9db18218eb2f2f50ef9065ebf7265b293085b69f0ea3753a0d412008"
+				},
+				{
+					"name": "064.tajweed.json",
+					"bytes": 7806,
+					"sha256": "0d3c1e20870a3ff8f50c3d91b6ff017e9ebf9c80dcf72d1f2eaa34e27198e0f9"
+				},
+				{
+					"name": "065.qvl",
+					"bytes": 14366,
+					"sha256": "d84aeb3e6c7192b403b29d828e121c3a972876dd0f84c80ba2c80d3abc90629c"
+				},
+				{
+					"name": "065.tajweed.json",
+					"bytes": 8099,
+					"sha256": "c8a0549a2c336035a83f07b548df34ecb937235c3b3cd67368f4c3954685a449"
+				},
+				{
+					"name": "066.qvl",
+					"bytes": 14658,
+					"sha256": "0e84d1e8eb87da31e19d05a4a387c3c912f1a47c977dc634c34cb55c04c44e6d"
+				},
+				{
+					"name": "066.tajweed.json",
+					"bytes": 8712,
+					"sha256": "c70b03762f9e74e87057e3aeaa18cdf4fe9aa1875711d77491ba4819ebdc1c3b"
+				},
+				{
+					"name": "067.qvl",
+					"bytes": 12852,
+					"sha256": "0ec1779d3755dad78c5cacdda6ee6f13b627121767f1949f05192003dc02ed05"
+				},
+				{
+					"name": "067.tajweed.json",
+					"bytes": 9004,
+					"sha256": "d81b005c21750d824fa9f043149dd7536ec008728527ab6f017fb63232d0aca5"
+				},
+				{
+					"name": "068.qvl",
+					"bytes": 14297,
+					"sha256": "321f5911dc8a7913ed7a575e4112a666e0b7036d39e005c559d2300cd6946e29"
+				},
+				{
+					"name": "068.tajweed.json",
+					"bytes": 9157,
+					"sha256": "6f5eef7f8855735a717d7030328be61f157f03f41c9b35813a27c3f1d5d2febf"
+				},
+				{
+					"name": "069.qvl",
+					"bytes": 11602,
+					"sha256": "11bf0d135eb032d235f81e45800140c1171cea8b19b4b028b09d8e7600339329"
+				},
+				{
+					"name": "069.tajweed.json",
+					"bytes": 6999,
+					"sha256": "9e7e49e847f892b81179e412b01cd73de28530f53fc525bd71655f94c0c10255"
+				},
+				{
+					"name": "070.qvl",
+					"bytes": 15007,
+					"sha256": "c79b74321c60acb9babe3f9f2f1007e108d3895bea35f2ebfaf1ed96401c95ad"
+				},
+				{
+					"name": "070.tajweed.json",
+					"bytes": 9297,
+					"sha256": "b9a9f5d2b131434a49a34a1b969336759d51cb861c011bbc5c0b12af7f5f9f62"
+				},
+				{
+					"name": "071.qvl",
+					"bytes": 14740,
+					"sha256": "1d1f38fbab2163c5575afd4fa97bab9e046a5b5d9822e7064296900265a6f405"
+				},
+				{
+					"name": "071.tajweed.json",
+					"bytes": 8471,
+					"sha256": "55afd4c53fbd6ab3eeac71c29cf24bfcce77f0f12a380efeade50235b4588c35"
+				},
+				{
+					"name": "072.qvl",
+					"bytes": 15177,
+					"sha256": "e955031bbac64406b8c97896bd54aecc4793c4b462263aa16caaaa687fc2b506"
+				},
+				{
+					"name": "072.tajweed.json",
+					"bytes": 8323,
+					"sha256": "87937c948431760496967677220977859cb1e229e6e59a1b7717d6abcac8fe73"
+				},
+				{
+					"name": "073.qvl",
+					"bytes": 14939,
+					"sha256": "9db880a05ce3e20938c0b1fcf144779cedff2f4f2636e5c19a3718df13c07450"
+				},
+				{
+					"name": "073.tajweed.json",
+					"bytes": 10012,
+					"sha256": "5076075e87ff7e747f9586aa16118b8c9b0e2b071236537f04773c42f7b8274d"
+				},
+				{
+					"name": "074.qvl",
+					"bytes": 13083,
+					"sha256": "38fbbae6914a49f8fd3eba045ac9ba80d81c544de1803a1ef84d90404ce6b98e"
+				},
+				{
+					"name": "074.tajweed.json",
+					"bytes": 8881,
+					"sha256": "9118988b7798e38cdb53577e36340c83e8aca0945a6bed4e7baef568c9d3ace3"
+				},
+				{
+					"name": "075.qvl",
+					"bytes": 13875,
+					"sha256": "fab481922303c9606ebd4255553e932c10a52acd73252738e2897bf0c74123e0"
+				},
+				{
+					"name": "075.tajweed.json",
+					"bytes": 8374,
+					"sha256": "ca3f5a0e75fc4f0433c6ec364432b8a6a5da18b424990c85e1717534febd072a"
+				},
+				{
+					"name": "076.qvl",
+					"bytes": 13088,
+					"sha256": "8e0854f2eb44f3e67abada84eb7287f4f501e90651d3091c0edc0c4816cea122"
+				},
+				{
+					"name": "076.tajweed.json",
+					"bytes": 8037,
+					"sha256": "bb46b922444dd48fc93041e74fcf523aaab8d14cedeb35638d13f6d3739949ab"
+				},
+				{
+					"name": "077.qvl",
+					"bytes": 15399,
+					"sha256": "5646cbcb313885b388f22e8db90f629296b9df7c8d22ab4458a5b99b8f566d48"
+				},
+				{
+					"name": "077.tajweed.json",
+					"bytes": 8360,
+					"sha256": "fe5081c1f4d104ee80251ec5967ed30bc1c2e81d04217e305af7b11b13539285"
+				},
+				{
+					"name": "078.qvl",
+					"bytes": 14125,
+					"sha256": "368e97c42504126d80f65e4a2c2df6db82f36f416336f6c886b5eac9fe163fb5"
+				},
+				{
+					"name": "078.tajweed.json",
+					"bytes": 8279,
+					"sha256": "92cdfa12e441af7a3293356a674672dac8155309481fdc5de58932ce77fd282a"
+				},
+				{
+					"name": "079.qvl",
+					"bytes": 11083,
+					"sha256": "417b474669a44302cfc7c7570ec60f44a37129afb142375fff9a7af7e4d71d17"
+				},
+				{
+					"name": "079.tajweed.json",
+					"bytes": 6920,
+					"sha256": "d828990b03887375069e9112afe27792dd1e2a9333abad01c188fe18eb205ed4"
+				},
+				{
+					"name": "080.qvl",
+					"bytes": 13803,
+					"sha256": "d3538d8d8d492bca37e1901f186b2e46461cc173feae7b9de8bf180cdb75ac4e"
+				},
+				{
+					"name": "080.tajweed.json",
+					"bytes": 6552,
+					"sha256": "2807b9234e88831b5803162d4bb639dd288f5fa82d64139463f8596fc6c07a0e"
+				},
+				{
+					"name": "081.qvl",
+					"bytes": 11925,
+					"sha256": "be995dc3834b84d8efc240c86648a9bb5c94dd2482745e42bcb48a960c6a331c"
+				},
+				{
+					"name": "081.tajweed.json",
+					"bytes": 6317,
+					"sha256": "bf6e048744c88bc4ad644701341c61031da1165495b113433a361d3f52ce4513"
+				},
+				{
+					"name": "082.qvl",
+					"bytes": 14255,
+					"sha256": "6bdde2c0353ff90d8d9a08a4d3cb4637348502aaa7626b43e4b7199a0c2f3a72"
+				},
+				{
+					"name": "082.tajweed.json",
+					"bytes": 6921,
+					"sha256": "a3b78425c41785db5b6c6d08600e3280c04bcc2068758de9a1c697fb1cafd109"
+				},
+				{
+					"name": "083.qvl",
+					"bytes": 12734,
+					"sha256": "12dc39274b4df0836fc9a2ea397ed6516e167f71b027fbf43300106fcd47f721"
+				},
+				{
+					"name": "083.tajweed.json",
+					"bytes": 6572,
+					"sha256": "458e106f00a5761c1c07221a3b120a78e19599adf35169f733fb62838bca6f26"
+				},
+				{
+					"name": "084.qvl",
+					"bytes": 13595,
+					"sha256": "82fc437ba9f687fc3b9cacd802ca02b0466c7c69a9121c9d7edf85d73bd9f25d"
+				},
+				{
+					"name": "084.tajweed.json",
+					"bytes": 8029,
+					"sha256": "7803eeafd394b737b984696130770877af5862a93bb1b6590ae3e6a47c78ef4d"
+				},
+				{
+					"name": "085.qvl",
+					"bytes": 14024,
+					"sha256": "e8ba77fdc002be203342a67152b692339025a97f5dae6861b1836c8d84cd3816"
+				},
+				{
+					"name": "085.tajweed.json",
+					"bytes": 7784,
+					"sha256": "9380716db2e8c9a7806a3efa8eb8a69b05740b53723aa1d47c62f34f0d8fcc09"
+				},
+				{
+					"name": "086.qvl",
+					"bytes": 15107,
+					"sha256": "cdc58484164874e1a7085b23a0d4a758b3baeeaf1b1c4336629e8e094dbc8323"
+				},
+				{
+					"name": "086.tajweed.json",
+					"bytes": 7298,
+					"sha256": "47c94c1babe7799d7c453c7d3ae090d49b099287be479ffeb837173927dd78cb"
+				},
+				{
+					"name": "087.qvl",
+					"bytes": 15196,
+					"sha256": "4d0ae7d9f3091f3f3a96b4bd08a84068be057e8cac826bf6c0dfe9774f09d080"
+				},
+				{
+					"name": "087.tajweed.json",
+					"bytes": 8689,
+					"sha256": "2cf59875055d582bef671bd63588f34609341d1aa79d79ca625cf72cab0b9bca"
+				},
+				{
+					"name": "088.qvl",
+					"bytes": 12866,
+					"sha256": "dcce41a1302457087dd9ed4b1b0f1da5b64df0318cecf8b60d64487e235a3afa"
+				},
+				{
+					"name": "088.tajweed.json",
+					"bytes": 6905,
+					"sha256": "804953ee3fc1a903831eaba86606f4066e4d05cefbc745b9d30fab8f85c8ce46"
+				},
+				{
+					"name": "089.qvl",
+					"bytes": 14667,
+					"sha256": "230e80586c4f80864a21d85495c4893e47ec22a704cee99af346356fc5b459f2"
+				},
+				{
+					"name": "089.tajweed.json",
+					"bytes": 7997,
+					"sha256": "8d3876ad0505f2aba4de8c82020efb3ab5325a7fdb8a94408e59ac7034d9adfa"
+				},
+				{
+					"name": "090.qvl",
+					"bytes": 16221,
+					"sha256": "8775af2e8d05fcd3d8ce1ca65879080bd888c2da56d2e8422b7a13f8912bdeb6"
+				},
+				{
+					"name": "090.tajweed.json",
+					"bytes": 9767,
+					"sha256": "70f00c4fbf72b14995ed037474389a4e78793cb1438fc37183feaf807d47d5a0"
+				},
+				{
+					"name": "091.qvl",
+					"bytes": 14276,
+					"sha256": "35c9dd6b2ad585e6e3ff9a91750b7fb58c42aab1898efcd75378102a8f7d451c"
+				},
+				{
+					"name": "091.tajweed.json",
+					"bytes": 6699,
+					"sha256": "73c1055495c0717ae5cb796978a2377811fbea7224c38bbe0843f06c9eda0681"
+				},
+				{
+					"name": "092.qvl",
+					"bytes": 15960,
+					"sha256": "ea27091c9417095d795e0d1aa38d01388fb05abd47fb7e488f703b0e550fd704"
+				},
+				{
+					"name": "092.tajweed.json",
+					"bytes": 6401,
+					"sha256": "3602c7fd18606dfaae83d915406ce844e564eb61494a01f527e3109484c8ff71"
+				},
+				{
+					"name": "093.qvl",
+					"bytes": 13319,
+					"sha256": "97aa0f544c00fc6ac1f2614c94694478d1833d393f948c0d09c1ae02d2a0ee01"
+				},
+				{
+					"name": "093.tajweed.json",
+					"bytes": 7236,
+					"sha256": "cee0c190797c1b4f94a9bc99a3ecdcbb5d399962fbc92eaa115aab882a88f5c7"
+				},
+				{
+					"name": "094.qvl",
+					"bytes": 15955,
+					"sha256": "4db5a7ac64f6406b6355ce968580e7d93da9f38f0397269b503d19bfe265cfd8"
+				},
+				{
+					"name": "094.tajweed.json",
+					"bytes": 10216,
+					"sha256": "fb811859564565a0a62d9ca9e40cd2d37b925f66e2476d903f57f76cfcd8ff11"
+				},
+				{
+					"name": "095.qvl",
+					"bytes": 14393,
+					"sha256": "ab7cc2407495a16ada4ffda9b91c9761ce81dfd0eedf8ff8b521a91eff64c392"
+				},
+				{
+					"name": "095.tajweed.json",
+					"bytes": 7844,
+					"sha256": "a6e7b45844ea0893300d31fecc37db69bf496a98491ac7c155fd4611cc5f86ec"
+				},
+				{
+					"name": "096.qvl",
+					"bytes": 13758,
+					"sha256": "c26c6f57bf78abf00324cefb0c5b9339209eda6ff418e4f3021004a38b48fda8"
+				},
+				{
+					"name": "096.tajweed.json",
+					"bytes": 7417,
+					"sha256": "ef9c14b90e195048dda2e67642616403f5377fc7bd4b2b23beab876423f46279"
+				},
+				{
+					"name": "097.qvl",
+					"bytes": 12709,
+					"sha256": "7573751a17c8b0c13d108de8ac9f5a471a8180c0299d12816c94abbf221a4ce5"
+				},
+				{
+					"name": "097.tajweed.json",
+					"bytes": 8749,
+					"sha256": "bf3a76e1ae60e68255c1e371efd3d1e49aa83f7e2ee241a95ac0b39cf69542d8"
+				},
+				{
+					"name": "098.qvl",
+					"bytes": 13443,
+					"sha256": "8899cdf3382c4eb9c976fac9a7b470b4a6a24d92303763a5f50416d47a6e9e12"
+				},
+				{
+					"name": "098.tajweed.json",
+					"bytes": 7519,
+					"sha256": "5ae09fa4484c2c6ec8d90496c56314e80f9be91fd8b9d416c64694cd04ddcb14"
+				},
+				{
+					"name": "099.qvl",
+					"bytes": 13348,
+					"sha256": "e49cbb1d0e77a4dcb428c0269563c0285c5a1aafd27896be70b372e7fbf653b2"
+				},
+				{
+					"name": "099.tajweed.json",
+					"bytes": 8143,
+					"sha256": "eed949d10c6cc310992d70c4f586917c004c67ddd0b583c99c02c56f1d9ec333"
+				},
+				{
+					"name": "100.qvl",
+					"bytes": 15366,
+					"sha256": "d607f1a8a1117e94da48878797ed9ae1c0953e154ed238c172762b8bf47ad03b"
+				},
+				{
+					"name": "100.tajweed.json",
+					"bytes": 7916,
+					"sha256": "3543c4f5db1260570c3b9a39ec60ecc72050692b6c2c81d5f31ff5683c9ee4df"
+				},
+				{
+					"name": "101.qvl",
+					"bytes": 14557,
+					"sha256": "7336e47de46a59bef0245421fc258f6f2865a92898f6684416294c249f3efc64"
+				},
+				{
+					"name": "101.tajweed.json",
+					"bytes": 7233,
+					"sha256": "b7205eae913653d2b27ddd8665347198c06243c2e85fbe7dd2dc93268a883892"
+				},
+				{
+					"name": "102.qvl",
+					"bytes": 14469,
+					"sha256": "dfe29f41c2e636c950dbafb1b708bf31f61e9bb4ddeddcf1bbcaf4687c473f07"
+				},
+				{
+					"name": "102.tajweed.json",
+					"bytes": 8388,
+					"sha256": "e9573a64b4edb91cbc507510fee7e1f2aca2dc66e57fc45e2707650b1bf05bb2"
+				},
+				{
+					"name": "103.qvl",
+					"bytes": 16068,
+					"sha256": "ef85647b7e8504c78ef759f940fa416abf65e30eed332ea2324f6a147582cb5b"
+				},
+				{
+					"name": "103.tajweed.json",
+					"bytes": 7831,
+					"sha256": "28b37a8fc6e26be41dc18d512829df30494f8cb2e410309cdea45155965fec9c"
+				},
+				{
+					"name": "104.qvl",
+					"bytes": 13884,
+					"sha256": "19ea4cf6028579ee65e81d6f2bdc0e3bb55fc46539583bd960c3e9b5eb7fe027"
+				},
+				{
+					"name": "104.tajweed.json",
+					"bytes": 7227,
+					"sha256": "3a97cce2f99c334639e4b54b8b888f297a197816b84b56590491c91fb668c68f"
+				},
+				{
+					"name": "105.qvl",
+					"bytes": 14340,
+					"sha256": "01dfb6c47f0c59793b298417c3b376f9b9e3a35b14e40e157772912c5bf57c38"
+				},
+				{
+					"name": "105.tajweed.json",
+					"bytes": 8121,
+					"sha256": "6455586dfaf694fb52f6925041ba16aa875fd7390270f788dac20805450d20ef"
+				},
+				{
+					"name": "106.qvl",
+					"bytes": 12838,
+					"sha256": "167d9b83110df705934843e6268a059f252f3c5a8ded2aaf4ee32da022fd3b9f"
+				},
+				{
+					"name": "106.tajweed.json",
+					"bytes": 7376,
+					"sha256": "c9192557a692b0214f30f35d2ba71320860d84ff4db79c504db2234de253854c"
+				},
+				{
+					"name": "107.qvl",
+					"bytes": 15539,
+					"sha256": "97acc84351e2faf5cec184979daeab60f32ba180864f276c76944ed9314f9d57"
+				},
+				{
+					"name": "107.tajweed.json",
+					"bytes": 7791,
+					"sha256": "413897f5e9e02118f46f51c53eaef61f96a0d4ddeebdc3cd56ca5b21c79de5bf"
+				},
+				{
+					"name": "108.qvl",
+					"bytes": 13654,
+					"sha256": "82f8f8804a273c45150d7ad421df79a606a62a43364a137d4c6ea4eac61df59b"
+				},
+				{
+					"name": "108.tajweed.json",
+					"bytes": 7639,
+					"sha256": "71a396940012e9aaae8a3faec3286d1ef62a2c6bb65c4cd3dfd1ea5fa4b71172"
+				},
+				{
+					"name": "109.qvl",
+					"bytes": 13259,
+					"sha256": "a211be0bfaf461173bc6eb23a5c60db0adf5c499e986708540a861dba3d6969f"
+				},
+				{
+					"name": "109.tajweed.json",
+					"bytes": 7745,
+					"sha256": "f8aad2aa29499e840819070d02e045cd2f385649aab0c1f6d758a9569a3101e2"
+				},
+				{
+					"name": "110.qvl",
+					"bytes": 11534,
+					"sha256": "6cb90a034ee31e8dc8e62589a2a856680d0f4eb002368f48d3a49901cd49be98"
+				},
+				{
+					"name": "110.tajweed.json",
+					"bytes": 6984,
+					"sha256": "e42aa9124285f8187c6e2da89d1e6b8fde5164e5c8d264d783e215da268905c7"
+				},
+				{
+					"name": "111.qvl",
+					"bytes": 14206,
+					"sha256": "4b6a409c04ae9b85f03af6f5ee8b448a8a62baa790aa7a85cc3e27e042dc1960"
+				},
+				{
+					"name": "111.tajweed.json",
+					"bytes": 9101,
+					"sha256": "9cc8f5f733ad945eb99530a5ac85d81b7620efb924fbf3692c679c1a1e42862f"
+				},
+				{
+					"name": "112.qvl",
+					"bytes": 13718,
+					"sha256": "ddd28c491b3c45a76d51f65f8ed390561b3990cda0ebb9a9793da69286ec0731"
+				},
+				{
+					"name": "112.tajweed.json",
+					"bytes": 8579,
+					"sha256": "0dd7996aa86f95b16a8c3e170d7f2a12acbe571f804a8eef9f935fd4fbf1409c"
+				},
+				{
+					"name": "113.qvl",
+					"bytes": 12705,
+					"sha256": "64a967e2b5681ac25d994d8a88fe9ce08d0b95ab1110f5641389b2eb36db1d7e"
+				},
+				{
+					"name": "113.tajweed.json",
+					"bytes": 7369,
+					"sha256": "2ba9fd142c192d0b9b93dd3d191e70db0cf2a4e87c1578c54b68bb84b3814a2c"
+				},
+				{
+					"name": "114.qvl",
+					"bytes": 12495,
+					"sha256": "7f56691d4a3fbdfb9e312d09508295b6369715520703b27a367df1c732a8e0bc"
+				},
+				{
+					"name": "114.tajweed.json",
+					"bytes": 7345,
+					"sha256": "e215cfa31dee8acd5db395be05afc7dab2d17dbc4dfe4be9c7142b0e1caf871c"
+				},
+				{
+					"name": "115.qvl",
+					"bytes": 13348,
+					"sha256": "4b3216e18d7ce73d84fde262a7563aaba64e346c919ff41fcd15b77a729de7a0"
+				},
+				{
+					"name": "115.tajweed.json",
+					"bytes": 7762,
+					"sha256": "905590cd1f48c2805c97b2d49a0e4e02dd3ee377fe23f973598eb054d10debfe"
+				},
+				{
+					"name": "116.qvl",
+					"bytes": 15143,
+					"sha256": "b39b634e86d7f2aa804a79496ea4cbed17a52200b9f88d6c6c086b0b5b750e6b"
+				},
+				{
+					"name": "116.tajweed.json",
+					"bytes": 8243,
+					"sha256": "d5ec6970d57c1d532ec6d1bf7f8b6fb3b82d1cc8ea6f7d218c4db0cf249ce5a6"
+				},
+				{
+					"name": "117.qvl",
+					"bytes": 16069,
+					"sha256": "0c31b0388a9f7c8e4fbbbaf321b513111508906cf3217ac076ccc0dce5d7e13b"
+				},
+				{
+					"name": "117.tajweed.json",
+					"bytes": 9840,
+					"sha256": "4494b0321b8945e96d57e2b1187fc86b73ae3956b7f70f0c01b421810ded2d19"
+				},
+				{
+					"name": "118.qvl",
+					"bytes": 15854,
+					"sha256": "f138d409828589fb42542a2e3f05bc62f14522bd4ae9294be809c1ecfb79d349"
+				},
+				{
+					"name": "118.tajweed.json",
+					"bytes": 9182,
+					"sha256": "e6c51bc282c74720646dd649d48e5595da5a84c3235301e0632bec69bccfcf99"
+				},
+				{
+					"name": "119.qvl",
+					"bytes": 13730,
+					"sha256": "244c557092f248cc646582a4bd7e54665ab8165431f3f5a931e32563da13cf2e"
+				},
+				{
+					"name": "119.tajweed.json",
+					"bytes": 8518,
+					"sha256": "0dcc11b988233bd541702d23d04fb888b88059debb9e08287e7ebad30cd43160"
+				},
+				{
+					"name": "120.qvl",
+					"bytes": 14557,
+					"sha256": "7002d4410d15e658ff751d35647191151d7383b50643fed85ec2d078cca51d9d"
+				},
+				{
+					"name": "120.tajweed.json",
+					"bytes": 10879,
+					"sha256": "f7dcb791f9eee5fb01736824654af5c417fb6cc178a55d1b0406464e720e8b74"
+				},
+				{
+					"name": "121.qvl",
+					"bytes": 11610,
+					"sha256": "256a43f2d9e79b17668ee12a72ec77d9a447cbfd6c4677595d6393068a077ab8"
+				},
+				{
+					"name": "121.tajweed.json",
+					"bytes": 6162,
+					"sha256": "c35690abe0e57d6ab5e41f6c1999ea90e3dd036f88edae277b287213b827b298"
+				},
+				{
+					"name": "122.qvl",
+					"bytes": 14672,
+					"sha256": "da6dafb110b4958adc142390f103d1a5229fb9f402cc776af5359424f9484713"
+				},
+				{
+					"name": "122.tajweed.json",
+					"bytes": 7687,
+					"sha256": "19b011046bc7d5fc21515d5a4d0f4b77100d88e902e9fed46fcb8066ed086f89"
+				},
+				{
+					"name": "123.qvl",
+					"bytes": 14492,
+					"sha256": "5400454dc9e55f81657cb14dc4a284411a4539bf2d66d5894e9f63a07735b538"
+				},
+				{
+					"name": "123.tajweed.json",
+					"bytes": 8800,
+					"sha256": "1db2c6c1bc0246263913e4ac1dd3d3dff5946833836ed3714d77a86b90a9b934"
+				},
+				{
+					"name": "124.qvl",
+					"bytes": 14262,
+					"sha256": "34092973994879ffcf23538fbf0b46a41eb389dbba93ce96e32a3e5f6b7d3432"
+				},
+				{
+					"name": "124.tajweed.json",
+					"bytes": 8679,
+					"sha256": "2fc0910f112d84695bc573ae3e8c62efe4ccb89e28aa1ee40e36ce7d4ac97123"
+				},
+				{
+					"name": "125.qvl",
+					"bytes": 15119,
+					"sha256": "60bf4fcc45e48c69308093306bb984672e08dd58a653bf190246934a8feea8d8"
+				},
+				{
+					"name": "125.tajweed.json",
+					"bytes": 8484,
+					"sha256": "03d2d47d02c875be3a1f1ab2abd638c172f0245bdb3623fbdbc930b002ff2bdf"
+				},
+				{
+					"name": "126.qvl",
+					"bytes": 13457,
+					"sha256": "91f510c6a137764f116f2be7e25135e12701d18ce6caadc7736afecc7cf760bf"
+				},
+				{
+					"name": "126.tajweed.json",
+					"bytes": 7711,
+					"sha256": "f0e0797f901bf5b0ff33d22504d737ab6d05d11135aad74e0bddf2ebe63e2482"
+				},
+				{
+					"name": "127.qvl",
+					"bytes": 15314,
+					"sha256": "c98b030904c7610de925da4566a322ee4089e97ad4aa672989ed615f71ac718e"
+				},
+				{
+					"name": "127.tajweed.json",
+					"bytes": 9372,
+					"sha256": "ab28c13e28481198caad0ef9030855c88df06fcb1f77ecc6d85318be1dcdffed"
+				},
+				{
+					"name": "128.qvl",
+					"bytes": 12646,
+					"sha256": "b76838fa86ce20d75e0dbb97ee91e4fb404841f5f0b96690bf4ba54d96154c2c"
+				},
+				{
+					"name": "128.tajweed.json",
+					"bytes": 7070,
+					"sha256": "e51784caeabb97e63f485d9d5a7f51ce173378312afbbf372d958ee78eeac4d5"
+				},
+				{
+					"name": "129.qvl",
+					"bytes": 13228,
+					"sha256": "14a68a4529b2497d09b92cf5bbd057af6dc03d9670208ffa520802a862c69240"
+				},
+				{
+					"name": "129.tajweed.json",
+					"bytes": 7396,
+					"sha256": "87267ab34da84e37d6628ffb5c9ed5dad98ef569634a819f703da7e008e657c8"
+				},
+				{
+					"name": "130.qvl",
+					"bytes": 15600,
+					"sha256": "623a3cb9ec2c076ca41dcca1b3cc5ceeda9d4a746c1faf8f7a62cdcc17486b50"
+				},
+				{
+					"name": "130.tajweed.json",
+					"bytes": 8105,
+					"sha256": "2513ef4d8cfba8f8197f17af6d85ca8f65cbf0ad9eee764179d2cf28a0fc4605"
+				},
+				{
+					"name": "131.qvl",
+					"bytes": 14964,
+					"sha256": "2a2c0445f178aa050b58d4438e3e5463d16d4010c4921e146b18290f94387298"
+				},
+				{
+					"name": "131.tajweed.json",
+					"bytes": 8366,
+					"sha256": "9be4bdeb0cf4690a575debeb5464f5e36b6faca80d55183d12e77e526abb0bb2"
+				},
+				{
+					"name": "132.qvl",
+					"bytes": 14280,
+					"sha256": "caa3820e7744b4c0bc995138cb7b3921975fcfb67b5c3fe16aa72fa3411c2c86"
+				},
+				{
+					"name": "132.tajweed.json",
+					"bytes": 8401,
+					"sha256": "63f84271ff329527b63f37a40a14c3b9f06c767e947928ff90a8203cd2a2a994"
+				},
+				{
+					"name": "133.qvl",
+					"bytes": 13859,
+					"sha256": "895d5e86c52c03dc23b1127f2374b29ea05c750baf811d466031abf953473216"
+				},
+				{
+					"name": "133.tajweed.json",
+					"bytes": 6882,
+					"sha256": "73e8fa2f510d8a4eb1351f5848332a935d6419a2f2c36aed6fa52c19d9658789"
+				},
+				{
+					"name": "134.qvl",
+					"bytes": 14098,
+					"sha256": "31c6f66b8f2a547dc5d11caa1ce95c5c9f5e19cd03c85022481d22425eb13f31"
+				},
+				{
+					"name": "134.tajweed.json",
+					"bytes": 7108,
+					"sha256": "ffc85b030c8be8f4cb309f90acb9d380901e0fab9deccf82dca5159ffb7e1316"
+				},
+				{
+					"name": "135.qvl",
+					"bytes": 15371,
+					"sha256": "d4e85cbcba934e6490e9d92a714360b2c8e5b19b2b860a566e2e0e55f21d7a58"
+				},
+				{
+					"name": "135.tajweed.json",
+					"bytes": 8386,
+					"sha256": "2e2f07068a36cc48801d82bb2df7b385dcba3bf3b601295112bcf7c02db690c2"
+				},
+				{
+					"name": "136.qvl",
+					"bytes": 12615,
+					"sha256": "378665f66b4e6ee8d521309070e91033d32b7b89820e96a82fd75ecc12c537f0"
+				},
+				{
+					"name": "136.tajweed.json",
+					"bytes": 7039,
+					"sha256": "87a85cd17b7b35ee726e798f859abb84ca421d485a36d4871d738aed9c894ae3"
+				},
+				{
+					"name": "137.qvl",
+					"bytes": 12623,
+					"sha256": "6b1ae887e931ef16ff383abbb4ef8468dd4ddf23528d7ff6eb4a244307c270d0"
+				},
+				{
+					"name": "137.tajweed.json",
+					"bytes": 7821,
+					"sha256": "f7c82c2cea2f8afe65fa8ed11097c8c379f9ada87ae9f08c8c4be3fe745c133a"
+				},
+				{
+					"name": "138.qvl",
+					"bytes": 13959,
+					"sha256": "143c9fdf765a7be16cd7d668b100b4b33a08ebcdf19dfa99b6eec14b88e071e1"
+				},
+				{
+					"name": "138.tajweed.json",
+					"bytes": 6270,
+					"sha256": "e32655a50ebc4e3147f7f7b09bb627b953432f52144866eb5e9b9584fdd750d3"
+				},
+				{
+					"name": "139.qvl",
+					"bytes": 14394,
+					"sha256": "21432ea8ad0682144c89546964468dbb45b9a4f960e26c0446fb10a96ce2b252"
+				},
+				{
+					"name": "139.tajweed.json",
+					"bytes": 8524,
+					"sha256": "11d3802b17c30a10396cabc08dfec017d1069c7e1fd4bd959ba405c46900ba0c"
+				},
+				{
+					"name": "140.qvl",
+					"bytes": 14059,
+					"sha256": "24ca8af8cf003c863fa09b454eb0efde8690a7e96bdbbefef04b42db919bf33c"
+				},
+				{
+					"name": "140.tajweed.json",
+					"bytes": 9959,
+					"sha256": "b05be3dd4cd82eb406ccb00dd52ae26615190a1c4d04796b79cdaafc4be5115a"
+				},
+				{
+					"name": "141.qvl",
+					"bytes": 14209,
+					"sha256": "0a690851052d27b1ef228240c0a3c923827597f9d0cee1a3090ae6cad0dd628e"
+				},
+				{
+					"name": "141.tajweed.json",
+					"bytes": 7014,
+					"sha256": "dbaa4e1cbe26214162977c1b69797b95a85f48f6462e0f62a4aeedb10777e824"
+				},
+				{
+					"name": "142.qvl",
+					"bytes": 14148,
+					"sha256": "34b1453e6fc4807f10fef71c8d2d3cc3f373a405ad1caa6f95770f7a3e316eb7"
+				},
+				{
+					"name": "142.tajweed.json",
+					"bytes": 7936,
+					"sha256": "c2336f8f7e6ec78b5e943e2be5938502048a5ef262d7875a0e032e435110cabc"
+				},
+				{
+					"name": "143.qvl",
+					"bytes": 14647,
+					"sha256": "983976b8e59f47bfd7b87cab7d53ba7938668b77e862816a03f1e10bb6c626bd"
+				},
+				{
+					"name": "143.tajweed.json",
+					"bytes": 6767,
+					"sha256": "08509525a91ba0dc60bc30c10e0ffdbb4cbff7e9f17b8d40494f8bc6b531edd9"
+				},
+				{
+					"name": "144.qvl",
+					"bytes": 13261,
+					"sha256": "cdb158b5a46f2cba44d00eb388455a607d51edcf9faddb1626bfa8d0267a44dd"
+				},
+				{
+					"name": "144.tajweed.json",
+					"bytes": 8224,
+					"sha256": "84e5ed1739d170dc2b3cba1454803576f9e2e9c932750e23f38b7d2e0c005fbb"
+				},
+				{
+					"name": "145.qvl",
+					"bytes": 12429,
+					"sha256": "d915e542faf76701785e3cba5d9faabc3c5ebe076ab4cc7fc1bbf2970302ed45"
+				},
+				{
+					"name": "145.tajweed.json",
+					"bytes": 5915,
+					"sha256": "ca963791e517ded2f2ab3f7ae2864a6657964fdd551d963af8bbd7d93272bf6a"
+				},
+				{
+					"name": "146.qvl",
+					"bytes": 12697,
+					"sha256": "d237f721d715521591797d46749c3a18b9bb712a2efe9f6d6f8fe28f1b027dcb"
+				},
+				{
+					"name": "146.tajweed.json",
+					"bytes": 8730,
+					"sha256": "c0e61db145c86ac6e29109f842e6d837b392adb4bce6d659c1f301bc637c607b"
+				},
+				{
+					"name": "147.qvl",
+					"bytes": 13266,
+					"sha256": "ca89e7d910bed98bf396adcfca72413eeb324b94218da0a51e832cd048c093c0"
+				},
+				{
+					"name": "147.tajweed.json",
+					"bytes": 8435,
+					"sha256": "2e8020ad86b4036bbdccef1d0fd937134f5fffc830fc2c2942ca97aa8324d5e5"
+				},
+				{
+					"name": "148.qvl",
+					"bytes": 12994,
+					"sha256": "16613e56b5a9f4332a1746dcf0ff89b516f4ac6a4057e71d8c5f0237db7f2c42"
+				},
+				{
+					"name": "148.tajweed.json",
+					"bytes": 7388,
+					"sha256": "caf3124941def2263ba26e2e2eb56a3b94a6cdda7fcd8cec359e6bd8acb113f6"
+				},
+				{
+					"name": "149.qvl",
+					"bytes": 14014,
+					"sha256": "62d093030fa0e1999ef0c26a58048eae64dd408594abfa7f4c92da8a3fc38780"
+				},
+				{
+					"name": "149.tajweed.json",
+					"bytes": 7100,
+					"sha256": "e6db3f348da2ed731dbadfe78739b7ee27cfcd5e7fc7cc2bdb6ffad2dfe9c77e"
+				},
+				{
+					"name": "150.qvl",
+					"bytes": 15059,
+					"sha256": "f8d4ad427759cd810d1d340776248edff38b661bb78dac6a33df8871b992bf13"
+				},
+				{
+					"name": "150.tajweed.json",
+					"bytes": 8351,
+					"sha256": "14888469fc5745b95a3729bea9638fb451493caa45c72b5c27ebba70d2b26ecc"
+				},
+				{
+					"name": "151.qvl",
+					"bytes": 13035,
+					"sha256": "e9fef4c4d33e6d4514899a074972d45a063c451cb22ad17add977ae93d9edbf7"
+				},
+				{
+					"name": "151.tajweed.json",
+					"bytes": 6749,
+					"sha256": "7c93fa75a752edde352a4d9686e7350bd74656e35f7eb92b7654c04e48301bfe"
+				},
+				{
+					"name": "152.qvl",
+					"bytes": 16773,
+					"sha256": "29439eeba595cb1f8100b507755ac7bbc2f07d9098e57dd9b59af65fcb8de446"
+				},
+				{
+					"name": "152.tajweed.json",
+					"bytes": 8918,
+					"sha256": "23be0689b5612afac3f8063f547f4deddc3a2c1ee86ed23ae14bf63eec79823e"
+				},
+				{
+					"name": "153.qvl",
+					"bytes": 15168,
+					"sha256": "047222b63b162af3d345698934cac7864cf49aff560fb8783f6cc05d2a6f8eec"
+				},
+				{
+					"name": "153.tajweed.json",
+					"bytes": 7386,
+					"sha256": "31dc8cb089faa2743aff5239cb0f7f1b79feabe0fed0ef4795de98a7a3ce295b"
+				},
+				{
+					"name": "154.qvl",
+					"bytes": 15330,
+					"sha256": "4095afb842546acbc7507529f6f2891e67a609eb4ab8cff4f25abb072c874e42"
+				},
+				{
+					"name": "154.tajweed.json",
+					"bytes": 8156,
+					"sha256": "e96ffbb428ec61adfecc961fad693e7d6dad7a17842e88443e851b16a9347781"
+				},
+				{
+					"name": "155.qvl",
+					"bytes": 15157,
+					"sha256": "f1beebfbbb010d607279d43e07075b415ac7be5e5d07002274c6f29f542ba361"
+				},
+				{
+					"name": "155.tajweed.json",
+					"bytes": 8773,
+					"sha256": "6cde0fd3a5ae8f269957477e4dcf6f098731dd80486d547e2cfb57f22db9bd2f"
+				},
+				{
+					"name": "156.qvl",
+					"bytes": 15397,
+					"sha256": "d7bcd21253dd9e5c348ce6ab6175173694ef17bfaf7fe1c0fdba6c59f666056d"
+				},
+				{
+					"name": "156.tajweed.json",
+					"bytes": 9241,
+					"sha256": "ae5a676f0bed5fb9957e43d8e53b05e55e5dbc2476de93954c08f20cd38391fa"
+				},
+				{
+					"name": "157.qvl",
+					"bytes": 13950,
+					"sha256": "f74178cdb5012826e28643328cd501bdc7ccf917ba4077a44799b8d80673e2b7"
+				},
+				{
+					"name": "157.tajweed.json",
+					"bytes": 9015,
+					"sha256": "b147fa9815d1b9708d85e2f87237c05147d6d59f9fbb796d8cd3a4678ad59804"
+				},
+				{
+					"name": "158.qvl",
+					"bytes": 13751,
+					"sha256": "8498f7fe4d110439da4e049be66ae7879b2b683e50941d16bba1f5252c0ddb18"
+				},
+				{
+					"name": "158.tajweed.json",
+					"bytes": 8335,
+					"sha256": "11bce879f884c92722d6249ec50cf0f4e8c515b82339f459dc2ad5d70e6ec126"
+				},
+				{
+					"name": "159.qvl",
+					"bytes": 13223,
+					"sha256": "08f2204ce5ede69ed424c05977f48d025355fd301c206aebf9d79e87ef83fe75"
+				},
+				{
+					"name": "159.tajweed.json",
+					"bytes": 7657,
+					"sha256": "bbd034e18fc1438808faa93ae1017ffe0f49fa9cfe5bbebeab739aba11e47380"
+				},
+				{
+					"name": "160.qvl",
+					"bytes": 12603,
+					"sha256": "d342245f7bf4be992865251ef7cea0ec178e944477f46913a9adb5af1cde5f5f"
+				},
+				{
+					"name": "160.tajweed.json",
+					"bytes": 7450,
+					"sha256": "1a4d3ffa94db39ce0ddc8f9aed506a17245f9bd59a1793b07646ba8dc3941e53"
+				},
+				{
+					"name": "161.qvl",
+					"bytes": 11934,
+					"sha256": "421b49448d35ec1da44fc7f3c94bc5aa0753c18aa451d968dacddeaec081ce16"
+				},
+				{
+					"name": "161.tajweed.json",
+					"bytes": 7090,
+					"sha256": "f464df74c3963acc10b75676e5be26af0022606146dd7f60716f62612fb4879c"
+				},
+				{
+					"name": "162.qvl",
+					"bytes": 15309,
+					"sha256": "873a245eaf475c18e2beae3c72e6f2b242ef80423da5370f3891782966731591"
+				},
+				{
+					"name": "162.tajweed.json",
+					"bytes": 8129,
+					"sha256": "bf6b313fe0c226b5a2d1a13fcaaac4e1ccaf996391e923b657d0e21e84baad6c"
+				},
+				{
+					"name": "163.qvl",
+					"bytes": 13818,
+					"sha256": "e8b941bcd93b3a0bd549864ec7e65aa2e280d5eb53e6963cdef093aa8a6b1a98"
+				},
+				{
+					"name": "163.tajweed.json",
+					"bytes": 7496,
+					"sha256": "a3d672e98ad6a6e59749b8e69cefdc4b5533353a26c69b26c2361ebab14dca0a"
+				},
+				{
+					"name": "164.qvl",
+					"bytes": 13102,
+					"sha256": "e6cebb09b982b5df5337712c6ca7256d8230652f19d0e25786ff7c32d4225160"
+				},
+				{
+					"name": "164.tajweed.json",
+					"bytes": 8637,
+					"sha256": "934713857dce130939757cd7c0f7d08f81808e67ee87d1acf68fb41ac415093f"
+				},
+				{
+					"name": "165.qvl",
+					"bytes": 14131,
+					"sha256": "c5e143cec4f145c520127379648ec5082007295a746f9702afb92e6f228145d1"
+				},
+				{
+					"name": "165.tajweed.json",
+					"bytes": 8205,
+					"sha256": "13d5fec355b5832ade5d5f23a8d61586ab92a3ca5e9d4f01859cc984cd31f92c"
+				},
+				{
+					"name": "166.qvl",
+					"bytes": 14463,
+					"sha256": "4541d9235b60585339ab07f7421e30df354ff865d91bf723a9690ccf758492cb"
+				},
+				{
+					"name": "166.tajweed.json",
+					"bytes": 7737,
+					"sha256": "685bf2692f123226d3e1310da5a74b2c57579466a01f7af2e5a2041db9c2e222"
+				},
+				{
+					"name": "167.qvl",
+					"bytes": 13898,
+					"sha256": "3b3e1bf1284c43297f04a1f81980b68d9007d2d8d3f4f34e6c785bb476ac0f0d"
+				},
+				{
+					"name": "167.tajweed.json",
+					"bytes": 7578,
+					"sha256": "1e8e7090479bbd073ff0700321be996ba6a34ce6ba95ac6901cf5b315aee5458"
+				},
+				{
+					"name": "168.qvl",
+					"bytes": 13187,
+					"sha256": "2a3447960f0ba040dffb0c6a50c1174d69999816fb7e4bc04e0142024fb92192"
+				},
+				{
+					"name": "168.tajweed.json",
+					"bytes": 7810,
+					"sha256": "dba714d79475296925a87d28633b76ebed6b1e867b9207a878ddac811597f65c"
+				},
+				{
+					"name": "169.qvl",
+					"bytes": 14208,
+					"sha256": "a6887fb5cdeb4eddca3b0c6f5bb663dbb0d5d79efed39f59d13dbc2e9d6ddb27"
+				},
+				{
+					"name": "169.tajweed.json",
+					"bytes": 9355,
+					"sha256": "7fdc3be9ae08c4413f68b0ed3d82a25c6e8265e29c785dca7a0085eb0d6fc836"
+				},
+				{
+					"name": "170.qvl",
+					"bytes": 12747,
+					"sha256": "6d112cd69e57417e5f05ca86218fa2a82572efc88d37e8324fdf87a45a75744c"
+				},
+				{
+					"name": "170.tajweed.json",
+					"bytes": 6685,
+					"sha256": "f39c16109144f8e1a2b10edeca3481f4af94e7dc0c015855a712c072a5cda302"
+				},
+				{
+					"name": "171.qvl",
+					"bytes": 13128,
+					"sha256": "33915e3f7cda9a59d479f8e8ba034b04c9289a48e73328e88bbb724968b5d461"
+				},
+				{
+					"name": "171.tajweed.json",
+					"bytes": 6448,
+					"sha256": "ccebfc5feba956a15455ff2353c7964c5cee5e0f09a9d5bea7258daf950c089c"
+				},
+				{
+					"name": "172.qvl",
+					"bytes": 14258,
+					"sha256": "e22216f03d4a6db8dafa95d9daad4a4cc2da0ae03ab8b1013a65cc552026b038"
+				},
+				{
+					"name": "172.tajweed.json",
+					"bytes": 8451,
+					"sha256": "34d211e5260f0fc435c66c92cd1605b48b6cb89cafac281aed6de4b8810e51db"
+				},
+				{
+					"name": "173.qvl",
+					"bytes": 14615,
+					"sha256": "c731ad62bceb6a31f111a4ffa3a537e0d487047db2ecf4024aa71930ae6b1de8"
+				},
+				{
+					"name": "173.tajweed.json",
+					"bytes": 7830,
+					"sha256": "f5991b260c70cd610d5f9393ccd2f5acaac58eaae2d14cd15659ced417df93eb"
+				},
+				{
+					"name": "174.qvl",
+					"bytes": 14770,
+					"sha256": "f8dd895c7b2acc79cdbc7810a4315b6562a193d01b3eb0cab9db049e837d85ea"
+				},
+				{
+					"name": "174.tajweed.json",
+					"bytes": 7706,
+					"sha256": "7663509e4f434527b2952b3fb8280dc1cbe5a12b1094a3d2f94cd82fdd0941e2"
+				},
+				{
+					"name": "175.qvl",
+					"bytes": 14148,
+					"sha256": "499a94fdaaa7d97d527bb7576936f5b1fa014ca4a9c07a2b814be700c488fce6"
+				},
+				{
+					"name": "175.tajweed.json",
+					"bytes": 7460,
+					"sha256": "61b60c30210bf8ed02b29c0984b2ee416a1fd671a89dcb6d849485fad743d0a6"
+				},
+				{
+					"name": "176.qvl",
+					"bytes": 13005,
+					"sha256": "d6ac314568d7013e266e52b5b49b5cfb5b68c93a8cd8d475488556e35ea19b8d"
+				},
+				{
+					"name": "176.tajweed.json",
+					"bytes": 8218,
+					"sha256": "77358c4ac728e60b078707a6895c22cbff5a833d26019ea0e4390280361dce1f"
+				},
+				{
+					"name": "177.qvl",
+					"bytes": 11806,
+					"sha256": "92608dd1b3c839b35b2ad54fe4feeef662007babab10421677b6d7e726a0c4ec"
+				},
+				{
+					"name": "177.tajweed.json",
+					"bytes": 6605,
+					"sha256": "83521ae637eab3b38e634423b2e83fc68ca80afbbdd135635d59d19ac3259a17"
+				},
+				{
+					"name": "178.qvl",
+					"bytes": 14215,
+					"sha256": "d19c8e5c0228b7e8a01e7c1fa9d0e11e7e3631870509de0d091e755a558601b8"
+				},
+				{
+					"name": "178.tajweed.json",
+					"bytes": 7722,
+					"sha256": "e8a43f13e83804b41c7f6aacec536cdb52302f4176471820f28f8a6d93e4676b"
+				},
+				{
+					"name": "179.qvl",
+					"bytes": 13685,
+					"sha256": "46c566e559bb49cb785001de2575acedfd1f39d819e00a301ae9f567b12c783c"
+				},
+				{
+					"name": "179.tajweed.json",
+					"bytes": 7627,
+					"sha256": "e0bdb730d78656814112367d8bccabcbefdf91856245d7c22b0a16831877637d"
+				},
+				{
+					"name": "180.qvl",
+					"bytes": 13566,
+					"sha256": "938703f32f49322fe835a3b59164fbececbfd6532cd0f9ebbe1dab19b04d0142"
+				},
+				{
+					"name": "180.tajweed.json",
+					"bytes": 7973,
+					"sha256": "67cc2d87412dfcf49d9560db1b7da96af969fa2964a40f17f93d521d87f7ca62"
+				},
+				{
+					"name": "181.qvl",
+					"bytes": 13062,
+					"sha256": "2b5db5c14747345c16b59c5f566755c028e01172b7fb9da4266a7162af56a65d"
+				},
+				{
+					"name": "181.tajweed.json",
+					"bytes": 7333,
+					"sha256": "70ce54ebf92ffd9a087189df1b3cfc31e578da9888bfbd1e439a7f380417c2d7"
+				},
+				{
+					"name": "182.qvl",
+					"bytes": 13978,
+					"sha256": "69e49100534cf47a4c3155539d5e9fa342825b10fb11e2503d2e3a430e088090"
+				},
+				{
+					"name": "182.tajweed.json",
+					"bytes": 6995,
+					"sha256": "ab94a264e89585fb3fda786780d7874d3dc65b161ef0c698a3fa45ae62958d3e"
+				},
+				{
+					"name": "183.qvl",
+					"bytes": 12974,
+					"sha256": "01af9f74fc1543f735848a2d3c760f354481766c107b4404ecc87abe13ea9335"
+				},
+				{
+					"name": "183.tajweed.json",
+					"bytes": 8104,
+					"sha256": "da1ff2ef60ce26db009a1aeac5a830c3c4e1acf6f43008b42b33fd5a7f917216"
+				},
+				{
+					"name": "184.qvl",
+					"bytes": 13812,
+					"sha256": "6005b419f480e2559605cc51aa7e49b0451bbcb2ba55c2d86757810bac9a8bae"
+				},
+				{
+					"name": "184.tajweed.json",
+					"bytes": 7521,
+					"sha256": "d0d1d5d5efd3a5fcaf042e465ed5ef0d08678a26bc1497a179faa8206be53cb2"
+				},
+				{
+					"name": "185.qvl",
+					"bytes": 14228,
+					"sha256": "2e1a9c516b95a92ea05284c062cc823d220723d6aeb0dd63662718953ea2cdf6"
+				},
+				{
+					"name": "185.tajweed.json",
+					"bytes": 9452,
+					"sha256": "a1b75c2b63769d75d7eaf4311bf1fad6b4122497c782f7969eef7ab3bd071a44"
+				},
+				{
+					"name": "186.qvl",
+					"bytes": 14467,
+					"sha256": "704a419954aa752fc00999a111bb81cdbaca75f0940ccee3f3ce98e754287072"
+				},
+				{
+					"name": "186.tajweed.json",
+					"bytes": 8889,
+					"sha256": "7d06bbbffdb562424958d74af7420986625755b4d90b9ca510f6e0948ddd61fd"
+				},
+				{
+					"name": "187.qvl",
+					"bytes": 13468,
+					"sha256": "16a9613ee652b977554c832821edbd188411b7f62de95cf5d18a1b4bd2bdabb6"
+				},
+				{
+					"name": "187.tajweed.json",
+					"bytes": 8028,
+					"sha256": "bf95647348784b74b92e36cf469d000a9a4d852e6c96b28411e5ed2c380a8da4"
+				},
+				{
+					"name": "188.qvl",
+					"bytes": 13398,
+					"sha256": "952a6fd906d5dc0b2eb2bb17301615556eb146c6fa09b3ab2fd0b2b8793e70ed"
+				},
+				{
+					"name": "188.tajweed.json",
+					"bytes": 7310,
+					"sha256": "f72541651bbc2ae5e703d38e31c6d661dff31bd2cc592f8380c7d97eda611687"
+				},
+				{
+					"name": "189.qvl",
+					"bytes": 14590,
+					"sha256": "487c01919f12f396e28e5f37988388ef435bd6a85dfda999c32fabe5963b6453"
+				},
+				{
+					"name": "189.tajweed.json",
+					"bytes": 7681,
+					"sha256": "14f7673d102471a27187acede303a4882250478e4da5dc661d941e3f64441fe1"
+				},
+				{
+					"name": "190.qvl",
+					"bytes": 13072,
+					"sha256": "38a45cf53108b289b3fde21f6eef31b8094d77171ecb39f8ab30c9af14f5c621"
+				},
+				{
+					"name": "190.tajweed.json",
+					"bytes": 6934,
+					"sha256": "688aad5f9033f7fa15b6d9d5fb85e2bb4d0572a4101248e2115502d17366ed08"
+				},
+				{
+					"name": "191.qvl",
+					"bytes": 11802,
+					"sha256": "cb00726b2d89a84509838661349c85f9becbb20d3f9a403aba387ea2df39fb59"
+				},
+				{
+					"name": "191.tajweed.json",
+					"bytes": 7467,
+					"sha256": "858364a88b39d5b0cee7ca3a30adb530794c8358a36a3ed63d108f73305c7c67"
+				},
+				{
+					"name": "192.qvl",
+					"bytes": 12794,
+					"sha256": "35560fc1cbc757160c88ebe3f4c5fa6e1d975038106b21cfd277719fd33a7039"
+				},
+				{
+					"name": "192.tajweed.json",
+					"bytes": 6360,
+					"sha256": "03287415dec2fdb0244555e86426345acd09fbe5c276266fe90d26fe271e8075"
+				},
+				{
+					"name": "193.qvl",
+					"bytes": 12890,
+					"sha256": "ba687fc29690f44d4970659ce75632c6732858037690965fcc6b3a11c848822b"
+				},
+				{
+					"name": "193.tajweed.json",
+					"bytes": 6480,
+					"sha256": "48ec80af2420b6f88e065afe35dc873ef6c26be6cd455da1baa39ae868464771"
+				},
+				{
+					"name": "194.qvl",
+					"bytes": 13932,
+					"sha256": "79446615e9d31e3223ca8e63f0ec608665d3c42fa95e9c2071b5402b5244d745"
+				},
+				{
+					"name": "194.tajweed.json",
+					"bytes": 6868,
+					"sha256": "e51084022f2c3b65c4d4a0f801c2542c833627d14724a0901f2115cc6094bcfe"
+				},
+				{
+					"name": "195.qvl",
+					"bytes": 12915,
+					"sha256": "fb6b967cfd2b0b480003b124d1f7326965dbf5cc36336e698d637f433f1de87e"
+				},
+				{
+					"name": "195.tajweed.json",
+					"bytes": 7390,
+					"sha256": "b5c4cccda653138a560727b7ae7dffaa5628bbeb84ad7ec9cbb670cda0840620"
+				},
+				{
+					"name": "196.qvl",
+					"bytes": 13673,
+					"sha256": "e2d46b532d7472f61523f92678bc064487e1d702f1422e96414a851ca10a9e7c"
+				},
+				{
+					"name": "196.tajweed.json",
+					"bytes": 7139,
+					"sha256": "d8acfd9c9f2fae9d1874563c71d5de9868bcc63ee5f192d8dec8217556cae3cc"
+				},
+				{
+					"name": "197.qvl",
+					"bytes": 13327,
+					"sha256": "c6d27819cf7d855f8665ca7395d253f2a8c670ffe0497661164a93c77da5381b"
+				},
+				{
+					"name": "197.tajweed.json",
+					"bytes": 7797,
+					"sha256": "a1be7a02615e0e95e0883a1bb5a22d9bd0172f83fa5a8df75a081546ba0ecabb"
+				},
+				{
+					"name": "198.qvl",
+					"bytes": 13765,
+					"sha256": "608704a7b25f8a32a1e547400def90ba8565bec75904c7af40c4ee780e9f532a"
+				},
+				{
+					"name": "198.tajweed.json",
+					"bytes": 7839,
+					"sha256": "89791a0abd595440d3c3834bd3825e3887f9c82543c362d3c7a1d97e16b310bb"
+				},
+				{
+					"name": "199.qvl",
+					"bytes": 13948,
+					"sha256": "41cd3f9ee18e7a7fd35b8d5eec7d2096bb6c02652e51eedbf25e34188cef26dd"
+				},
+				{
+					"name": "199.tajweed.json",
+					"bytes": 7616,
+					"sha256": "13c9d027ac42757fbcc1b30e81fde7f5475247b40cf40220bf58348ad2ca0b19"
+				},
+				{
+					"name": "200.qvl",
+					"bytes": 14814,
+					"sha256": "ca71671bdf730b164bfc54fd8f559ee79ec881cfabc7e7e75f1fd1112d76d22c"
+				},
+				{
+					"name": "200.tajweed.json",
+					"bytes": 9000,
+					"sha256": "86957cc7bf256f2e33f65599a2dc03faacc39960e9b8f69ce69fdd5033a3ea13"
+				},
+				{
+					"name": "201.qvl",
+					"bytes": 13253,
+					"sha256": "dba0a719227f1ba94035f462cf49c96f1d088352b3134ec4ec98ec97eca961d3"
+				},
+				{
+					"name": "201.tajweed.json",
+					"bytes": 6203,
+					"sha256": "8c608f893b9426859b7753991fc58807fd3c76c84c4e46f31b812a56948a863e"
+				},
+				{
+					"name": "202.qvl",
+					"bytes": 13539,
+					"sha256": "d6a7dddc1c9a8d61d89e4113335f5db6dbe3af1840328d6f022c6f69a880b1cd"
+				},
+				{
+					"name": "202.tajweed.json",
+					"bytes": 7835,
+					"sha256": "62766e3a0f2e6dc9fb34bd0ce015135abe65a2f8b37d952aca3fac21505ea9ab"
+				},
+				{
+					"name": "203.qvl",
+					"bytes": 14472,
+					"sha256": "f636022d118410b58253d7e2a6a0dfdd11131a22c34076abde7c08ab5dcd7e80"
+				},
+				{
+					"name": "203.tajweed.json",
+					"bytes": 7857,
+					"sha256": "a4626ad8caed228aa981340892e314dcb0759fac6f9ad64d9987ea8f2bc6ccbb"
+				},
+				{
+					"name": "204.qvl",
+					"bytes": 13428,
+					"sha256": "6a65664966bc66da0341031c7b8110f745904b55e5ff0cdc6bf7c8f6d4308527"
+				},
+				{
+					"name": "204.tajweed.json",
+					"bytes": 7659,
+					"sha256": "a4d0005faabdcb8daec64b8dea9e4a2b4846c0788241840a4c423c89f9a91628"
+				},
+				{
+					"name": "205.qvl",
+					"bytes": 12367,
+					"sha256": "131276d7a274692c050549920db067a40daeeccded2c65fa66974f92a4a4e463"
+				},
+				{
+					"name": "205.tajweed.json",
+					"bytes": 7415,
+					"sha256": "c8183e8c1d6b211a70bdcde2c8448bed03ba9908a275d1114ac2a920d0d29ba0"
+				},
+				{
+					"name": "206.qvl",
+					"bytes": 14373,
+					"sha256": "06cbe7d2d1ccf975d0b0f3567e84d195cea1bba67a00292c3f8f8b953fd318d2"
+				},
+				{
+					"name": "206.tajweed.json",
+					"bytes": 7929,
+					"sha256": "e630a82d51e12942bb3f9e3452dd9cc4d5936c08ff06f0df531f4dbb4bab9dd5"
+				},
+				{
+					"name": "207.qvl",
+					"bytes": 11800,
+					"sha256": "a1d7e84d86204e903dbce768b4ca700c0294a43b6a33184e3e46206fb5321dbd"
+				},
+				{
+					"name": "207.tajweed.json",
+					"bytes": 6484,
+					"sha256": "5c42c0788a9eb6c11ecf9f87695d9985abc6d2b311e6996232a4380f00d6e2cd"
+				},
+				{
+					"name": "208.qvl",
+					"bytes": 12425,
+					"sha256": "b53e5d0e14a211009dc2208276f384d708fa7089067caf8c574b889be286446a"
+				},
+				{
+					"name": "208.tajweed.json",
+					"bytes": 8397,
+					"sha256": "6e4001af3ae85252fbaa14cc4744fcb6664f3e553ed6d7c813a98f98a57e24ff"
+				},
+				{
+					"name": "209.qvl",
+					"bytes": 14390,
+					"sha256": "144a14b172fc4f9b11d29f71a662dbb77d979e20f9759e576b0a003faee740a7"
+				},
+				{
+					"name": "209.tajweed.json",
+					"bytes": 8150,
+					"sha256": "0250b668a23cb5971fb91742d79bd03889bdd09bef8752ef3fa9593f668d6310"
+				},
+				{
+					"name": "210.qvl",
+					"bytes": 12968,
+					"sha256": "4c976d46b07eee2ccd2b33d5f012c6dec8b798afb987bfe9d0f1e486d3d6bf9b"
+				},
+				{
+					"name": "210.tajweed.json",
+					"bytes": 7410,
+					"sha256": "25bda2e44b8477a2055e7c755b885731d792d2cabe110de5e821dd150fcd8431"
+				},
+				{
+					"name": "211.qvl",
+					"bytes": 15139,
+					"sha256": "99108eb90f2226ae3d3124c92d2c3c8ae0403e691c0d78f8255b9315542ece68"
+				},
+				{
+					"name": "211.tajweed.json",
+					"bytes": 9055,
+					"sha256": "dde6a6bcfb5a5fc68bd37f921df43b5f9e192390b3d1beeb6989c91f1dd813ba"
+				},
+				{
+					"name": "212.qvl",
+					"bytes": 14778,
+					"sha256": "10372f3882ec1e2d43b6fe03b3ed6f53cd3dc8e61b7b5151158e22915612f77e"
+				},
+				{
+					"name": "212.tajweed.json",
+					"bytes": 8898,
+					"sha256": "900bc99830e3e2d06b007b93bcecbfb95e43d18a2f869877e50f4ecc296b5ef1"
+				},
+				{
+					"name": "213.qvl",
+					"bytes": 15189,
+					"sha256": "2be9e359823c0835c31c76cf2ebb1a265b6dad5feb19a665f0f35870c7cc7cc3"
+				},
+				{
+					"name": "213.tajweed.json",
+					"bytes": 9895,
+					"sha256": "70a1e6497bd794892b3670c0f092ad4ada1358e2a7bf585f81ff7fe7e40bdc64"
+				},
+				{
+					"name": "214.qvl",
+					"bytes": 14868,
+					"sha256": "24144c737dcfd149b4bf4ba92a539febf7506f06ffcfb6e031326bf4362b3eb3"
+				},
+				{
+					"name": "214.tajweed.json",
+					"bytes": 7984,
+					"sha256": "e54b23ef6a454b9587fa5d139ed3202c46376882ad6c3242c3ea6e4410e3acea"
+				},
+				{
+					"name": "215.qvl",
+					"bytes": 13308,
+					"sha256": "2908c2192f8a96563ca4bdfdc26508228fcb51bc0794db368db8b5e140e950b9"
+				},
+				{
+					"name": "215.tajweed.json",
+					"bytes": 8944,
+					"sha256": "1044db19b680795ee6430f6585cf5b81e12ac7956e18e9b07e947724a00a89ac"
+				},
+				{
+					"name": "216.qvl",
+					"bytes": 12286,
+					"sha256": "ed3ee6b4f58d2fd848b52332e464eb5cb23fa6bdae5f24e3456d13191ccfdd62"
+				},
+				{
+					"name": "216.tajweed.json",
+					"bytes": 6848,
+					"sha256": "3abb5523fe0f0194d8ce14dd7efccfbcbd4bdfc2559271125a37ebe598683a3f"
+				},
+				{
+					"name": "217.qvl",
+					"bytes": 15637,
+					"sha256": "be3509d2c5e993a728212e64cd74ad94a5f8ef70664e02dbf8168e97f944017a"
+				},
+				{
+					"name": "217.tajweed.json",
+					"bytes": 7955,
+					"sha256": "2c5aaa909fa07363659690e6e4eb7722a68a7dd9de864be9df7d88d534dfb001"
+				},
+				{
+					"name": "218.qvl",
+					"bytes": 15015,
+					"sha256": "775aed0179eb25eefda417598f95f0ae1c57ed0ffcbce0e74929a191a1bdd4fb"
+				},
+				{
+					"name": "218.tajweed.json",
+					"bytes": 8728,
+					"sha256": "bb17a4150b490c1045a35f855bc42ab2aa86abb032dc767561fa50ff492997e0"
+				},
+				{
+					"name": "219.qvl",
+					"bytes": 14101,
+					"sha256": "5f585a11be61155c04e7c386122ffa74a6bbed2a2468b5760c8b72831e517951"
+				},
+				{
+					"name": "219.tajweed.json",
+					"bytes": 8073,
+					"sha256": "86a17f4a921a6dbd40cd02948ad2a9c72df12c83d25d211e43a5ef0f3df4de06"
+				},
+				{
+					"name": "220.qvl",
+					"bytes": 14005,
+					"sha256": "ca84e89e4c06dc22ea39be3bcff595cc56132ca12be1d9afdb05f85911fa1319"
+				},
+				{
+					"name": "220.tajweed.json",
+					"bytes": 7605,
+					"sha256": "f9666e8a32b879084571f02e9cc33c0c5fbc279b0354779e34b4073ded91498e"
+				},
+				{
+					"name": "221.qvl",
+					"bytes": 12873,
+					"sha256": "16ffd6c616c189a6e86fa61bae6db4021c55234e201208ac2ec650072ba635d0"
+				},
+				{
+					"name": "221.tajweed.json",
+					"bytes": 7397,
+					"sha256": "9ac565870383bb8e5c87a0dc7886bc7ae8c516ce72954596f9a3fa119ec3dbc3"
+				},
+				{
+					"name": "222.qvl",
+					"bytes": 13144,
+					"sha256": "9838917190ff336cb493672d865f78cf6a615044504848820cbc6963cf4d0c62"
+				},
+				{
+					"name": "222.tajweed.json",
+					"bytes": 7965,
+					"sha256": "7ff7d75acf46c9e393bb15ff86cc36eb81bcdb900447a3d860877013223b6a12"
+				},
+				{
+					"name": "223.qvl",
+					"bytes": 14033,
+					"sha256": "4d00e4e1fb5e65b77296bff86707de288aac3b277c934fb8ed5375e694227916"
+				},
+				{
+					"name": "223.tajweed.json",
+					"bytes": 8111,
+					"sha256": "7b94789be399bee43393537cd0a877d193b784611f2fe5c0aedd338553c6783d"
+				},
+				{
+					"name": "224.qvl",
+					"bytes": 13837,
+					"sha256": "4c7efef347570c3fdb9427b24e827f16e40e882afbe9b4cd3fe529b7b3c403b0"
+				},
+				{
+					"name": "224.tajweed.json",
+					"bytes": 7851,
+					"sha256": "873f754c613fb3b7a22d4f6aca9b72cd873043cbd40c2f54255d6f488f254c04"
+				},
+				{
+					"name": "225.qvl",
+					"bytes": 14102,
+					"sha256": "b03c8067f5ddd5b3e391a064540f3066d2694f599a9503d407889575fe6f75aa"
+				},
+				{
+					"name": "225.tajweed.json",
+					"bytes": 8855,
+					"sha256": "d19e7e628120ab4ec8548dcca303bc9e263d53142f59667a7e7e0b812c963715"
+				},
+				{
+					"name": "226.qvl",
+					"bytes": 13601,
+					"sha256": "122b997fce5e3e9a97b835964eee15516e1999c9e494c2e4aaffed21c76192c6"
+				},
+				{
+					"name": "226.tajweed.json",
+					"bytes": 8465,
+					"sha256": "a64a042648db4f263bda6b32195432c3dbb9ab0c6e5c92a16e912e789eb23243"
+				},
+				{
+					"name": "227.qvl",
+					"bytes": 13942,
+					"sha256": "d7c9564029867962234bd06a190672751642583941f3a8cf3d571bb2edc8f632"
+				},
+				{
+					"name": "227.tajweed.json",
+					"bytes": 7720,
+					"sha256": "274cfeaae4b816025142ea31ba1b06944b28982765ba0ebc41205a9bc1200a2f"
+				},
+				{
+					"name": "228.qvl",
+					"bytes": 14866,
+					"sha256": "4e91ea422a68559a25875e92396945e6e1170a0cbca509a7d162ae3e4e96e24c"
+				},
+				{
+					"name": "228.tajweed.json",
+					"bytes": 9825,
+					"sha256": "003cfe8697638f455862db2801f2a2de1e08f6ae3cd4be1641d8ab93366c79f1"
+				},
+				{
+					"name": "229.qvl",
+					"bytes": 13472,
+					"sha256": "d708c4306e5dbedbec9c68715291323b52998b2d89f1f4545d316cfce83aa0bf"
+				},
+				{
+					"name": "229.tajweed.json",
+					"bytes": 8325,
+					"sha256": "9720b545ae3bac12a9c584b8987771e7e7fc6d6ffc25c84e0edcf9bbfba62915"
+				},
+				{
+					"name": "230.qvl",
+					"bytes": 14336,
+					"sha256": "53bded7170305256b591cd5b35298a21df5f96ce4f446cfba9ca86192d864799"
+				},
+				{
+					"name": "230.tajweed.json",
+					"bytes": 9595,
+					"sha256": "463f23c85b0d0003b75fb4ed0cea0a9db408edab55dc4da901a9369c2472858b"
+				},
+				{
+					"name": "231.qvl",
+					"bytes": 13381,
+					"sha256": "4b0e4f62fc752232128af67eb7728f6eaccba79273a8ea2904fbc2c0fb60e42b"
+				},
+				{
+					"name": "231.tajweed.json",
+					"bytes": 7650,
+					"sha256": "4c0eb0af8a64417d3e46876c12a129a9f14b5810c9d7348121ba21bfe55a5d82"
+				},
+				{
+					"name": "232.qvl",
+					"bytes": 13597,
+					"sha256": "b5651bc6f18d5cd0d690a9b3330bed9a35c8bb1fa3191c1f43a7bb1a757c4477"
+				},
+				{
+					"name": "232.tajweed.json",
+					"bytes": 8516,
+					"sha256": "4b3c0556694b7a64fc548c22b9c3aee0fd5419ac67868ba742b65441dee0c15d"
+				},
+				{
+					"name": "233.qvl",
+					"bytes": 13063,
+					"sha256": "a9fb2770ed7ab973b6928a76be7db35cd1004261c4ee3eb6e8e6e52ebc255060"
+				},
+				{
+					"name": "233.tajweed.json",
+					"bytes": 8686,
+					"sha256": "e1c31657b341c22d5e0b824fab2315ae33b24dc8fffa0d3c14120a37a20999a8"
+				},
+				{
+					"name": "234.qvl",
+					"bytes": 14407,
+					"sha256": "d89aa24c8578c1a43b8010a3fd4a1c899ac725f10e07533157d980c45f1f4ed5"
+				},
+				{
+					"name": "234.tajweed.json",
+					"bytes": 8626,
+					"sha256": "bddd8a05b54038ccb073e98a0c6fa58c632def0c097c76c481e39165db144541"
+				},
+				{
+					"name": "235.qvl",
+					"bytes": 12309,
+					"sha256": "efd01038894d2e897a695359567205e94b2273c38f46511e2b84d10f29e11ba4"
+				},
+				{
+					"name": "235.tajweed.json",
+					"bytes": 7366,
+					"sha256": "9c314f334e3e05e0b5832c84232afe2c2deb547eb5d9106747fcda4011abd77d"
+				},
+				{
+					"name": "236.qvl",
+					"bytes": 13986,
+					"sha256": "dd5c1ad1a677ea17ba08f194df09b40a1295078839727fcd2da65aaa6922fadb"
+				},
+				{
+					"name": "236.tajweed.json",
+					"bytes": 8084,
+					"sha256": "82b7baeec0b756725eaa0a0bd43397924c09fab7d8c83c83bb2a6fa1880201b4"
+				},
+				{
+					"name": "237.qvl",
+					"bytes": 13818,
+					"sha256": "570c660f663e5a926d38ffad286dff6a02dfd279738a7f110f3b45d30f691c5c"
+				},
+				{
+					"name": "237.tajweed.json",
+					"bytes": 8220,
+					"sha256": "284ddfdb4debf9f2dbde598e9e319439e707d9dc156856140d0fe8431b1cdf35"
+				},
+				{
+					"name": "238.qvl",
+					"bytes": 12922,
+					"sha256": "65b960365731db93af1d35de51d4bd9298d5993036611a1b007fc9a04383708f"
+				},
+				{
+					"name": "238.tajweed.json",
+					"bytes": 8246,
+					"sha256": "a2ba4277de590a55c5622a3fa8666751d15b7c96bf8a886ee406581245488df5"
+				},
+				{
+					"name": "239.qvl",
+					"bytes": 15550,
+					"sha256": "aa1b22a8b1317e7df9abbae4bacaed6c6bc07834a24cb10c12e7428289574ab6"
+				},
+				{
+					"name": "239.tajweed.json",
+					"bytes": 9770,
+					"sha256": "6b10024f264c7454a4fb86d0bb9b78106273358ac92566f2bbf275ceb156111e"
+				},
+				{
+					"name": "240.qvl",
+					"bytes": 13429,
+					"sha256": "90c92467991417b99c0c7819df2c1c49f8a1ee3f0d804297e47256d15b9f85a4"
+				},
+				{
+					"name": "240.tajweed.json",
+					"bytes": 9108,
+					"sha256": "2bc3e61de03240f8f165218c4ed250f6fd37d255739e43b5f89cadc477f3e45d"
+				},
+				{
+					"name": "241.qvl",
+					"bytes": 14545,
+					"sha256": "3c564501ff53e399e65bd460c9fb8374625b8af5410d1f8418c4c00b22d53d0a"
+				},
+				{
+					"name": "241.tajweed.json",
+					"bytes": 8979,
+					"sha256": "13385e1f48936450bac53247e9fb8b2eab6b877457c3561dc1ad9e4435b3899a"
+				},
+				{
+					"name": "242.qvl",
+					"bytes": 14492,
+					"sha256": "b80f9321665db7507f6503d472c9f8fa84e2ba018dd4ed176e7c0222e70e9b79"
+				},
+				{
+					"name": "242.tajweed.json",
+					"bytes": 8084,
+					"sha256": "f87ba265b67ef59dc21ed3c9fe50edb9fb8cc82c7cd459d5111a5d9f900ff685"
+				},
+				{
+					"name": "243.qvl",
+					"bytes": 14081,
+					"sha256": "2fcd511908f938207c2fa60194c758e786cbdd656509de3a8742264afa776804"
+				},
+				{
+					"name": "243.tajweed.json",
+					"bytes": 7996,
+					"sha256": "1ff2b0a9b765973b89680ff108646018905d807687e517826b83a235814459b8"
+				},
+				{
+					"name": "244.qvl",
+					"bytes": 13420,
+					"sha256": "ce8f606043cbd5502881b3e6b81f7c941aedb57efc4485f46a72233513077634"
+				},
+				{
+					"name": "244.tajweed.json",
+					"bytes": 8425,
+					"sha256": "ba2edfac73e14fa88e0446151b067f1a057a9addbe46cd614c95fbac3ae7b3ef"
+				},
+				{
+					"name": "245.qvl",
+					"bytes": 13913,
+					"sha256": "a3885abfd44468385047653215431e1254688417a31686a8ab1f4857945527a0"
+				},
+				{
+					"name": "245.tajweed.json",
+					"bytes": 8168,
+					"sha256": "45b44e1becaacbe427812eb10c03903d07f81719838d2f20775688fe329a5da5"
+				},
+				{
+					"name": "246.qvl",
+					"bytes": 13904,
+					"sha256": "774ccdefa1d98e6a38f4884d909d9372df3ad3a014093d127605ce27aa7dde1e"
+				},
+				{
+					"name": "246.tajweed.json",
+					"bytes": 8788,
+					"sha256": "9a2c59692cc6497398f95328d6ccb2b88e2ecaa4d53f86d78b6dfde5c3773552"
+				},
+				{
+					"name": "247.qvl",
+					"bytes": 13616,
+					"sha256": "aa3944a451a2a546eb956eeafe5422096e1d4bf25bea070e758f554bbbb30a76"
+				},
+				{
+					"name": "247.tajweed.json",
+					"bytes": 9497,
+					"sha256": "30b5d0e65e32e99798373146d931d4043db3e068b45bf2d7041d18d6484dcc7e"
+				},
+				{
+					"name": "248.qvl",
+					"bytes": 13025,
+					"sha256": "88fe70f288d3ea404fc29f30098ae2a7d6e1871393a4e7947ba30bb6895ce408"
+				},
+				{
+					"name": "248.tajweed.json",
+					"bytes": 8240,
+					"sha256": "259308eb259900afa8caf982e3baffd761471d2eae6acefd329ae396df87d197"
+				},
+				{
+					"name": "249.qvl",
+					"bytes": 11787,
+					"sha256": "3607beb3a4534a4cf522a473e739224945aa6f7262496384ca66837b2a5ee69d"
+				},
+				{
+					"name": "249.tajweed.json",
+					"bytes": 8788,
+					"sha256": "5fa1666fc5530e1d23e6d56ec0486435b70f83dd9901c0a55bd67cc76a3f344e"
+				},
+				{
+					"name": "250.qvl",
+					"bytes": 13393,
+					"sha256": "65fcd5d59c818a54adbc738b367134eb28493bcf5eb7c6ad93e79dc04ad09fdc"
+				},
+				{
+					"name": "250.tajweed.json",
+					"bytes": 8339,
+					"sha256": "c295351b4e0dae2ce638d51af21e90b6ed5662c69df90c8a9a34aa0ebb82fc53"
+				},
+				{
+					"name": "251.qvl",
+					"bytes": 15584,
+					"sha256": "ba6e8485d0afe862da0519660c303064e03b2380be81fb61bd1f786bf70bf038"
+				},
+				{
+					"name": "251.tajweed.json",
+					"bytes": 10044,
+					"sha256": "c36562af20ddfc85acf3eae698d9b59cf98c2ce49021253929509f8743ee7b9e"
+				},
+				{
+					"name": "252.qvl",
+					"bytes": 15354,
+					"sha256": "584a94683e39fe4382db4221c064a9c46e5732a0eda43781bd9ea15f4ac27402"
+				},
+				{
+					"name": "252.tajweed.json",
+					"bytes": 10670,
+					"sha256": "bf95872514e1ca612f0ebd215337a7770f5733c3ba0601234173b9a2bfa67ef6"
+				},
+				{
+					"name": "253.qvl",
+					"bytes": 14423,
+					"sha256": "cf97861a657c00e0aae8b306eb077a8c445a2ff63221586f9a7c0f2aa4f2a881"
+				},
+				{
+					"name": "253.tajweed.json",
+					"bytes": 8000,
+					"sha256": "94f5a57a51f612a3c078ba30d73fd7134afbd9f2bb5c84ffa9ba387113c0b7fc"
+				},
+				{
+					"name": "254.qvl",
+					"bytes": 14377,
+					"sha256": "c67f809c637027b359557fbefe86555a972da80ee6b85d566a9f36e44c99410d"
+				},
+				{
+					"name": "254.tajweed.json",
+					"bytes": 8314,
+					"sha256": "9194bcbf3efb9c6b8778c89460c66977ce646c8eb5454799a673a829b0941a2a"
+				},
+				{
+					"name": "255.qvl",
+					"bytes": 10545,
+					"sha256": "ebfb6f304e1ab35c3975eae8412c0e6cdfe40d2a1642e79c31956d27d6615ff8"
+				},
+				{
+					"name": "255.tajweed.json",
+					"bytes": 5445,
+					"sha256": "ea520053dca4098a1b4f56246667bfc0d824acc80ec72a8602caf4c95b6a2e56"
+				},
+				{
+					"name": "256.qvl",
+					"bytes": 12812,
+					"sha256": "9e9e6de88280fe8949bb066990c2a2eff893256c5de5e4c1adcc23db7836f9d7"
+				},
+				{
+					"name": "256.tajweed.json",
+					"bytes": 7042,
+					"sha256": "a9a5655f03ad57114892eeb38b78c6ee826c9b93c1584f65c341d629265ba4db"
+				},
+				{
+					"name": "257.qvl",
+					"bytes": 13538,
+					"sha256": "d532beab43789bd225a7c768e0a6892882bf2b702e7d800b1047cf44fe8eabf8"
+				},
+				{
+					"name": "257.tajweed.json",
+					"bytes": 6966,
+					"sha256": "d668147af104a374e95284cf1c2f5b792748a962d37f74a327320a8e2099f928"
+				},
+				{
+					"name": "258.qvl",
+					"bytes": 14063,
+					"sha256": "2333ec99eb06bf7b3e06c09e086cc7cf57a2e302698b610578eddc8e6975d020"
+				},
+				{
+					"name": "258.tajweed.json",
+					"bytes": 8312,
+					"sha256": "e7a3c1f19a1efba4d864b71465b088cb506ff7184be8b230cb95d0b21feabf87"
+				},
+				{
+					"name": "259.qvl",
+					"bytes": 13539,
+					"sha256": "3de244cf1ae5a79c679c6e579b188b50a4f478fea878a5ef86fce16c8461bf48"
+				},
+				{
+					"name": "259.tajweed.json",
+					"bytes": 8982,
+					"sha256": "d8980d66f7679c4d4d7d84a5699d41f1533840bb776a872ef932e27ab9e5ad85"
+				},
+				{
+					"name": "260.qvl",
+					"bytes": 13001,
+					"sha256": "ec0cfd0fc9688c41106694512a06fcaa3c8034db6ecc584cd6bd82191a75655d"
+				},
+				{
+					"name": "260.tajweed.json",
+					"bytes": 8781,
+					"sha256": "f97156a025c7a5af7d4390b3290df6fdb380112888e15b60ae869805de3d96a0"
+				},
+				{
+					"name": "261.qvl",
+					"bytes": 12874,
+					"sha256": "49228794b8bc5eb4a4ac922b01626254b5b40fcd5c96c3042a37a1ed37d3e9a5"
+				},
+				{
+					"name": "261.tajweed.json",
+					"bytes": 8266,
+					"sha256": "291665b0fb467e7da6c2c9a4bfcd9c3cb3cb31c5aa474822d34a2467cbc01174"
+				},
+				{
+					"name": "262.qvl",
+					"bytes": 12154,
+					"sha256": "4444b584335c7685c907242b17f812075ad25131fcd0741d0cbe5f52e268dc1e"
+				},
+				{
+					"name": "262.tajweed.json",
+					"bytes": 5978,
+					"sha256": "55779c4e49792088984a38835c9adf813a69739e3e80b50969e767e71a432d4d"
+				},
+				{
+					"name": "263.qvl",
+					"bytes": 14663,
+					"sha256": "c4ef37d593e18ac46d86a4415a0b75873d4868402d33fa28aba90df5779a4785"
+				},
+				{
+					"name": "263.tajweed.json",
+					"bytes": 8831,
+					"sha256": "a20a712d034a0e11ecd681248d5442a390fb7c54b2e4ce3134e3f8badcf1b382"
+				},
+				{
+					"name": "264.qvl",
+					"bytes": 13103,
+					"sha256": "9d2d57491311d013b516d69195e83ddcc72b085546e452f65e3b8cd47eef72e5"
+				},
+				{
+					"name": "264.tajweed.json",
+					"bytes": 8359,
+					"sha256": "09c5f1b9c5892970bc5995d96edeeb27eae3f51599e92fca3a019a6d1620b766"
+				},
+				{
+					"name": "265.qvl",
+					"bytes": 13293,
+					"sha256": "1d27e2e9a266eba7acdd71b772bc73168b36200adc4ce8d313602cc37b7daf6a"
+				},
+				{
+					"name": "265.tajweed.json",
+					"bytes": 9376,
+					"sha256": "a58302c22cfddc9bf86699cc3b4bf3ce1bcf802abff2b72bad3d7e46ce8fca8c"
+				},
+				{
+					"name": "266.qvl",
+					"bytes": 15404,
+					"sha256": "0ede91646a495b3c1efcf5659cef0046c18f5031d6487f7dc83bfe85a67b0a7b"
+				},
+				{
+					"name": "266.tajweed.json",
+					"bytes": 7840,
+					"sha256": "5a5298519eb9c605d4797786cb48844cedd770d3229977f64c4364f2ca3a766b"
+				},
+				{
+					"name": "267.qvl",
+					"bytes": 11905,
+					"sha256": "e033ad1f69df90bbe62b16804d0e46f263cdb2b7f482b9c6dba90dd10b92e9a6"
+				},
+				{
+					"name": "267.tajweed.json",
+					"bytes": 6270,
+					"sha256": "bd30d3b40fbfb311fda74a37527e4f07665f4e3fe173de0add27e48a9b35320b"
+				},
+				{
+					"name": "268.qvl",
+					"bytes": 12297,
+					"sha256": "794b8d9cd29e9a2852c9666e90db1dc274200316748c3198a9d56fa4e9805e90"
+				},
+				{
+					"name": "268.tajweed.json",
+					"bytes": 7405,
+					"sha256": "dffd17b635fb3eb7a984d8ddb9437bc958ee275cba9f13059692c3029cf9a7d0"
+				},
+				{
+					"name": "269.qvl",
+					"bytes": 13016,
+					"sha256": "45937d4b1aa0c8a4f25c48e822736abe9c4662a39d9f179e107dd97b9499bac9"
+				},
+				{
+					"name": "269.tajweed.json",
+					"bytes": 7903,
+					"sha256": "d1d09fb3f34eb9ffd9ffe43565a8c2dd39837e76935e54b4d9d32714562d52fd"
+				},
+				{
+					"name": "270.qvl",
+					"bytes": 15244,
+					"sha256": "3e61e3821a477d6cf5fd46956a9072246df09e3685efdce1cc52eb725fe07132"
+				},
+				{
+					"name": "270.tajweed.json",
+					"bytes": 8351,
+					"sha256": "922f2b9f9790891b0402d93847006f7dab1aab1c3936601df7731902ab9ffde6"
+				},
+				{
+					"name": "271.qvl",
+					"bytes": 13650,
+					"sha256": "e227a5cba33247a7901a55b8b4aad366b9060ebe0c778cbd95a7003a3d414853"
+				},
+				{
+					"name": "271.tajweed.json",
+					"bytes": 8418,
+					"sha256": "009b0912a3235e673b1edb78bc2573ed94f7a6584bab6b897e88cef40dc4efa0"
+				},
+				{
+					"name": "272.qvl",
+					"bytes": 14127,
+					"sha256": "17c1e14fd5c7d25b85dcfeac2429c5173d3612ebfcb78709f78bc3362b583ab1"
+				},
+				{
+					"name": "272.tajweed.json",
+					"bytes": 8312,
+					"sha256": "5fb3300e5e757a338ff9d312f8c0d22f218620cd8cca5ebee27291cfc5c783b9"
+				},
+				{
+					"name": "273.qvl",
+					"bytes": 14751,
+					"sha256": "668cd9148af6835c07abad2653591626adf8949c6b661f3d85d2d3abd6bb109f"
+				},
+				{
+					"name": "273.tajweed.json",
+					"bytes": 8104,
+					"sha256": "a0348bda0dafa56e3455f842b841fffc7817cf9373b6df4455f325fb0c77e98f"
+				},
+				{
+					"name": "274.qvl",
+					"bytes": 15303,
+					"sha256": "6060b42f625e6f8a8402656fce835ccde44676154233ade21a609c89ae0268fd"
+				},
+				{
+					"name": "274.tajweed.json",
+					"bytes": 9361,
+					"sha256": "ff608f389d10f1b4b08f2141e65e7439cc420c392446d56e3d64746364b3c34b"
+				},
+				{
+					"name": "275.qvl",
+					"bytes": 13038,
+					"sha256": "248c14fccd6a043a6a161a554c2667309f124acc409ed50209099e39458eb4e9"
+				},
+				{
+					"name": "275.tajweed.json",
+					"bytes": 7521,
+					"sha256": "1049df22974299a53bd0fb90f28beaa5c3a35a24b4fd211710a614bbc28ef1e5"
+				},
+				{
+					"name": "276.qvl",
+					"bytes": 13648,
+					"sha256": "96dcb05d2e825ff7b34989097cd7fd39d2d4fbd404c9eeee59df94d589cf5784"
+				},
+				{
+					"name": "276.tajweed.json",
+					"bytes": 6393,
+					"sha256": "6d0f24e3412fd94f65d4e690ff7802dc29649c51135ab30ecc438485b4ed17f0"
+				},
+				{
+					"name": "277.qvl",
+					"bytes": 14144,
+					"sha256": "7ff60b33927e4586ad96ef6518fe2a2c93a6670c7e1d4bc691733a23a8a46364"
+				},
+				{
+					"name": "277.tajweed.json",
+					"bytes": 6877,
+					"sha256": "26c691bc586213e0c80ddce446c787407c387ef3578f685f8645dd2aa7d27d74"
+				},
+				{
+					"name": "278.qvl",
+					"bytes": 13942,
+					"sha256": "18940d0c832815817c7e0d9e0f3143b48be836d9dd66fc118195d4c044e33db6"
+				},
+				{
+					"name": "278.tajweed.json",
+					"bytes": 7281,
+					"sha256": "f5ce4ea07f56e93835ace9120d2ac422180944cccbce2c3100285b8fde4c9e2c"
+				},
+				{
+					"name": "279.qvl",
+					"bytes": 12014,
+					"sha256": "24658f937e28043325c409eebefb85e687a9db8d5b1bf0c7296bdd5c73f2efaa"
+				},
+				{
+					"name": "279.tajweed.json",
+					"bytes": 7254,
+					"sha256": "f9980ae89ce431db493c0c2a786b5d83dc989fdb1aec1864cb4a2fc4b2008c79"
+				},
+				{
+					"name": "280.qvl",
+					"bytes": 13710,
+					"sha256": "93716f2cdfbb66306df13404647d001588318989721937185b75e9c6fd0226af"
+				},
+				{
+					"name": "280.tajweed.json",
+					"bytes": 7934,
+					"sha256": "18363e8fd628c942dc6b7adc1d2b6d550ea3995f5e5c452e7c1f4db7481cdcee"
+				},
+				{
+					"name": "281.qvl",
+					"bytes": 14325,
+					"sha256": "4f392d2cd1bdcfb2b1efe2d0b192cae8b3459f340534632ccee2d45cd54272ae"
+				},
+				{
+					"name": "281.tajweed.json",
+					"bytes": 8222,
+					"sha256": "f84a0c1574457626cedd56e0cdb2219d46c8642b1321697388a1978299c5bb2a"
+				},
+				{
+					"name": "282.qvl",
+					"bytes": 12156,
+					"sha256": "1f059cd244580d88c4ec103b4b21c4e43573e6c01aff3a7bf597cc6a061c834f"
+				},
+				{
+					"name": "282.tajweed.json",
+					"bytes": 5140,
+					"sha256": "84c3fe530962395341eb271c3c592628ff3559993dfbb0a33edc01879cc392b5"
+				},
+				{
+					"name": "283.qvl",
+					"bytes": 15467,
+					"sha256": "65fa9b6aaccfcbe4634bccdbf5230e1a229e299fa8926a0e94bc39920aac117c"
+				},
+				{
+					"name": "283.tajweed.json",
+					"bytes": 8224,
+					"sha256": "8a8175cbe87bc67a11a2a7704c6f31e02a22f135ba3bcd0e9e9e226bc925ba84"
+				},
+				{
+					"name": "284.qvl",
+					"bytes": 14304,
+					"sha256": "d905a3288355e7df9b7c915d118ebe3f57f9c845a5154eb2eaf5039e624bdfea"
+				},
+				{
+					"name": "284.tajweed.json",
+					"bytes": 7484,
+					"sha256": "eb9dc719da345780dce5dbf4c6fc694f0e2882fee8acfd5b9dd1fe1b31f81ffc"
+				},
+				{
+					"name": "285.qvl",
+					"bytes": 14409,
+					"sha256": "2966502af56e20053ab050a734ee69ae8d64d83f008cf231bebfc658737f15f4"
+				},
+				{
+					"name": "285.tajweed.json",
+					"bytes": 8941,
+					"sha256": "022da0125b587bb77a6941d9c89be8fc424554eaaea68fb38f3baac459304030"
+				},
+				{
+					"name": "286.qvl",
+					"bytes": 15483,
+					"sha256": "12f24dfc3912786d9c2b9569d28e7799a08891555309d199591cfb0c1225b7b1"
+				},
+				{
+					"name": "286.tajweed.json",
+					"bytes": 8554,
+					"sha256": "a4a25d2c39aaa46805cff0c72d4f25d8b8fbfab17d27262e6016777b1b190015"
+				},
+				{
+					"name": "287.qvl",
+					"bytes": 13605,
+					"sha256": "28eca683879e9dc200a8ed92928a83c04828c68835f96405cb491b07d228f725"
+				},
+				{
+					"name": "287.tajweed.json",
+					"bytes": 7273,
+					"sha256": "ebd37bf4bf3276c085b475078fd441abad76fe954833c7c8e62af47da58d9087"
+				},
+				{
+					"name": "288.qvl",
+					"bytes": 13759,
+					"sha256": "dbc8fdbce5fef0184a3ba6a4ba7c47a05a89d3874bb1805ba0e065045b565563"
+				},
+				{
+					"name": "288.tajweed.json",
+					"bytes": 7178,
+					"sha256": "c005f90d0364d978ba7a40878db094d80bef15d7255b7c9e86f1feeed5c3ec00"
+				},
+				{
+					"name": "289.qvl",
+					"bytes": 14227,
+					"sha256": "bad1c075755f2b6af6121870076ca87dc1d05b018be7dc26d4c6bba3a24006d3"
+				},
+				{
+					"name": "289.tajweed.json",
+					"bytes": 6469,
+					"sha256": "4a9436b354f65ee92414bd611aa2a3b121ad5350a5f71186873749c53f51ad09"
+				},
+				{
+					"name": "290.qvl",
+					"bytes": 13494,
+					"sha256": "1a46eba1cda639f74c0abcc51b38ed4a7920c3a72f257b9a6f48d385aa382663"
+				},
+				{
+					"name": "290.tajweed.json",
+					"bytes": 7959,
+					"sha256": "d6d9a00748fa16fc300b61f1dca1bc0a02ae22b66b08855e887e80fefa6bfcb6"
+				},
+				{
+					"name": "291.qvl",
+					"bytes": 13734,
+					"sha256": "ac649f84de5841e5cc2d1f204bc7b0a0bef027eb45cd3bf5453dc37693af30ff"
+				},
+				{
+					"name": "291.tajweed.json",
+					"bytes": 8329,
+					"sha256": "19d82b855ad1d9331b6c6a1b110350151c0435b5a9c40d14522cbba8e3bd465a"
+				},
+				{
+					"name": "292.qvl",
+					"bytes": 13783,
+					"sha256": "54f38127702a70dadec6b9a6b542705cd078d4440e7ae538708b7a689257434b"
+				},
+				{
+					"name": "292.tajweed.json",
+					"bytes": 8874,
+					"sha256": "8ad58ab8135e375009a9d313451d251d6228f698c96a16f990be8b131aac16e3"
+				},
+				{
+					"name": "293.qvl",
+					"bytes": 12905,
+					"sha256": "72abd5fa882eeb4f66a546e1eea8b2746f0b0f929940c716f34cb2c6921edef9"
+				},
+				{
+					"name": "293.tajweed.json",
+					"bytes": 7694,
+					"sha256": "1e062c449443c566a8ce2db4a558044554ba5194640500b83715633ab066ddc3"
+				},
+				{
+					"name": "294.qvl",
+					"bytes": 13897,
+					"sha256": "ff0960c669a8a53fcc395b0a0dee793425e987ff9e1972881e645a78a16621ab"
+				},
+				{
+					"name": "294.tajweed.json",
+					"bytes": 6514,
+					"sha256": "f6106a396f086535752911e3b2e733039e6c1d74a5290ccbf4a03fe9554b9bdc"
+				},
+				{
+					"name": "295.qvl",
+					"bytes": 14118,
+					"sha256": "f56598ca4c6bf6411cbf088674ed5528fa785666eb430d4ee1ae3c0ee0cc7a82"
+				},
+				{
+					"name": "295.tajweed.json",
+					"bytes": 6566,
+					"sha256": "99868e8a4319558aa84b3ba74cd8a462f678bb5e805d0d94644d8e13fb1e8d03"
+				},
+				{
+					"name": "296.qvl",
+					"bytes": 14124,
+					"sha256": "982bee7fdd3556dc2071a269ef90f99e3d1561c5cfaacf1e64c0f8c35e6f6135"
+				},
+				{
+					"name": "296.tajweed.json",
+					"bytes": 7010,
+					"sha256": "217df224f7f5a72d00ae6f9f5251830ab16e094bef554099cb1b469689c3b8db"
+				},
+				{
+					"name": "297.qvl",
+					"bytes": 15079,
+					"sha256": "a9553abb72ce1c7bcb3d61ffaeccbeadc7bdc3f994361fe16aa7be9d56f2f333"
+				},
+				{
+					"name": "297.tajweed.json",
+					"bytes": 7949,
+					"sha256": "ff7a725bb6020a56852ca652a5a3783e9003dc9ceced600b821dda94542674ad"
+				},
+				{
+					"name": "298.qvl",
+					"bytes": 14559,
+					"sha256": "540a0f9ebcbd997a5021dfcf0eaa9e745731540c48ffc5c962fb1db49125c276"
+				},
+				{
+					"name": "298.tajweed.json",
+					"bytes": 9020,
+					"sha256": "05ebb4eb2c194395f4b64f031aaaffe2bdad73dea2d8ec25f52008d5d6edde41"
+				},
+				{
+					"name": "299.qvl",
+					"bytes": 14535,
+					"sha256": "e026851eee0ce8ac0b74c5dc8d776d63c6fcbbc9ea8aeff493884abc731e8e69"
+				},
+				{
+					"name": "299.tajweed.json",
+					"bytes": 7576,
+					"sha256": "d7d6854b2981a25b8aa5c85c97f48db4001f8093faad9fae677eeb329170b512"
+				},
+				{
+					"name": "300.qvl",
+					"bytes": 13711,
+					"sha256": "d44768b09f3edea523ccb807be21039b8087011c438aebccde4a77529cc2082f"
+				},
+				{
+					"name": "300.tajweed.json",
+					"bytes": 7906,
+					"sha256": "b5541b1bbc291b4f171b425fd3ef8210e06726b7cb9cce527a1549271ef4b369"
+				},
+				{
+					"name": "301.qvl",
+					"bytes": 14952,
+					"sha256": "ae80aa88403b1e96bb27d9e8b4b630cff8d30b74c2f596399999112e34d462c1"
+				},
+				{
+					"name": "301.tajweed.json",
+					"bytes": 8147,
+					"sha256": "fb4b04b674fa53d463735913c567eafa726f5b51680f78d60b993990b6cf7069"
+				},
+				{
+					"name": "302.qvl",
+					"bytes": 15217,
+					"sha256": "aa947d36c6233c5100e9d0ce0cbdc1aedec4ca9489fb6f84bf32ea7e47fba8fb"
+				},
+				{
+					"name": "302.tajweed.json",
+					"bytes": 7875,
+					"sha256": "5b9865c4534f850693f80e21fe21307a7a3016ca2c88b4fb5267464012e28511"
+				},
+				{
+					"name": "303.qvl",
+					"bytes": 15243,
+					"sha256": "82523d2d01d8a0190705e0422841175223f44812747b556ed1cd5c80e747bd76"
+				},
+				{
+					"name": "303.tajweed.json",
+					"bytes": 8171,
+					"sha256": "5d91eec3869a5cf54d97c6a9d1eeb608fbef1377bd424215bad5013f431d7c05"
+				},
+				{
+					"name": "304.qvl",
+					"bytes": 16137,
+					"sha256": "410da421bf5f2a067da5c096fedaad8008904f561e2f1b65427abdfb0fae7b55"
+				},
+				{
+					"name": "304.tajweed.json",
+					"bytes": 8194,
+					"sha256": "1e480b8496e97cfb2beb8a2ea8d51b7033f863861c719199c772253679cbb40d"
+				},
+				{
+					"name": "305.qvl",
+					"bytes": 10163,
+					"sha256": "560e6164b20e9c3b42ad64c9ff922bfbc1ca07c88ab1bb535c2189d3ee0c3ea4"
+				},
+				{
+					"name": "305.tajweed.json",
+					"bytes": 6365,
+					"sha256": "298f71fb5d0254213a1f30fefe2113fc8ae4688a8f126351d705042ce3154464"
+				},
+				{
+					"name": "306.qvl",
+					"bytes": 13791,
+					"sha256": "10be422ea1f32176f67fc064de5315de9e922fbb437702541732b374e6297013"
+				},
+				{
+					"name": "306.tajweed.json",
+					"bytes": 6751,
+					"sha256": "37ba354340600bcc5bd744255944109bedbd2357ee4a014ed09a215f8c879c97"
+				},
+				{
+					"name": "307.qvl",
+					"bytes": 13864,
+					"sha256": "e06baf4980c4bcf2416ce3c71cdc7a5c40bc484f20855e3bb97c7866308d6076"
+				},
+				{
+					"name": "307.tajweed.json",
+					"bytes": 7689,
+					"sha256": "bbecf6cb03dab703c56ce004e5e58649ba0cf2e67471b6bffa3d6c0b11d08311"
+				},
+				{
+					"name": "308.qvl",
+					"bytes": 14331,
+					"sha256": "98db577e1528d0411d5d15828675c1cdd97607bb3a7681922ede0e8c69bb8b49"
+				},
+				{
+					"name": "308.tajweed.json",
+					"bytes": 7822,
+					"sha256": "c55737dedff5c94b333b495b212b5a57be611b35d0a98f229d9fa37711ea3364"
+				},
+				{
+					"name": "309.qvl",
+					"bytes": 15048,
+					"sha256": "f8a0e8c0343e8650712c303097acbc2036b967f4dd89a1d37307e5ccaf8a93bf"
+				},
+				{
+					"name": "309.tajweed.json",
+					"bytes": 7988,
+					"sha256": "78985866fca06f15496bc208eb6bd7c674d9c3b4d47b03bbf00bb2ed652e028b"
+				},
+				{
+					"name": "310.qvl",
+					"bytes": 14104,
+					"sha256": "900c446a62ddcac1f0be8abb98ceeb50c270e4dc9661efab7f158f55208bbcde"
+				},
+				{
+					"name": "310.tajweed.json",
+					"bytes": 7994,
+					"sha256": "f53551cb715f187e9846c8a11b13144422f1f2744e98bb47490f69c25f0611e9"
+				},
+				{
+					"name": "311.qvl",
+					"bytes": 12875,
+					"sha256": "f8c83a5ebe120053bda4adb9b3e0dc61d4daf5062e4a6cde0c015606aedb83f4"
+				},
+				{
+					"name": "311.tajweed.json",
+					"bytes": 6430,
+					"sha256": "2731ef7efa1ab2f8fb4ee46fa632e395386e16df24ac687e3964930ff9e558c8"
+				},
+				{
+					"name": "312.qvl",
+					"bytes": 11213,
+					"sha256": "0bb91ae2d368bbd1db087ed94380ce6f09bc1c34d608e78477a5cf123fb78001"
+				},
+				{
+					"name": "312.tajweed.json",
+					"bytes": 6347,
+					"sha256": "873cc0bf8105ebd6d683a3dcf6f1e04e9ba5217d6b331ef0c799ca5426eee4d6"
+				},
+				{
+					"name": "313.qvl",
+					"bytes": 12734,
+					"sha256": "1e5053ab00c15a0bd9b3cd7b4543466af1b756db93d1c96338c3e3863c95ab0a"
+				},
+				{
+					"name": "313.tajweed.json",
+					"bytes": 6163,
+					"sha256": "5a562f10fa06e0d7064f8a7aec2930bf44bb5bac060881ef0c7ff5ad2e115219"
+				},
+				{
+					"name": "314.qvl",
+					"bytes": 14704,
+					"sha256": "9846d1dd6cea29e756b213031f55466353fa5a4a190f6a46cd4821af765b2454"
+				},
+				{
+					"name": "314.tajweed.json",
+					"bytes": 8032,
+					"sha256": "c03590051942e5a7d2221d04da3dd4a2ea14956d2866129e0e415b2bcda9648e"
+				},
+				{
+					"name": "315.qvl",
+					"bytes": 14404,
+					"sha256": "8fd4ac9aa6a8440b7c4da7a67e56a62b00ef00434b4a848528cfec162fb21ccc"
+				},
+				{
+					"name": "315.tajweed.json",
+					"bytes": 7177,
+					"sha256": "5098a199b16d1f103ddb43b4380a5afc743b08bae244ac629369aa5569c40b73"
+				},
+				{
+					"name": "316.qvl",
+					"bytes": 15283,
+					"sha256": "5bfe0dde1a5d2f935892bbbdcd144bb01e0960069c7e6caeceb1e7aa156b5695"
+				},
+				{
+					"name": "316.tajweed.json",
+					"bytes": 9767,
+					"sha256": "9806c1f436204ff10bd7c2009778ce01feb76afc38cbf847f962292606cfdbef"
+				},
+				{
+					"name": "317.qvl",
+					"bytes": 14394,
+					"sha256": "14724c699aca9c050731b96a9d9914ff703a2cbb10351a47109f2b2267ec13db"
+				},
+				{
+					"name": "317.tajweed.json",
+					"bytes": 8157,
+					"sha256": "b45de2b8239715c91d0952e3e0b8deb78300336e49cbb1bd35ee8e7b77ad0460"
+				},
+				{
+					"name": "318.qvl",
+					"bytes": 13588,
+					"sha256": "9b3bc0bb8c7e9070a4db58d7140622e4ffca46f1f661c0808cf667205adcb23d"
+				},
+				{
+					"name": "318.tajweed.json",
+					"bytes": 7913,
+					"sha256": "ead245c25f655412980e0c25cb7f107fb519da53e5313565805adc74e5c5f2d3"
+				},
+				{
+					"name": "319.qvl",
+					"bytes": 14400,
+					"sha256": "dfbb5543356f5cba9022f8fc069b64bdb1ba56f4009a3b6797a66ed542dd5d2b"
+				},
+				{
+					"name": "319.tajweed.json",
+					"bytes": 6233,
+					"sha256": "3bc29132f4357a7f2742da44cc2418f5f1d6f569152054e91b7ea5cbf044f8ff"
+				},
+				{
+					"name": "320.qvl",
+					"bytes": 13446,
+					"sha256": "991f0aea129d6dace210a6647abe5829bd7e14de47913273dbe0a60c3e1a9cc2"
+				},
+				{
+					"name": "320.tajweed.json",
+					"bytes": 7494,
+					"sha256": "d3798bf7176b99ebeab16f4fc8e87b388f79b4fdb3df067da5d60eaa86b5d2f2"
+				},
+				{
+					"name": "321.qvl",
+					"bytes": 14667,
+					"sha256": "73b785b6a415bd64ee1692d544a9f0d188c47336c90c128e5d060c3a66a7bee3"
+				},
+				{
+					"name": "321.tajweed.json",
+					"bytes": 8704,
+					"sha256": "30c104abadf9f837050699eb6cb3f8f90af01c6d9b06a4d92d8d92ac138fab88"
+				},
+				{
+					"name": "322.qvl",
+					"bytes": 11906,
+					"sha256": "f67582ddb7f9a09ef4e47679acd2303796069522ee902e3b0a4a79e6775c135a"
+				},
+				{
+					"name": "322.tajweed.json",
+					"bytes": 6150,
+					"sha256": "17b01878a95af7ea526d310b25a8d744d5f2331f0cd662e04cdb02479c90a5ea"
+				},
+				{
+					"name": "323.qvl",
+					"bytes": 14505,
+					"sha256": "bc57d4ca667c2a76b00dcfc8c4bfa935f94df0d39fe33d0058ea2122d431c347"
+				},
+				{
+					"name": "323.tajweed.json",
+					"bytes": 8353,
+					"sha256": "eb6c30bdaf2cd28734d1d704de9e31498adc6878913847e84d2d45cfb6db7d7d"
+				},
+				{
+					"name": "324.qvl",
+					"bytes": 13998,
+					"sha256": "189a7cf62b6cb20b53428183adc19b467c09b121eebbf80162bec7857bc3873b"
+				},
+				{
+					"name": "324.tajweed.json",
+					"bytes": 7804,
+					"sha256": "dd253a3906f049e38b840878b7d7f9b7fccdbb83013004c31bc6aad5df05f7cc"
+				},
+				{
+					"name": "325.qvl",
+					"bytes": 12392,
+					"sha256": "c7afe319f039546cad502ab47d84c14da3f89fef97e5764051c72ec1c22da9a5"
+				},
+				{
+					"name": "325.tajweed.json",
+					"bytes": 6472,
+					"sha256": "78d10d7f81d4323251c00a3496859bbdec382ad4907a5d37a1d9a828af2cce98"
+				},
+				{
+					"name": "326.qvl",
+					"bytes": 13653,
+					"sha256": "7821fb2df40042df10e66e363f9f92a4cbbdb69a5915244b756015d960c3814a"
+				},
+				{
+					"name": "326.tajweed.json",
+					"bytes": 8621,
+					"sha256": "496ed163a2f766c5f14c7af165cf2e1e54ef1d452a8299a9620e0b5ab54b0831"
+				},
+				{
+					"name": "327.qvl",
+					"bytes": 13933,
+					"sha256": "6ccb909030a2100addfe5ed533b141c266bc2028b1d44ebb527666e30e4b2f58"
+				},
+				{
+					"name": "327.tajweed.json",
+					"bytes": 7249,
+					"sha256": "376eefd7f03584547ac30c6a807147a3ff00c0c94b57c2599ad296fd865e50cd"
+				},
+				{
+					"name": "328.qvl",
+					"bytes": 14216,
+					"sha256": "c0a9e2406adf15580900b51da64cceff3d225a80185ce1a6ae20655d36886760"
+				},
+				{
+					"name": "328.tajweed.json",
+					"bytes": 6834,
+					"sha256": "bb13eb66c8da309fee6ce885be9f9cbb222ebf301bc709214907c7cb09a23167"
+				},
+				{
+					"name": "329.qvl",
+					"bytes": 12472,
+					"sha256": "e9f15ee099bf6e2994d6ab64c7abd59a3d69eff2a2672fefdb97e3405147f9fd"
+				},
+				{
+					"name": "329.tajweed.json",
+					"bytes": 7455,
+					"sha256": "ca26132e9a0f6f2291d43191e0e38d9804240834e0e13560b79584dd48256fd1"
+				},
+				{
+					"name": "330.qvl",
+					"bytes": 11962,
+					"sha256": "1e8c66dc9636ea1449ae8e5fad99e9889ebf6a94ec3a9238f3c55b392ed23ad2"
+				},
+				{
+					"name": "330.tajweed.json",
+					"bytes": 6325,
+					"sha256": "d6c6c700e991846c9fc1dbad1306c342e12c0e2c92523a08223214bbda8e1d62"
+				},
+				{
+					"name": "331.qvl",
+					"bytes": 11849,
+					"sha256": "e280b2a6eca2343060a17847e0ef4bb642e37829804ef714443be68e4870dabd"
+				},
+				{
+					"name": "331.tajweed.json",
+					"bytes": 6157,
+					"sha256": "6cc5c9fa4300bda5ed38778c1b5af070457c591e7c3a0e4507dd6167b970ee29"
+				},
+				{
+					"name": "332.qvl",
+					"bytes": 12261,
+					"sha256": "417be6b4318c075a804a6cfaadb596257038d0f642b00be0ac4ad27dbdca8bab"
+				},
+				{
+					"name": "332.tajweed.json",
+					"bytes": 8132,
+					"sha256": "96b081c4bf12a833315beafd3a215427744debea681f03952a0a538e04ed88b5"
+				},
+				{
+					"name": "333.qvl",
+					"bytes": 14449,
+					"sha256": "bc67c3999376d331b96853d9679dd6a2618724263bb697ce4523f13679047ee0"
+				},
+				{
+					"name": "333.tajweed.json",
+					"bytes": 10420,
+					"sha256": "a2d61f7c64fde92e64aad36ba08f2a4ff6f36cbaf409b1032ecffa91cba37472"
+				},
+				{
+					"name": "334.qvl",
+					"bytes": 12834,
+					"sha256": "31f1d37f4ae8e5c7ad234cc7672f67b07f4feb731b9245ad616752390a670098"
+				},
+				{
+					"name": "334.tajweed.json",
+					"bytes": 9209,
+					"sha256": "608ec7f0e8d9320d53cdae8ded16b0a4d65bb78b78594a92a89e1f92da9f2a65"
+				},
+				{
+					"name": "335.qvl",
+					"bytes": 12936,
+					"sha256": "a2800b90239eab40f69fc687570a39adbff5106a1e986c7f0ad735d1d9d6799c"
+				},
+				{
+					"name": "335.tajweed.json",
+					"bytes": 7661,
+					"sha256": "b8cb7bb43e3a63ce514535be26b73e37c5b757addcc025359e1124dc70014c3b"
+				},
+				{
+					"name": "336.qvl",
+					"bytes": 15989,
+					"sha256": "582eed99f609d22f2089ec6e86ea2339119c367a9ce16d72f2ad333f0d98d866"
+				},
+				{
+					"name": "336.tajweed.json",
+					"bytes": 9029,
+					"sha256": "6fa0f2e1accf2dc5f78a1b002c5345c460ca1b57573f1f2a3e928fcaa222347b"
+				},
+				{
+					"name": "337.qvl",
+					"bytes": 13535,
+					"sha256": "19fe4795c2d59e9b4a1aac4030971b1cb665db318c7a062672378a8ae682e4d9"
+				},
+				{
+					"name": "337.tajweed.json",
+					"bytes": 8872,
+					"sha256": "f0bb4b24501c355384607d28af60ac17b087384dbbcfbff064f45d152c340c8b"
+				},
+				{
+					"name": "338.qvl",
+					"bytes": 14734,
+					"sha256": "1bc60a72c2da102cc2648b966f7bc92742b69f5d5304207d5956b921a1ea9da8"
+				},
+				{
+					"name": "338.tajweed.json",
+					"bytes": 8597,
+					"sha256": "bbb755c36e6ab788a74ee96dd554271996f95e39da04694456c8460e3283243d"
+				},
+				{
+					"name": "339.qvl",
+					"bytes": 12477,
+					"sha256": "52b5b7e181863e1cdcce0b95afa9f0ae7cd791641865951b36fd90a22743ecac"
+				},
+				{
+					"name": "339.tajweed.json",
+					"bytes": 8971,
+					"sha256": "33f55b3356040910157b17330c086474cc8f9c4ff6d4f762803cf1acbe050ee7"
+				},
+				{
+					"name": "340.qvl",
+					"bytes": 13612,
+					"sha256": "a913a19fc8357d8c5834f31fb7c42594ffee10b8a74e408c52204ca511b48b2d"
+				},
+				{
+					"name": "340.tajweed.json",
+					"bytes": 7213,
+					"sha256": "99a1999e6d2f2554d9d4c8f63877656f935b1aae312dbef24066a5ea3ce8ca1a"
+				},
+				{
+					"name": "341.qvl",
+					"bytes": 12886,
+					"sha256": "d5d2e15480d212b73c289b7e33b775b6e6bcccfb98e42eb0117fed75ef69ede2"
+				},
+				{
+					"name": "341.tajweed.json",
+					"bytes": 8281,
+					"sha256": "4c434fdf50f3c781900be51e209e230a0c5446033b1f86d105120451eae5dbd1"
+				},
+				{
+					"name": "342.qvl",
+					"bytes": 13042,
+					"sha256": "628a7371711516c785ff850b3ccfc1f2ae032065fc053930e04d87a4ba5341e1"
+				},
+				{
+					"name": "342.tajweed.json",
+					"bytes": 7956,
+					"sha256": "dcd38882e37a1719bf40e49baf4bf249977dde1bd7a931b689907fa26cd84ef5"
+				},
+				{
+					"name": "343.qvl",
+					"bytes": 15375,
+					"sha256": "78effc56e74c5905f2c1776ec44d0109afc2091ce91cf9059b544c72bdd5eb71"
+				},
+				{
+					"name": "343.tajweed.json",
+					"bytes": 8357,
+					"sha256": "496991155d24abc420cf5faf869318437d3c06be0b510ef13329a32c72636593"
+				},
+				{
+					"name": "344.qvl",
+					"bytes": 15315,
+					"sha256": "67bd3a5dc6c4dc0caf9fb826430f1cf4bd124a51a5ee1898b861603e9d5f994b"
+				},
+				{
+					"name": "344.tajweed.json",
+					"bytes": 8881,
+					"sha256": "97f985b416ae93aa3bf66e70bcf91a760ef74ad9e4d972bc18ac66f681bfcca0"
+				},
+				{
+					"name": "345.qvl",
+					"bytes": 14952,
+					"sha256": "e512c4bed4f978107fd94b35f25db8511f5561bffa809c758fdb5eb831b7374b"
+				},
+				{
+					"name": "345.tajweed.json",
+					"bytes": 7249,
+					"sha256": "c2d693f591246cc1aa53b17bce147a1c8a86bd2b7c4d5a3d1da67162bc28eb2d"
+				},
+				{
+					"name": "346.qvl",
+					"bytes": 13954,
+					"sha256": "215f468e2d8baad309fda06c94e0b3f1c60cf1549658739b4d0631df00c27a1c"
+				},
+				{
+					"name": "346.tajweed.json",
+					"bytes": 8302,
+					"sha256": "a37136d0992c82bfe370a4bd911a9d59eed6faf0369d4ff62cf94993b0809487"
+				},
+				{
+					"name": "347.qvl",
+					"bytes": 13013,
+					"sha256": "961bfb7029a45a0572026105d261fe56d2c0f547c413338312658618bc75e818"
+				},
+				{
+					"name": "347.tajweed.json",
+					"bytes": 7212,
+					"sha256": "dfd704fb8fae1067942da1965f023568f1b3f2c599b3630518094b6b4f262158"
+				},
+				{
+					"name": "348.qvl",
+					"bytes": 13387,
+					"sha256": "85025867a8d8fbe249b21af3cb031041ddf81d92dc4e76878480a62de2d07a41"
+				},
+				{
+					"name": "348.tajweed.json",
+					"bytes": 7720,
+					"sha256": "c0300dff4369fee24937ef8d02fbcf7d504c19fd79c395241ea32b7dddeda91a"
+				},
+				{
+					"name": "349.qvl",
+					"bytes": 13617,
+					"sha256": "3354442b0d9c80e3d52372a7e1fdd0707a033863c2667b37f45f2680427cbb77"
+				},
+				{
+					"name": "349.tajweed.json",
+					"bytes": 8653,
+					"sha256": "d8ec67e7dfd3874b413fdaa8a26a77fcef0a7d4913ac6851c8eb20141f90c66d"
+				},
+				{
+					"name": "350.qvl",
+					"bytes": 14973,
+					"sha256": "f3ef6741cb8ce9ef16eaf08ec81679b2ad206e319b2d10046990c7064a63c915"
+				},
+				{
+					"name": "350.tajweed.json",
+					"bytes": 7806,
+					"sha256": "a5d6f3320642b0e1bd4b1a1850c22159d4c4ff9ac473ff677fb85b94061cf85a"
+				},
+				{
+					"name": "351.qvl",
+					"bytes": 15469,
+					"sha256": "b464b50316fd3ddd23f11a3a0b410b51c2103731299661cb22dc569f5946747e"
+				},
+				{
+					"name": "351.tajweed.json",
+					"bytes": 7557,
+					"sha256": "529291f2f7d155eaa01a1c81b7d0c99a04a24710444c360e6a9daa04866b358b"
+				},
+				{
+					"name": "352.qvl",
+					"bytes": 15890,
+					"sha256": "b3d5f5940bafbb24d0cfc0c7fa8ee19de750c78128961d6ba51f2a526ddf88b2"
+				},
+				{
+					"name": "352.tajweed.json",
+					"bytes": 8925,
+					"sha256": "c55c8dd887882298f8451bd922839258c14c8e39a3057b800cbe987998c8aee6"
+				},
+				{
+					"name": "353.qvl",
+					"bytes": 14742,
+					"sha256": "dafb8b4ffb8172af22525a1f58f9948ab02e857cb3b614cf959bd62e3df18748"
+				},
+				{
+					"name": "353.tajweed.json",
+					"bytes": 8154,
+					"sha256": "f7903a9182cedfbc340b9ec51ecc6c9010eb0d05f2f5900a59397701aca3cb3f"
+				},
+				{
+					"name": "354.qvl",
+					"bytes": 15981,
+					"sha256": "bb8669b020cba61e5945fbc18bedd9455dc51fb603ec61583d5123f47a7d9c4a"
+				},
+				{
+					"name": "354.tajweed.json",
+					"bytes": 9498,
+					"sha256": "878752191a0c3c400410ec6178a51e2bdecc4093e2ab2ad593015c5b011ab23d"
+				},
+				{
+					"name": "355.qvl",
+					"bytes": 14985,
+					"sha256": "7ec84620b027b9042d50e3551861306b8e9f62763faa98f09a6faf01487afe8e"
+				},
+				{
+					"name": "355.tajweed.json",
+					"bytes": 10867,
+					"sha256": "4655d516e06294ce36bc25437fcd850be8d3f32dc40ea187e844a17bd38daf29"
+				},
+				{
+					"name": "356.qvl",
+					"bytes": 15273,
+					"sha256": "289e693633f82974e3106d34e9b58d52301a69b1978e4079518476c41df6205b"
+				},
+				{
+					"name": "356.tajweed.json",
+					"bytes": 10989,
+					"sha256": "4fb119b24a71045e872f26670c4c872dbedf91b12c814ad0d01cb309520f5c70"
+				},
+				{
+					"name": "357.qvl",
+					"bytes": 15702,
+					"sha256": "48c368f7b8f8d1825740b5b8db06e1e42f1aa8c234b3cc840ca68e1cc6684818"
+				},
+				{
+					"name": "357.tajweed.json",
+					"bytes": 8611,
+					"sha256": "ff502deb86fc95b4e01de6d8258dbb3021f50fa7363d64ac0a8b2504dbec3f44"
+				},
+				{
+					"name": "358.qvl",
+					"bytes": 13449,
+					"sha256": "8ec51ddcce496552e1a075cf499df16ac5e735678b41568411ffce275b409b15"
+				},
+				{
+					"name": "358.tajweed.json",
+					"bytes": 5926,
+					"sha256": "4100e823866ae04721f9da83c23b9de262ed823eebacb74cc81f6ad4fb8e4cfe"
+				},
+				{
+					"name": "359.qvl",
+					"bytes": 12600,
+					"sha256": "c73b92d73ee12d71dbe5cd83cdae728cd8a3ddbc661e8c1f2a0874a75b3b8907"
+				},
+				{
+					"name": "359.tajweed.json",
+					"bytes": 5762,
+					"sha256": "92756ede5f57b49c659b110b55d43e663f413727b263f30b6c430fed3a89f065"
+				},
+				{
+					"name": "360.qvl",
+					"bytes": 12523,
+					"sha256": "9089f1dd599253419376fee262aa4043e24bcb968f9f07110593dd486fedbe4f"
+				},
+				{
+					"name": "360.tajweed.json",
+					"bytes": 7437,
+					"sha256": "b70c65dd75d3888d0a8af7e4a1f2eb2a147cdedc578755f34a31ea7043bb499c"
+				},
+				{
+					"name": "361.qvl",
+					"bytes": 12911,
+					"sha256": "17cb3904e6d23c3845d04fe8168c3fe4d883339016c8debd702accc0803a4153"
+				},
+				{
+					"name": "361.tajweed.json",
+					"bytes": 6925,
+					"sha256": "3841e101c098234e049168052d726200cb1188f5c6500a699f7241692c9c95ec"
+				},
+				{
+					"name": "362.qvl",
+					"bytes": 14511,
+					"sha256": "102751505d1cb38961bcbdef49fd56acfa4c0cf23defcfd302f22c38a6171c7a"
+				},
+				{
+					"name": "362.tajweed.json",
+					"bytes": 7259,
+					"sha256": "17a17a11ed04c5a5d05a3aa93ec12501596ce23a2ab9203877d55746825b68ac"
+				},
+				{
+					"name": "363.qvl",
+					"bytes": 13021,
+					"sha256": "8f9da4d945d85447ac0526aadd95fe75d56e924aba7b8bbbf569cbd59ae1e7d8"
+				},
+				{
+					"name": "363.tajweed.json",
+					"bytes": 6020,
+					"sha256": "3a7faea6d13f69bfb9973e5d8d90f60ca9eb715f755b63595dc00e3db7292c5c"
+				},
+				{
+					"name": "364.qvl",
+					"bytes": 13666,
+					"sha256": "9dcce1ee5e497794bc741347f5fd626355f14920cade849bdfafe4905858dbd5"
+				},
+				{
+					"name": "364.tajweed.json",
+					"bytes": 6980,
+					"sha256": "f93393ceb909b40cc10c33f06c78d744d7ae7877076cdfc25c34004c4099db0e"
+				},
+				{
+					"name": "365.qvl",
+					"bytes": 12741,
+					"sha256": "c1176a694f9ab1305e7f766f90b56b69b67a123394bc3abcbd24b88e04c55046"
+				},
+				{
+					"name": "365.tajweed.json",
+					"bytes": 7009,
+					"sha256": "213045e695c2295a5e6b003de3b02a911355420ebb95308e618fa0fa3489d108"
+				},
+				{
+					"name": "366.qvl",
+					"bytes": 12401,
+					"sha256": "14a5905df01e713a5cc87ec539195ae0347f9f8ce8267f86d53f044de033f10e"
+				},
+				{
+					"name": "366.tajweed.json",
+					"bytes": 6431,
+					"sha256": "34aefa4ab6547eb496336f0d81a4ac551749b49d3dc51f4476f9193cc08bfd52"
+				},
+				{
+					"name": "367.qvl",
+					"bytes": 13407,
+					"sha256": "e8560bfb32d2a3a31a1355bf5007d86a708edac40f78a8d74164ec7efedf2819"
+				},
+				{
+					"name": "367.tajweed.json",
+					"bytes": 7122,
+					"sha256": "558c88e38d253e51b348ef372f4112d0b63adf1bc42c09dd0cd718f34c45df2f"
+				},
+				{
+					"name": "368.qvl",
+					"bytes": 14164,
+					"sha256": "3cc326923f36b4085ef1014a2c1b0f7dd6f345023446e44e7b3fe69c513367e3"
+				},
+				{
+					"name": "368.tajweed.json",
+					"bytes": 8115,
+					"sha256": "e333a6d6b82428c04abe58cee35750e14022443df02d0bc79b946bccffd60288"
+				},
+				{
+					"name": "369.qvl",
+					"bytes": 15359,
+					"sha256": "c10a4237ff2c116722628cc2280099f54921c4390d353b069dd80dea32f092d3"
+				},
+				{
+					"name": "369.tajweed.json",
+					"bytes": 9721,
+					"sha256": "d697fc8cb00f93822e9d146963c2f36cd799edb5832c0248deff228fe96fcc9c"
+				},
+				{
+					"name": "370.qvl",
+					"bytes": 13514,
+					"sha256": "e60857b2ac7db79efea15a71c5245e899584cfa0e1dad2c39eda6d11b6174ddc"
+				},
+				{
+					"name": "370.tajweed.json",
+					"bytes": 8135,
+					"sha256": "93c4d94f7e9deaabfdf45261e9c2275fa730c2879899ea7c57321c5251c8cb9e"
+				},
+				{
+					"name": "371.qvl",
+					"bytes": 14190,
+					"sha256": "1abeb02fda03129cac5758e11f6f95623f0ed289936e8273b5158eaca1c56584"
+				},
+				{
+					"name": "371.tajweed.json",
+					"bytes": 8834,
+					"sha256": "d5e63afa2fad616849bdf2867cd39f163f2e438b4092a692ace4846af949fe18"
+				},
+				{
+					"name": "372.qvl",
+					"bytes": 14042,
+					"sha256": "22f45377e9d08c2dd0b49f3dcba8a6b2fb8dbe4eb6e5d5e04d85865c6d41af46"
+				},
+				{
+					"name": "372.tajweed.json",
+					"bytes": 7736,
+					"sha256": "18a9b83e9f226697c18d4559da6151835320d06f7935aebda321bcc542cf458e"
+				},
+				{
+					"name": "373.qvl",
+					"bytes": 13570,
+					"sha256": "764ae43c4a2d3928a6dc1dfd820d2c40dafd4a4480b9b6bfa261db63ae3a5555"
+				},
+				{
+					"name": "373.tajweed.json",
+					"bytes": 7916,
+					"sha256": "138d76342052508829b2e9991b1d91f16c2e0683d7fc274dabeb47052601ef11"
+				},
+				{
+					"name": "374.qvl",
+					"bytes": 14078,
+					"sha256": "8cdc993a579c5e89598e5520bc5de421b8499d9dd06edc3c423aaf0d62263ae3"
+				},
+				{
+					"name": "374.tajweed.json",
+					"bytes": 8461,
+					"sha256": "550b0cc3c1ffe03e1b430f8adced42ae13a19195993fd35137632b1a4f3ec6b5"
+				},
+				{
+					"name": "375.qvl",
+					"bytes": 13740,
+					"sha256": "162341f964f0b4d94d6736c27e86fe60685c9374380f2587d6c11763fa9ae4b8"
+				},
+				{
+					"name": "375.tajweed.json",
+					"bytes": 7907,
+					"sha256": "40e051686f2c7b5c7cac0ae0cc92e882aa485bfb3293e53452569147abf42768"
+				},
+				{
+					"name": "376.qvl",
+					"bytes": 13370,
+					"sha256": "308d5c48d756be1b781b2461493873a2a0857447915c18c28cf3a2083312322f"
+				},
+				{
+					"name": "376.tajweed.json",
+					"bytes": 7284,
+					"sha256": "3b8b71957812736d00d8d846ad1c3f4d3cad0ebd31fb9c61f81557ce64385f0d"
+				},
+				{
+					"name": "377.qvl",
+					"bytes": 13888,
+					"sha256": "69c7abefb484ac92768d9d7ff214c91524ff5dc956d52db5914e5cad6ba428e7"
+				},
+				{
+					"name": "377.tajweed.json",
+					"bytes": 8724,
+					"sha256": "8ac2e4a979b79100406dbf6580d9ce0ab3300a79954936e8329aaead4d7d926d"
+				},
+				{
+					"name": "378.qvl",
+					"bytes": 14675,
+					"sha256": "44a6c0526023e4899b657288d40e0e113976c617f607fb1686d9dd6c51456cb8"
+				},
+				{
+					"name": "378.tajweed.json",
+					"bytes": 8035,
+					"sha256": "bb8373076d12dc97eab5a35edbccd76ecca5a086586d5e09a3589e2ca545e451"
+				},
+				{
+					"name": "379.qvl",
+					"bytes": 13771,
+					"sha256": "3de035a112efae7efd4103203a95b52af72ab44d3b46d282ae1860fd4f82675a"
+				},
+				{
+					"name": "379.tajweed.json",
+					"bytes": 7224,
+					"sha256": "abed1d0176bace0773f3302147784fa10cc4490699d0f4d1737fe195480d29e3"
+				},
+				{
+					"name": "380.qvl",
+					"bytes": 16324,
+					"sha256": "6b98a10ff0ceade2bee58fa67514a5c2368f2bd1618c81be21f15868e50bcf2d"
+				},
+				{
+					"name": "380.tajweed.json",
+					"bytes": 9702,
+					"sha256": "51150ce11d68313a502f3148c9e8598947da2a4bcc95415de77fb2999be3d726"
+				},
+				{
+					"name": "381.qvl",
+					"bytes": 13014,
+					"sha256": "e1b4a3df49893d8f242589659251a6d51f79eb89c1cd379c8fe02e656c177085"
+				},
+				{
+					"name": "381.tajweed.json",
+					"bytes": 7383,
+					"sha256": "5468b56792da6645acd109f00000ab3e03c3041f0f59d20d24e0be3a1de69881"
+				},
+				{
+					"name": "382.qvl",
+					"bytes": 12813,
+					"sha256": "29c7e78f593203a13a1752627ca8ac1b7d38973346e37ad6a2f76ddba4b033b3"
+				},
+				{
+					"name": "382.tajweed.json",
+					"bytes": 8936,
+					"sha256": "3a19ebef97567487ec4fabe9157ffee30da1e55280f7fd99582c9ad56874df81"
+				},
+				{
+					"name": "383.qvl",
+					"bytes": 13273,
+					"sha256": "814b73dc61b1ccd64086219647efc8a567ef71e9b850ba67357492718b3dc4db"
+				},
+				{
+					"name": "383.tajweed.json",
+					"bytes": 9543,
+					"sha256": "6a31498639182334b14bd728de4c707a6fabb972abe0596ebdc9b28e3caa3770"
+				},
+				{
+					"name": "384.qvl",
+					"bytes": 14232,
+					"sha256": "3c930d3b0986aef9231c6de1b40dfa621f58b69c7d7a39431deb1abc5eb169a7"
+				},
+				{
+					"name": "384.tajweed.json",
+					"bytes": 8616,
+					"sha256": "a60c9408d503f833651a12467c1ca8d857b2e2af01148deb8402a46c36cf9ffe"
+				},
+				{
+					"name": "385.qvl",
+					"bytes": 12088,
+					"sha256": "3a1cb2dd877f1fb324cb5778f82a26832730a4b0c6a9cda53f57fffe0394ae75"
+				},
+				{
+					"name": "385.tajweed.json",
+					"bytes": 5959,
+					"sha256": "576a65095aec8fb03aebae0ac251bd50651fe93f33a5bc5b19fcb9235c913b6b"
+				},
+				{
+					"name": "386.qvl",
+					"bytes": 12587,
+					"sha256": "47feb49c598a16689881b8045914d09711ab37a74aa99a2c08281f051e388816"
+				},
+				{
+					"name": "386.tajweed.json",
+					"bytes": 6141,
+					"sha256": "a5b053b6075a99fb9d764038c1e6bc0789d9db9d7f40d78d597d87e96f6d1265"
+				},
+				{
+					"name": "387.qvl",
+					"bytes": 15302,
+					"sha256": "2ff0955e87f282ea1a8bec25bacc9f5e768f8ee0c51909952f64a6e9b24d6b10"
+				},
+				{
+					"name": "387.tajweed.json",
+					"bytes": 9570,
+					"sha256": "8d17507e872ed70428b8e14974a57b439da072e651bd81d5fe9b598b16a866d8"
+				},
+				{
+					"name": "388.qvl",
+					"bytes": 13384,
+					"sha256": "286b2759d02e058b65dca518ae232b25e1aad17e13d9be32c5f801e80235873c"
+				},
+				{
+					"name": "388.tajweed.json",
+					"bytes": 7661,
+					"sha256": "595f7ae070b60935e32ed7079e7afc3488c77778988455bf50fb168cf31f660b"
+				},
+				{
+					"name": "389.qvl",
+					"bytes": 13395,
+					"sha256": "cc5acffd59fd5c60a72911f735d8a7b8b9eb794270939ded52df61abee0818fd"
+				},
+				{
+					"name": "389.tajweed.json",
+					"bytes": 8706,
+					"sha256": "381393e2d7f408ce060c4cd402c67caadefd3591d9b7d3ec1751a31cc81d6cf8"
+				},
+				{
+					"name": "390.qvl",
+					"bytes": 13280,
+					"sha256": "fcf3f6f3055052da88954912207a38bd557374187c8707aaf9f6805e0b843722"
+				},
+				{
+					"name": "390.tajweed.json",
+					"bytes": 7700,
+					"sha256": "e95c4a7e9132cccb968cbd5b19a9e0b0391190cbf81e97a12d159d5c0b463672"
+				},
+				{
+					"name": "391.qvl",
+					"bytes": 14037,
+					"sha256": "d573b574ce52b1d68cd08a925e67049f27f33c6b06a65983142582800b97932d"
+				},
+				{
+					"name": "391.tajweed.json",
+					"bytes": 8117,
+					"sha256": "3423a2444b31cbb3ec77abcb89ee34431f82b1ffc53f239727f6eaad53c04a4a"
+				},
+				{
+					"name": "392.qvl",
+					"bytes": 14702,
+					"sha256": "5f5348ec288d839473402975de4168e6e2e6d546e04ad2fa9dc515df36490712"
+				},
+				{
+					"name": "392.tajweed.json",
+					"bytes": 8195,
+					"sha256": "9754707ddbe31705a11d289be636fc3bd029c9ef93ebd82e549b3b35ad969754"
+				},
+				{
+					"name": "393.qvl",
+					"bytes": 14249,
+					"sha256": "007ee79a709d5c654f02a8a237085ed4cec7b5d1577c78c75ca2273503d6ea74"
+				},
+				{
+					"name": "393.tajweed.json",
+					"bytes": 7364,
+					"sha256": "eae0ad5d1e757d95d6a5a547872d9d1d9f1937a0a0ef2bf578acddc10d529844"
+				},
+				{
+					"name": "394.qvl",
+					"bytes": 14092,
+					"sha256": "bbeb977aab22f9b0b5fb023bf0bba76b08944ea046c66564e87567ac9fa1c712"
+				},
+				{
+					"name": "394.tajweed.json",
+					"bytes": 8122,
+					"sha256": "f6bb9508585518e0153f7298f1c90e65e97decc32de8d2336194a4650f1ed4a6"
+				},
+				{
+					"name": "395.qvl",
+					"bytes": 14010,
+					"sha256": "1d91ea7fa34f6e902d7e3dc320852cdd402dacd3ef4f4d3a2cecc81afd475829"
+				},
+				{
+					"name": "395.tajweed.json",
+					"bytes": 8363,
+					"sha256": "6b204701b2576e600f9681ba2a98ddfa9f4a9a09025fe99f8ff4b7793a01140e"
+				},
+				{
+					"name": "396.qvl",
+					"bytes": 11758,
+					"sha256": "070e6726b8cd0b78170f6677c75b637ca804a2a7f86af5a4067b1ba209e321ec"
+				},
+				{
+					"name": "396.tajweed.json",
+					"bytes": 7561,
+					"sha256": "9c3e9a449cbd484f574a147bea2247087cc595071fd359019aba6da58ea06e2f"
+				},
+				{
+					"name": "397.qvl",
+					"bytes": 15164,
+					"sha256": "6f56b05e5e321ac6bbd2fdb69a2511c4e21caca6b98d64cfe3a51047f10a4425"
+				},
+				{
+					"name": "397.tajweed.json",
+					"bytes": 7413,
+					"sha256": "83d25f90f7e0a6f338ad2b664ee9d82083ce9ccd0cde39d19eee565b4ec264d7"
+				},
+				{
+					"name": "398.qvl",
+					"bytes": 12922,
+					"sha256": "416c71a845beaf4b0d65916be1076c30628d16a160c22bed1b6e37c80664f6f5"
+				},
+				{
+					"name": "398.tajweed.json",
+					"bytes": 8958,
+					"sha256": "a1f83b82a30148b49cf5552ac25633fe868555c31e4bcfba603d42bf5b7e9eda"
+				},
+				{
+					"name": "399.qvl",
+					"bytes": 12777,
+					"sha256": "4bae47bade55012d8613651cb468e1dc25660108120564268b5dbaa705dc2553"
+				},
+				{
+					"name": "399.tajweed.json",
+					"bytes": 8110,
+					"sha256": "da9904a436c3594a813cb647f32ede9cf61e992a99a3912bdf3aa63a8aac44b0"
+				},
+				{
+					"name": "400.qvl",
+					"bytes": 12474,
+					"sha256": "564bc09676b2093204a435c201d989e071e1dbe3b47135b8cc731b0146081af3"
+				},
+				{
+					"name": "400.tajweed.json",
+					"bytes": 7578,
+					"sha256": "446f9702b16ad2597629e89f5a8e1436749d7a7f131df00e3d7cf6a849814d43"
+				},
+				{
+					"name": "401.qvl",
+					"bytes": 13020,
+					"sha256": "0a3af9492025000592176f27ace7722d5f7fffc55c5b0685409f33328a8e87ae"
+				},
+				{
+					"name": "401.tajweed.json",
+					"bytes": 7139,
+					"sha256": "d46a75c8c9032de1cd5795afd7fea2f34022f945df22fede6af3abe79b49a7ba"
+				},
+				{
+					"name": "402.qvl",
+					"bytes": 13240,
+					"sha256": "2ff8da67791b7f5c0a88a0d295fb52dbc13bf41409a37335ac4e21a1f794691d"
+				},
+				{
+					"name": "402.tajweed.json",
+					"bytes": 7102,
+					"sha256": "fc47800a1bec1919b8c7518cf87ac82ee60bc6f9b94a7ec92b74b683f29b9215"
+				},
+				{
+					"name": "403.qvl",
+					"bytes": 14893,
+					"sha256": "c3aa7c053a64a41f4915a728217778b32c1f39efbd064e4984ce51e381859c23"
+				},
+				{
+					"name": "403.tajweed.json",
+					"bytes": 8906,
+					"sha256": "5cb1044f3ecf05fc4365102a2bd6169fea068056ca2594b54d0e5e3a62c9502e"
+				},
+				{
+					"name": "404.qvl",
+					"bytes": 12032,
+					"sha256": "7bf8ad4c05be2fe274b1f8a3f7fb59f2c47fa4d2e96b52ddec965573d2484ca9"
+				},
+				{
+					"name": "404.tajweed.json",
+					"bytes": 6491,
+					"sha256": "aea4d20f4429e846b0259b54084053f35156372236950f8be2015fbb0ef86ab1"
+				},
+				{
+					"name": "405.qvl",
+					"bytes": 13831,
+					"sha256": "9a62e8022ee18684600f7c64624163cfc0a6cfafe743139c398b22913b3ff71b"
+				},
+				{
+					"name": "405.tajweed.json",
+					"bytes": 9076,
+					"sha256": "34fa60049c37bd1d2da79a0f8a510fc3fad369d9b1eede493cc38f48e14c3a1c"
+				},
+				{
+					"name": "406.qvl",
+					"bytes": 12299,
+					"sha256": "21a65f7173e0fc574df2531e442c7738ae16696c9591d80c0a881613d17ded1e"
+				},
+				{
+					"name": "406.tajweed.json",
+					"bytes": 7742,
+					"sha256": "d332c5c17d22f8702661d8b06ddec0a6bdff3e9149de177f85ff6eccb28bdbf6"
+				},
+				{
+					"name": "407.qvl",
+					"bytes": 13198,
+					"sha256": "5ab29b5388a2b0c1591f310f819fa42979a19a5744231d6cd8a02a027c53322e"
+				},
+				{
+					"name": "407.tajweed.json",
+					"bytes": 8035,
+					"sha256": "664aaac2f4b1595e6e059266d72995f4a4120ca5d052f89a53106b88dfa59a05"
+				},
+				{
+					"name": "408.qvl",
+					"bytes": 14415,
+					"sha256": "781ffb71a376ce63eb1790263bd286e601c08560ec08703224c827107eec3813"
+				},
+				{
+					"name": "408.tajweed.json",
+					"bytes": 8812,
+					"sha256": "9cc74af3f44a225723bd4631a6954990351a4070414ade528fef72b174249902"
+				},
+				{
+					"name": "409.qvl",
+					"bytes": 15028,
+					"sha256": "af340a03b575650bee90bf83a06157e8839825e2a00c22f622817dfac6140e3e"
+				},
+				{
+					"name": "409.tajweed.json",
+					"bytes": 9745,
+					"sha256": "1374e41a40c5cef2009deba83c22769bcea8697e367bdc18572fc0ade052d951"
+				},
+				{
+					"name": "410.qvl",
+					"bytes": 14400,
+					"sha256": "94eb40e566de6bfea40dda37a0e8a93fbd9099452c56a8dfd2b95bbfdb13511e"
+				},
+				{
+					"name": "410.tajweed.json",
+					"bytes": 8100,
+					"sha256": "17e57f13f4e4695142d67e39d10acf2c64b85a02ea0a31f04427502ccf9b3bcb"
+				},
+				{
+					"name": "411.qvl",
+					"bytes": 12172,
+					"sha256": "b2d6e86603d7ac32c892c2b83db8ea6881878d13f86f7d99ef05627f6796172d"
+				},
+				{
+					"name": "411.tajweed.json",
+					"bytes": 6770,
+					"sha256": "f9e2232478f21ce5afc89b96c25dbacc16bf5dd9d4702efe7022659ab7ff5a5a"
+				},
+				{
+					"name": "412.qvl",
+					"bytes": 13934,
+					"sha256": "52974da6b6be8df1762879aaf5ebd85467e653b3821cd514bc5ff4836e7e3aa5"
+				},
+				{
+					"name": "412.tajweed.json",
+					"bytes": 8222,
+					"sha256": "b29f9bfe8a65ddb71e5f5dbcace5d649f0f0b1b6d50f02d16ec1603ed4f3d5ab"
+				},
+				{
+					"name": "413.qvl",
+					"bytes": 14316,
+					"sha256": "a9f77b8ca96bb4fd4c74d654db9d6777b9e414443c8ba2ce2299ffb5966043b8"
+				},
+				{
+					"name": "413.tajweed.json",
+					"bytes": 9350,
+					"sha256": "99c89b26cc6928b5f98a265f5175cae681867edeb95584940126448f424352d4"
+				},
+				{
+					"name": "414.qvl",
+					"bytes": 12984,
+					"sha256": "253f7326d4319e58fb475cfd6842bd234a17ed35fb13eac5e64ee0851cce12e6"
+				},
+				{
+					"name": "414.tajweed.json",
+					"bytes": 9455,
+					"sha256": "b85a3be4e4c80bced959d48fe0ed2d05fc742c201acea0466104bf96d816e468"
+				},
+				{
+					"name": "415.qvl",
+					"bytes": 12272,
+					"sha256": "e8358e17e52cd21704ad11be11c0441f9f13a471eec560b1986bc8400b162d7e"
+				},
+				{
+					"name": "415.tajweed.json",
+					"bytes": 8134,
+					"sha256": "cfb318ae38ee60cb66f14bed61f30f841d87c6f551f4dc26914431f65f36e0c4"
+				},
+				{
+					"name": "416.qvl",
+					"bytes": 13967,
+					"sha256": "289aa319046d4bc120656d4f2a44ddc5a1b80c61b242294d5383048c2e2f9540"
+				},
+				{
+					"name": "416.tajweed.json",
+					"bytes": 7835,
+					"sha256": "1bd2f086ebf569b3992ed496422080a05f274d0e492888615bbd1bf39aafa0c8"
+				},
+				{
+					"name": "417.qvl",
+					"bytes": 12839,
+					"sha256": "f5cd2010ca1ee1edbc77846c18a7475155187734f11a71f55a3e976f68fc4262"
+				},
+				{
+					"name": "417.tajweed.json",
+					"bytes": 6691,
+					"sha256": "843ffb66757260b573f986807946ed4e4e48f9e222e60bbc6665534b1a7ad057"
+				},
+				{
+					"name": "418.qvl",
+					"bytes": 13372,
+					"sha256": "362a8f18ee4bb33ac6c202ab30a1bb0afeaa6b579a88ac0b303658623876b1b1"
+				},
+				{
+					"name": "418.tajweed.json",
+					"bytes": 6501,
+					"sha256": "07798e4ea925dd8ffc011c0b9d6f7e53b2d05239b6ca14609c73de82eb472d33"
+				},
+				{
+					"name": "419.qvl",
+					"bytes": 14472,
+					"sha256": "4c04d99e18906af7bb3a5299df256f1a5b9eef87b22a34ff946448df78c7e132"
+				},
+				{
+					"name": "419.tajweed.json",
+					"bytes": 8101,
+					"sha256": "20d62efffbff9f74abee70740ec828cabf41fbacf612b1b520e02ed29f430519"
+				},
+				{
+					"name": "420.qvl",
+					"bytes": 13890,
+					"sha256": "ae94e844303c8a624479a7d7f48ce9e851372b5f1c7d853f53706b454933b95a"
+				},
+				{
+					"name": "420.tajweed.json",
+					"bytes": 7475,
+					"sha256": "752a1b826a9804c86e522a15d51ebc847997e9865ec71cc463333bcde0ddaeb1"
+				},
+				{
+					"name": "421.qvl",
+					"bytes": 14235,
+					"sha256": "42b24b4635e31b143bb768687d4f26b0db16aa1fb0200afe3ae040d749eeb4df"
+				},
+				{
+					"name": "421.tajweed.json",
+					"bytes": 8816,
+					"sha256": "09192a60562354e5ff4eca18a30e8a2a41603cd0ec93f2f7167f111e59a95e49"
+				},
+				{
+					"name": "422.qvl",
+					"bytes": 13735,
+					"sha256": "250b810e79b1b9c45b2242f5d1064d32967296d3898d7f3c08a6352df76ce23c"
+				},
+				{
+					"name": "422.tajweed.json",
+					"bytes": 9428,
+					"sha256": "7be7e7e4ed03c533af5652b8cd10a1fcbd2d6e39ebd434edb26563864f43a3d3"
+				},
+				{
+					"name": "423.qvl",
+					"bytes": 15094,
+					"sha256": "4f86e350e63658d647ea55ecd3c05e5300f176806f9f2d915a24b9467e7d11b0"
+				},
+				{
+					"name": "423.tajweed.json",
+					"bytes": 9159,
+					"sha256": "9eea65451fdc1f85f4186e565fe8281cf13770ab03c985f610e66bb1e0b56420"
+				},
+				{
+					"name": "424.qvl",
+					"bytes": 14402,
+					"sha256": "2b5f88dc91f65f0522d75b714fe902ef02bff9c143787bcd31f6e902b15a258f"
+				},
+				{
+					"name": "424.tajweed.json",
+					"bytes": 7075,
+					"sha256": "5611a05bad8690fd276552a999feb202ef3f0aeeb088449945bc6a0e1b25f03e"
+				},
+				{
+					"name": "425.qvl",
+					"bytes": 13901,
+					"sha256": "a90795cdf2d439dcd1e82c7937a21361aded7c6336f3c44250c1110fa2352868"
+				},
+				{
+					"name": "425.tajweed.json",
+					"bytes": 7851,
+					"sha256": "c8344db9c3e32fc94eb681d909addc3b90649adf94495218545ae32f89be8dcc"
+				},
+				{
+					"name": "426.qvl",
+					"bytes": 14662,
+					"sha256": "a58fae4dc35c49843258f4508c7d1114cc03980fe0e92a5bddcb0e9679d099f0"
+				},
+				{
+					"name": "426.tajweed.json",
+					"bytes": 8939,
+					"sha256": "76f75da0c3e714d11d239d298ed4a1df6ac316ae1b32160b520a87458d5529a0"
+				},
+				{
+					"name": "427.qvl",
+					"bytes": 15126,
+					"sha256": "4dfdf50df01b8cf7efc8d0b4fb6164abf23e0121afa103f97c80ada7f337382b"
+				},
+				{
+					"name": "427.tajweed.json",
+					"bytes": 7708,
+					"sha256": "0f9327357a82c33d7967109668d79dfe127b1d700a14ce8964334e052b6f2082"
+				},
+				{
+					"name": "428.qvl",
+					"bytes": 11101,
+					"sha256": "27004c9c38bdd120dbc0954812c1aabddbd65a93eabc8e3eef7295a152183200"
+				},
+				{
+					"name": "428.tajweed.json",
+					"bytes": 6546,
+					"sha256": "107493dffe42e1d09e813a81b400204f568d9a331dad089d8d7b950987b804c1"
+				},
+				{
+					"name": "429.qvl",
+					"bytes": 13926,
+					"sha256": "77dabd4476e894731cc4b0a9fd1288beae57c2937c6f060a1e8b720be81ee249"
+				},
+				{
+					"name": "429.tajweed.json",
+					"bytes": 8323,
+					"sha256": "d6eb336b2e0adace73eb196288153bafd49e4a95c03772cedb8017eb1af42e30"
+				},
+				{
+					"name": "430.qvl",
+					"bytes": 14148,
+					"sha256": "9495c314d3b46a1b0c2ce0779e1ccd258ee0d5ef7cd8a2900c0aa38efa04da50"
+				},
+				{
+					"name": "430.tajweed.json",
+					"bytes": 8065,
+					"sha256": "be580802418654b9623d3eb6aade0fe11ed92fec2270639654e979cf85cf4fa9"
+				},
+				{
+					"name": "431.qvl",
+					"bytes": 13573,
+					"sha256": "d5bbf29815f8349c8b20e240ed1a04e4e7d2e61d525c711519931e3984cf0172"
+				},
+				{
+					"name": "431.tajweed.json",
+					"bytes": 8114,
+					"sha256": "9d9e60c1f4b5d4584ce5a220dd64d123df60f6e7c8fe9ffe7c0ba2feafba36ca"
+				},
+				{
+					"name": "432.qvl",
+					"bytes": 13898,
+					"sha256": "af1289c8d1c6c313124b62744b67a2b4ded0327d4abf3b791540d5fadb0bc10a"
+				},
+				{
+					"name": "432.tajweed.json",
+					"bytes": 9490,
+					"sha256": "539192b50b963bcf96fd17f16a4a9efc394894640127b2188712c1ebb81a14e8"
+				},
+				{
+					"name": "433.qvl",
+					"bytes": 14802,
+					"sha256": "299c4ac430cdd4e197807a7222e5ea3117ded0f85ddc0e905f5f5837af135693"
+				},
+				{
+					"name": "433.tajweed.json",
+					"bytes": 8246,
+					"sha256": "2d79b3ae2325cf875919a05eb8fba28545021586abfa303a72969c3e7f6e1c6f"
+				},
+				{
+					"name": "434.qvl",
+					"bytes": 12370,
+					"sha256": "540924bd64eaa8e55ed5cc9dd0eb4e2398b33ca27a9e545efd00bc7f82dc8c45"
+				},
+				{
+					"name": "434.tajweed.json",
+					"bytes": 7827,
+					"sha256": "44fa5fb8d7949ccefa8c45f55fd2a7b863639c6d4c0dc12ab802af52e3f079b7"
+				},
+				{
+					"name": "435.qvl",
+					"bytes": 15531,
+					"sha256": "354632e8e7792fe43f2187358aa1f494f6feb66075646ca7bbb9476e8724d5bb"
+				},
+				{
+					"name": "435.tajweed.json",
+					"bytes": 9688,
+					"sha256": "f403698c76c9c49bacd160313fb7c5cd723b7ff38153b3466c446d8df11fddfc"
+				},
+				{
+					"name": "436.qvl",
+					"bytes": 13766,
+					"sha256": "5ec46f14f24a56a1ec6c002eccc44c22385344e0d1feff89ab0d317970a72d6a"
+				},
+				{
+					"name": "436.tajweed.json",
+					"bytes": 8043,
+					"sha256": "554eaccfa7987ac113c184ce2c9d7447482bf72d1c9e1e35eeab521ff814f0f7"
+				},
+				{
+					"name": "437.qvl",
+					"bytes": 13227,
+					"sha256": "31a26cc1f881299f6e347ca5106abbadd68aab50d84a33c7523819bf4ff045c7"
+				},
+				{
+					"name": "437.tajweed.json",
+					"bytes": 9352,
+					"sha256": "e4dce2c18c9c4a0e451f053c9fbcfa722afa88afa675f4bfc0bf16a9168ad95f"
+				},
+				{
+					"name": "438.qvl",
+					"bytes": 13947,
+					"sha256": "38605e854a41bd2fb348f4617bdb6460cdcfc53194881ac17868bc770558edc7"
+				},
+				{
+					"name": "438.tajweed.json",
+					"bytes": 8283,
+					"sha256": "b01bbd4307cf04367d9833442f3728a590c955e79ce00cf515c5889aabbe900d"
+				},
+				{
+					"name": "439.qvl",
+					"bytes": 14643,
+					"sha256": "9b020ab0fd7a5efe9d8a7d33f6b242b1dfbd885018d7fc193a77ea632c596a6b"
+				},
+				{
+					"name": "439.tajweed.json",
+					"bytes": 8363,
+					"sha256": "06e68639276748b0344131c0c9c163359243bfbbee64f2ec5b3918de5f5c5c7d"
+				},
+				{
+					"name": "440.qvl",
+					"bytes": 11374,
+					"sha256": "5749200684c35004a15b0afd1efcf738e1e8342a46d86a6362259978e320d23e"
+				},
+				{
+					"name": "440.tajweed.json",
+					"bytes": 7199,
+					"sha256": "9f63af06e64020ef46a436bcf700bb0b2316059c1809e5cdb725531347890c64"
+				},
+				{
+					"name": "441.qvl",
+					"bytes": 14056,
+					"sha256": "dee589693969bb2863bfd588154db8a9f68fd57e12434abe648022e7899c0ad4"
+				},
+				{
+					"name": "441.tajweed.json",
+					"bytes": 8588,
+					"sha256": "6121f7d948ac094abc0fc40f99d6bd50c1cc4f3c68da67c79c982b933f860e91"
+				},
+				{
+					"name": "442.qvl",
+					"bytes": 13866,
+					"sha256": "4735ffef483f44cd1b8bc83e3acef5ffa223e63fd86565d8d01fd917c87aceb6"
+				},
+				{
+					"name": "442.tajweed.json",
+					"bytes": 7730,
+					"sha256": "dc64f327b0f00436663817b5fb61161b347bcddf20392858314d9d2dd10d9179"
+				},
+				{
+					"name": "443.qvl",
+					"bytes": 14034,
+					"sha256": "10bc42db920c11ca99da2e688c778a8f7c7c94e23581b7d2c89b727f87e93bc4"
+				},
+				{
+					"name": "443.tajweed.json",
+					"bytes": 7652,
+					"sha256": "504cd65a9e60ff426f305cf42dc71354fb4a7f6bab515813f6ab9239e9214c43"
+				},
+				{
+					"name": "444.qvl",
+					"bytes": 13888,
+					"sha256": "847579093d9013c28146fc01ab4458fd02d9062eb645ad24d9c46f186738428d"
+				},
+				{
+					"name": "444.tajweed.json",
+					"bytes": 7314,
+					"sha256": "ad47736f53a5cd326fc7fee341f2640cf5da18053d53ee80875791af5d0b5be0"
+				},
+				{
+					"name": "445.qvl",
+					"bytes": 12965,
+					"sha256": "41905564ece0c2a4b41b3c574a4b637473438c31536bef23f65ebc8d2ca0cc83"
+				},
+				{
+					"name": "445.tajweed.json",
+					"bytes": 7284,
+					"sha256": "f448d33df0f8a72d3e2c50648672c6d076681f515ac80de979512623dfb30ca2"
+				},
+				{
+					"name": "446.qvl",
+					"bytes": 12618,
+					"sha256": "1fcc4b79b62b1a1e5b96717c1a6942277857f195f980b51c38c4cc6707d80bda"
+				},
+				{
+					"name": "446.tajweed.json",
+					"bytes": 8556,
+					"sha256": "982af3ae973b7007864cef6c55dbfa50523e6537fcc7cc8f2316417a8e616948"
+				},
+				{
+					"name": "447.qvl",
+					"bytes": 15049,
+					"sha256": "0106aa9888cb0b78d8b861cd7c0cab74eebf72f1b2147549598475c1d6f0c9b3"
+				},
+				{
+					"name": "447.tajweed.json",
+					"bytes": 9144,
+					"sha256": "a86d96b080dc06ebaae6e913848896814ebe8bd494a452510a406910882a3abd"
+				},
+				{
+					"name": "448.qvl",
+					"bytes": 14161,
+					"sha256": "b6db36371df4e637df9e9856dd7c3f8fa4df8f367617ab16eb565f475641707b"
+				},
+				{
+					"name": "448.tajweed.json",
+					"bytes": 8130,
+					"sha256": "428d7c3092178bd7eb8ed369fa005a79a49c0af59cfaebc22b14e150d192733b"
+				},
+				{
+					"name": "449.qvl",
+					"bytes": 14359,
+					"sha256": "70a384b6b1f7fae0e527b43664af88f85b84850a59033eb7b02155da43012590"
+				},
+				{
+					"name": "449.tajweed.json",
+					"bytes": 8528,
+					"sha256": "e782f9f07f132ba135531e0d074bc5b7999ce413472edeb271936d6826645f7f"
+				},
+				{
+					"name": "450.qvl",
+					"bytes": 13991,
+					"sha256": "d0c11a1f8b0aa8784482dc849525c4cd3db01546bfc90db9d7348c6f2d8ed870"
+				},
+				{
+					"name": "450.tajweed.json",
+					"bytes": 8016,
+					"sha256": "f27d236c920966a9466ccf725c8b0057f94b5d2a0807b0da289b61e42ed49dce"
+				},
+				{
+					"name": "451.qvl",
+					"bytes": 14159,
+					"sha256": "d2d76b14274881a84e95d724c49e02e0568d1f05ee96fc55b47370daad35559f"
+				},
+				{
+					"name": "451.tajweed.json",
+					"bytes": 7424,
+					"sha256": "934871661cb98689f186529a31d65492ed8a4c08e2f5fa34b7c1fcbc30a33c8f"
+				},
+				{
+					"name": "452.qvl",
+					"bytes": 14294,
+					"sha256": "06ba0a5b9c1f295e2756285173443bf3770f64a0135c41d7c0daafcb252f00f9"
+				},
+				{
+					"name": "452.tajweed.json",
+					"bytes": 8038,
+					"sha256": "dca0f0fa4ded9cec31729ca25eb40198f15f38dbdca87d7a0b35ebeaabc1c5d8"
+				},
+				{
+					"name": "453.qvl",
+					"bytes": 12501,
+					"sha256": "c633c16cfa0c78a7a6913e9b72c8bda9582d6a104fb35be9d223d496e97843df"
+				},
+				{
+					"name": "453.tajweed.json",
+					"bytes": 8565,
+					"sha256": "48b9c05180896a16d5f4e5aecfb2f743c4751ccdf114613f61c05017f786a9ea"
+				},
+				{
+					"name": "454.qvl",
+					"bytes": 14744,
+					"sha256": "6662eb939970eb26b63b44f195965c5fe2762c7a528f4b6f88ba9f8f81bf1760"
+				},
+				{
+					"name": "454.tajweed.json",
+					"bytes": 9683,
+					"sha256": "ac1322191858cd5c6550c27630d73e5d20ab8c5e7ebb0b3d6162b4b9ce15a3f0"
+				},
+				{
+					"name": "455.qvl",
+					"bytes": 14287,
+					"sha256": "967c8513cbfe9c92179bf3ca81924987200c0775ab16d1537ed58dfcc5b678be"
+				},
+				{
+					"name": "455.tajweed.json",
+					"bytes": 9865,
+					"sha256": "148616dacdff2b9539269ad885fc7463867973d1746ca19f30299da37f08e0b5"
+				},
+				{
+					"name": "456.qvl",
+					"bytes": 14475,
+					"sha256": "47f6c653032dc43fb0f88c769aad89ca1fb28e52a97ec885740f8669f9720721"
+				},
+				{
+					"name": "456.tajweed.json",
+					"bytes": 9820,
+					"sha256": "3bf72dee2672de254cdfbe8acfb978d6c79e1e920bb6f80616eaad8dd998f755"
+				},
+				{
+					"name": "457.qvl",
+					"bytes": 14760,
+					"sha256": "6bf1010787993b0bc9354e87a2aadc7ef5d32e22f1b302edf796c9014fa8d4c3"
+				},
+				{
+					"name": "457.tajweed.json",
+					"bytes": 9675,
+					"sha256": "4f85176d80d34eef10572dda36955af032f54245fa8cab87e78161842cd5f4a1"
+				},
+				{
+					"name": "458.qvl",
+					"bytes": 12360,
+					"sha256": "2a349450e11df637a6f8ce7944ead3b48a148501daae1cf4a771c70c71ef4cb0"
+				},
+				{
+					"name": "458.tajweed.json",
+					"bytes": 7907,
+					"sha256": "5654fed1b2aeb1a355990484eafd6a4cb9f43c5e2f685a7c3aba735c500e920a"
+				},
+				{
+					"name": "459.qvl",
+					"bytes": 14587,
+					"sha256": "fc779f93197723e85d2f434aebd871c3943b4f2d0f6e7e80b0fb11f38b169d1f"
+				},
+				{
+					"name": "459.tajweed.json",
+					"bytes": 9430,
+					"sha256": "fd3b28853af8e774a2f00dba8aefe66c4c6ff6962c4193acabc10567e980b10e"
+				},
+				{
+					"name": "460.qvl",
+					"bytes": 15163,
+					"sha256": "6b67aa864d36d3b9009c41736176a41b150131b4b609f02e73f120718b425fd9"
+				},
+				{
+					"name": "460.tajweed.json",
+					"bytes": 10487,
+					"sha256": "6024cfd28fe2a01f015f48512328cd4d0bff91a946fa24290caf110e609004cc"
+				},
+				{
+					"name": "461.qvl",
+					"bytes": 14567,
+					"sha256": "b5d61868a34cbf91e3d515fabccb421bdf2714400babbb0b8e5445abf2877955"
+				},
+				{
+					"name": "461.tajweed.json",
+					"bytes": 8110,
+					"sha256": "ff05b6823353e12fac0ba0c6ebc13b75f60d8f6cd30cd03cd84fce65cf3d2003"
+				},
+				{
+					"name": "462.qvl",
+					"bytes": 12541,
+					"sha256": "67a2d4576f641ba6aa68969660f4420c765b0452ed4dfd1d9e6ca3029cefa57d"
+				},
+				{
+					"name": "462.tajweed.json",
+					"bytes": 7648,
+					"sha256": "86576e8dde72e52c5856171cd5c48f96844ea42aac7b8c9d806a42d6c71ecf0c"
+				},
+				{
+					"name": "463.qvl",
+					"bytes": 13044,
+					"sha256": "bea9cafff75841d2e90755a3c96b089c0e06f627b99e2d0d5ef5d092f1ae7562"
+				},
+				{
+					"name": "463.tajweed.json",
+					"bytes": 6966,
+					"sha256": "e3d6f244c0a414eec5995289ca80a3ceb508f4fa00d32757e2d9f730c086586c"
+				},
+				{
+					"name": "464.qvl",
+					"bytes": 13626,
+					"sha256": "5624ff9f44efb662bc9370fb9504ef74771731ae7f3772b4c34ba04bc9d094fa"
+				},
+				{
+					"name": "464.tajweed.json",
+					"bytes": 8632,
+					"sha256": "37632bb06af8bcb2eac62a16704251dd79abcd3e7e2d37b5b037397491f2d55e"
+				},
+				{
+					"name": "465.qvl",
+					"bytes": 13047,
+					"sha256": "b34a5b26f0a3f0a853e5c029f73ca0743fc77926bd65dcb46e89aa0c1331dc75"
+				},
+				{
+					"name": "465.tajweed.json",
+					"bytes": 7730,
+					"sha256": "6677fb3c98bba7d2fc0d804941c2afb8fcb7dd193ef1d7b5f28f78f95797caa1"
+				},
+				{
+					"name": "466.qvl",
+					"bytes": 13679,
+					"sha256": "112d3156dcd51a8ce717f7091de3c933aa90b508c6a1eb1d1e13da0a3d752f23"
+				},
+				{
+					"name": "466.tajweed.json",
+					"bytes": 7726,
+					"sha256": "89f963410887f8d0c8555eebdf056c9e527dd847129ff8e4a3e0656640ed1d62"
+				},
+				{
+					"name": "467.qvl",
+					"bytes": 12143,
+					"sha256": "e1cb34fa4176dfb99f23aee8beeaee2e9f34bf52b4fd9e85eaae70238ff1fe73"
+				},
+				{
+					"name": "467.tajweed.json",
+					"bytes": 6367,
+					"sha256": "3b5b61df69c23e8148d709d2fa7aacedd4652c628d8e5cfc4c4f26996774485a"
+				},
+				{
+					"name": "468.qvl",
+					"bytes": 13032,
+					"sha256": "04f1ec1c7b697efd35de0534d26bd4572b47683a2bac0fc0461a703c93804246"
+				},
+				{
+					"name": "468.tajweed.json",
+					"bytes": 7674,
+					"sha256": "0fdb55eec404f44d8a87bd8b8ddf5f2af0840f1e690e82a1c7701d45a3abeadb"
+				},
+				{
+					"name": "469.qvl",
+					"bytes": 13186,
+					"sha256": "a9827e9ae5e034337838a7d24f688f3ea4bac01b88dfa093f5f033fcd74f569e"
+				},
+				{
+					"name": "469.tajweed.json",
+					"bytes": 8257,
+					"sha256": "867fc30dc33bd454c35053a5539e32a052fcbc6c0832025e81a7d67a5ad2d73d"
+				},
+				{
+					"name": "470.qvl",
+					"bytes": 12470,
+					"sha256": "696f095073ec81533dbb5bcaa87c6230fef133b90e8877a1d9e3502bc3de5198"
+				},
+				{
+					"name": "470.tajweed.json",
+					"bytes": 8090,
+					"sha256": "c379da7fe4356009e7f0165f76658a9a34bfa14c1f38caacd6977ce237ef6bda"
+				},
+				{
+					"name": "471.qvl",
+					"bytes": 12712,
+					"sha256": "d15b4e88d999f24740f50c1fecc8a533a4940c9a5ba32954c3900df6941ec48e"
+				},
+				{
+					"name": "471.tajweed.json",
+					"bytes": 7580,
+					"sha256": "25f7bacf0536ca4a5c125a79c0d687c1c2ae307dbdaa92cc22e4dcfbaaa631d0"
+				},
+				{
+					"name": "472.qvl",
+					"bytes": 12500,
+					"sha256": "1590b9b754c30ac14bb54262e5954cf688d5975231a2a9884eb0f99ac790798c"
+				},
+				{
+					"name": "472.tajweed.json",
+					"bytes": 8978,
+					"sha256": "8b0da87157336b6cf50f18318692eb80e6a98d29e9131221bfeb5af744554d81"
+				},
+				{
+					"name": "473.qvl",
+					"bytes": 12329,
+					"sha256": "a815d4167eee7ef3170492417312ac4755f485e232bc4594327fb399fbd5db41"
+				},
+				{
+					"name": "473.tajweed.json",
+					"bytes": 7626,
+					"sha256": "d3ab89a0ebd831fb27ed6c912805e1216a5f117d4194fc419c022862de3fd75e"
+				},
+				{
+					"name": "474.qvl",
+					"bytes": 11894,
+					"sha256": "c49d820596aee051ff248f90ed949b2c26577f8595c4c83050a218dffe7518ba"
+				},
+				{
+					"name": "474.tajweed.json",
+					"bytes": 7660,
+					"sha256": "2c17dbf239ec6d4e94097e53217a9b51add65c051d44fb770c7635cf3fd4fe18"
+				},
+				{
+					"name": "475.qvl",
+					"bytes": 13669,
+					"sha256": "0d99c0cc9698b269a5d4f2de5575cb4f64b2c120f069b9398fe747dbb17b7128"
+				},
+				{
+					"name": "475.tajweed.json",
+					"bytes": 8631,
+					"sha256": "88550ba1f045abdaa9893959b64047ec388014d34f141424dae9b68f895ab594"
+				},
+				{
+					"name": "476.qvl",
+					"bytes": 14233,
+					"sha256": "08b6a49dd086e44dd67e886eded1c0473dcd1ce96d37cd252d00918fff17cd39"
+				},
+				{
+					"name": "476.tajweed.json",
+					"bytes": 7372,
+					"sha256": "3b0f8875c2f64475ac5206e88469b2cb8932551aad88676ddd8153983314f18c"
+				},
+				{
+					"name": "477.qvl",
+					"bytes": 12363,
+					"sha256": "7d7dc54a8187d9479f56f1f2ec20bd313929620942a21a12b8277aea73df5064"
+				},
+				{
+					"name": "477.tajweed.json",
+					"bytes": 7699,
+					"sha256": "cc85d3e37ebfe9b10d11cafbeeadc20aa75c8c415a1fd1d934d6d1eb5befd5ad"
+				},
+				{
+					"name": "478.qvl",
+					"bytes": 14532,
+					"sha256": "798ef285a374029d016c1bde3ab08f63972a8b2cdeb0911d5e06815f034d1fd4"
+				},
+				{
+					"name": "478.tajweed.json",
+					"bytes": 8340,
+					"sha256": "ea2f0f35be0734f8a49bdae4a4510c3afaf0ba70ab8a95c6ad05710561207793"
+				},
+				{
+					"name": "479.qvl",
+					"bytes": 14964,
+					"sha256": "342d1aca69fa6741d1a4f5fbd677fc87a6dee6e5d3edbb8911bb87357f0bfc3f"
+				},
+				{
+					"name": "479.tajweed.json",
+					"bytes": 9283,
+					"sha256": "76658d3874bdfb225a8a28c6f124175b3a37be4094c1c36ac452ed8da1e46593"
+				},
+				{
+					"name": "480.qvl",
+					"bytes": 13393,
+					"sha256": "6853a13ddbd93b0f5915a4d4daeea569dde85d0aaec5b6bac612e187861f289e"
+				},
+				{
+					"name": "480.tajweed.json",
+					"bytes": 7182,
+					"sha256": "f06848e00436b9aeda3f5aab64c9ab91b3d3456c1ab04baffcb3c737db38d8d7"
+				},
+				{
+					"name": "481.qvl",
+					"bytes": 14676,
+					"sha256": "117438deff1abafaece87a550e6a062c709d2fda5da22c1e9d24f2d7eb5ca988"
+				},
+				{
+					"name": "481.tajweed.json",
+					"bytes": 8397,
+					"sha256": "cd7b992f4e98614c1616fa546a50d4e27329403d041e79eaabfdd91fec4bc560"
+				},
+				{
+					"name": "482.qvl",
+					"bytes": 13528,
+					"sha256": "6a3c238ec0dddcaf54b99bf1c3f79a5f738c851242e49f14e23faaa1a1594806"
+				},
+				{
+					"name": "482.tajweed.json",
+					"bytes": 8519,
+					"sha256": "2e1b1b1c141a84a44e4fb7c2aaf5c3fa6b4a726611ee0128b89186e97be74888"
+				},
+				{
+					"name": "483.qvl",
+					"bytes": 12334,
+					"sha256": "0e0df195795055f233320f523c6daabcbe3dae0670c3a05a43362830a641548d"
+				},
+				{
+					"name": "483.tajweed.json",
+					"bytes": 7840,
+					"sha256": "1372a69ed998e78078782ebe3fa16673f4d253624126b6db3ea8cb6faa56f415"
+				},
+				{
+					"name": "484.qvl",
+					"bytes": 13994,
+					"sha256": "e5ca121451a80f904c1ec34f1c4ebf9741242636bd0db10ea842e50b6bb3a15a"
+				},
+				{
+					"name": "484.tajweed.json",
+					"bytes": 7978,
+					"sha256": "fdcf4408afd3bfb0a6e67156ba747eb3f9bc5d5ff236289deb357f795090363f"
+				},
+				{
+					"name": "485.qvl",
+					"bytes": 13237,
+					"sha256": "417000ed69e8344c7c2f331f869f6d50a0b25eb739d46c95b14eb52433f54f55"
+				},
+				{
+					"name": "485.tajweed.json",
+					"bytes": 7379,
+					"sha256": "54fa20e16091c1928dd68d98b1dab45c9e2a500fc3b92758bfc01f2ee624a9a1"
+				},
+				{
+					"name": "486.qvl",
+					"bytes": 14423,
+					"sha256": "264f1e63b1c257117ef81e4984b38c985ee386c6e3e01cc4b1d3b40092689bf8"
+				},
+				{
+					"name": "486.tajweed.json",
+					"bytes": 8897,
+					"sha256": "8dcf24a115c73353e25f084d8c61785ef209c19cca4d799dfa3679bd5828ec7f"
+				},
+				{
+					"name": "487.qvl",
+					"bytes": 15187,
+					"sha256": "4226e58f3c982f92abbb9521dc867956e1aacd055b78450da51e334dad999562"
+				},
+				{
+					"name": "487.tajweed.json",
+					"bytes": 9555,
+					"sha256": "52f1c66a52f9430bbe2c5e2166e6945cfa2a8a214527faa3303ebf7c2ff04e1e"
+				},
+				{
+					"name": "488.qvl",
+					"bytes": 13365,
+					"sha256": "5701dd6e0642224690e4b113e29272dd095d0212743df43ea45faa7bdcaa426b"
+				},
+				{
+					"name": "488.tajweed.json",
+					"bytes": 8884,
+					"sha256": "3ecb8eccd2f52048b20858c2df085018b412e7b92fc01a28f8dfa6d1ed03c3c9"
+				},
+				{
+					"name": "489.qvl",
+					"bytes": 11637,
+					"sha256": "0c613382e0b19c81066fcae921d39101606e99d43a199eaa2246811f04097fcd"
+				},
+				{
+					"name": "489.tajweed.json",
+					"bytes": 6005,
+					"sha256": "a80e055ff63a048293cec82d3aec04226f2be1a51ef56bffa8d27525b3b4bbd0"
+				},
+				{
+					"name": "490.qvl",
+					"bytes": 13641,
+					"sha256": "98bb66a38e455a3be3dd004e729c21134ecb4d03b154fa2f2ee3df3f195ff5f3"
+				},
+				{
+					"name": "490.tajweed.json",
+					"bytes": 8075,
+					"sha256": "02de7ef6a760b285b824b8a5835d914c27d4e28daf63e5e44edac93f4c83b39e"
+				},
+				{
+					"name": "491.qvl",
+					"bytes": 14792,
+					"sha256": "7ea1f6e797854b653de732511a26f6cf1525994f297e9b0dc0161c400c79bc74"
+				},
+				{
+					"name": "491.tajweed.json",
+					"bytes": 9693,
+					"sha256": "d40eb35dcb717487936a70127e1d8282feaa18b4c4b53b8f4511899ae20f0574"
+				},
+				{
+					"name": "492.qvl",
+					"bytes": 13878,
+					"sha256": "3e83636ae9f1c6050c4aa1fda05df81b62443356554cd99d0c92e03af43757fc"
+				},
+				{
+					"name": "492.tajweed.json",
+					"bytes": 7935,
+					"sha256": "36fb59235ea070c45512da29c3fd97c7134720f4775d511be33ce25af287901a"
+				},
+				{
+					"name": "493.qvl",
+					"bytes": 13787,
+					"sha256": "1497e15b0d13e73cd006c62d7fd63d0b7ef4088a4b04d92ca76d8ac0cf02c10b"
+				},
+				{
+					"name": "493.tajweed.json",
+					"bytes": 6646,
+					"sha256": "17ad5eae25dcdaeccb16bd51ee9e0e82c74dc5cc1d6adb4f6ab2799cfd04858a"
+				},
+				{
+					"name": "494.qvl",
+					"bytes": 13785,
+					"sha256": "ea0ad034695e582489da6821a873fa967c9da7abae905195d8653c90f3b7d3ab"
+				},
+				{
+					"name": "494.tajweed.json",
+					"bytes": 7083,
+					"sha256": "04eb3ae12c7477696cb04046e9a9d92e6f623e00751b3407f988622794cd0613"
+				},
+				{
+					"name": "495.qvl",
+					"bytes": 13930,
+					"sha256": "5fd48569b6de27ab6bf23a01525bae31dc04a6b5c8497ac74109358b15b7cf3d"
+				},
+				{
+					"name": "495.tajweed.json",
+					"bytes": 8118,
+					"sha256": "17b5deb3ade7017e1ea1cc39cdebb71095b0309a4ad5cda6ccce61654789eb14"
+				},
+				{
+					"name": "496.qvl",
+					"bytes": 11294,
+					"sha256": "fc4a636d4c2c5b5f4d86d35b90d6cdc59ea7a0c1a81408965afebd903117175d"
+				},
+				{
+					"name": "496.tajweed.json",
+					"bytes": 7830,
+					"sha256": "71bf338a30dad7fc21a4c6d5af24709ba0b1b222fd10d17a1afc5aae5aa7a20b"
+				},
+				{
+					"name": "497.qvl",
+					"bytes": 14000,
+					"sha256": "14bf41eb0eb67644003411c517d684fb3a9b669cf007358dcc3046bd983a1045"
+				},
+				{
+					"name": "497.tajweed.json",
+					"bytes": 8743,
+					"sha256": "315a1aa55a11188728f69be3d91aa355a655468f9fe778064aa0c9e122c4cd69"
+				},
+				{
+					"name": "498.qvl",
+					"bytes": 11267,
+					"sha256": "5834444f55479b4c5f3cdba35d9882e5f2fca5a9738a2b240202728e525e655d"
+				},
+				{
+					"name": "498.tajweed.json",
+					"bytes": 7190,
+					"sha256": "0c6f6255c355a48d4b2ecd52e7ba0c7f6b7f5ee9cadb68482c05ee0081e87def"
+				},
+				{
+					"name": "499.qvl",
+					"bytes": 14400,
+					"sha256": "562ba18fbc57420d8c8375156166a6bff1c1d63e377e65a4e8bcbfc4d98621c9"
+				},
+				{
+					"name": "499.tajweed.json",
+					"bytes": 7909,
+					"sha256": "e08e3be3a0504c61aade5fb28dc02bb9e35bc2165979dd5f2fd506753c022971"
+				},
+				{
+					"name": "500.qvl",
+					"bytes": 14753,
+					"sha256": "813169f61dc4ff41e4fb9261da2eda07e41caa34dc7366efbc7dfbbe398071da"
+				},
+				{
+					"name": "500.tajweed.json",
+					"bytes": 8333,
+					"sha256": "673c731e704ae402da6e50d4d8737682c48da3f356e02821f8c9e2fb7a5d6355"
+				},
+				{
+					"name": "501.qvl",
+					"bytes": 16768,
+					"sha256": "b40c7357c9e3d3a6b69578948ce292d5f78be5ed13648f35f92df98bcf4cb93a"
+				},
+				{
+					"name": "501.tajweed.json",
+					"bytes": 9224,
+					"sha256": "bdee87afcd1719b977a7520f6f86a89c13ead0bda834d42bd297857de33bedd0"
+				},
+				{
+					"name": "502.qvl",
+					"bytes": 12401,
+					"sha256": "25b9fe3f3602b64d56c129be41d82a50a397b225d7933e5224a8ace7df8c26d8"
+				},
+				{
+					"name": "502.tajweed.json",
+					"bytes": 8090,
+					"sha256": "92ab88980c7374ff3fd7001d9ae696af513bc0c9a726d1c4177829ceffe099a6"
+				},
+				{
+					"name": "503.qvl",
+					"bytes": 15068,
+					"sha256": "11fdf4b0688226f38d073ebdb71d3a4136c8480044b6f18f7752c1251077d582"
+				},
+				{
+					"name": "503.tajweed.json",
+					"bytes": 8198,
+					"sha256": "11936bd730b6c6ec6bcb1cfcb1926a9ff27928c868ee16607c507f9e0f8d5336"
+				},
+				{
+					"name": "504.qvl",
+					"bytes": 15392,
+					"sha256": "9dd919cf11cd586de1ee4afe484f646a0c2dd7236b390a92f94811ca6e82eed1"
+				},
+				{
+					"name": "504.tajweed.json",
+					"bytes": 8457,
+					"sha256": "d093633779895aa1e295592f50b4b59fa1463fab363885e8f18e0d87dd32bec9"
+				},
+				{
+					"name": "505.qvl",
+					"bytes": 15066,
+					"sha256": "6e377bf5630097ce40b55a8ed1279aad4809359159a7ce41b36c9d036f00689a"
+				},
+				{
+					"name": "505.tajweed.json",
+					"bytes": 8754,
+					"sha256": "1be1ec4b95d14281d847c919eae30594d05ffd4913cca3c17640602ee4a65d46"
+				},
+				{
+					"name": "506.qvl",
+					"bytes": 13496,
+					"sha256": "d6559c0d7a47c3ba37080e2b3c9d9dd9831642b54bdd6a60d954374e4f7a289f"
+				},
+				{
+					"name": "506.tajweed.json",
+					"bytes": 8614,
+					"sha256": "4906ed452dfe95f348631f5333cb8f7a9a3e7f0a88fdf72d48b972dfbb18c7a7"
+				},
+				{
+					"name": "507.qvl",
+					"bytes": 15386,
+					"sha256": "50d5195f86e0e9ae9f6622b06c37eadf91c6366ce91bc7f0cfabfedf51880d5a"
+				},
+				{
+					"name": "507.tajweed.json",
+					"bytes": 8867,
+					"sha256": "5339b31442d47ca3676f0210c83f2e31fc21019ff6088c5b3c338001f7d8dba3"
+				},
+				{
+					"name": "508.qvl",
+					"bytes": 16111,
+					"sha256": "a3033b27f1eb494f15718b3b3674f08f7655274a4a1914ffa47ab6875c6f191f"
+				},
+				{
+					"name": "508.tajweed.json",
+					"bytes": 9898,
+					"sha256": "16b80eda7da3d72cf6078fcc46d39fdf03cc7a9ad3bb1559ad6b506b886f98c1"
+				},
+				{
+					"name": "509.qvl",
+					"bytes": 13286,
+					"sha256": "37c3647c88eb9df8f903e39e9b65a4bb8239b4a60e246af8a2ba668cd62cf677"
+				},
+				{
+					"name": "509.tajweed.json",
+					"bytes": 7389,
+					"sha256": "9834950e4ef2c8e6d62c1e6a27ecc6aa24408ef97b709dc2c5af5790fb49972c"
+				},
+				{
+					"name": "510.qvl",
+					"bytes": 15231,
+					"sha256": "93292f1897b118957cea8a8680b62783483442b5258506cc28b777c978fdda5b"
+				},
+				{
+					"name": "510.tajweed.json",
+					"bytes": 9738,
+					"sha256": "425378973ebdcbf861004cc0d8f36e589686156a7a36045fd32731f9a9dee99a"
+				},
+				{
+					"name": "511.qvl",
+					"bytes": 12938,
+					"sha256": "6533c77bcee99a3570a4e37a2b5cae551e9ca684452fb5f84f78b15630034ff3"
+				},
+				{
+					"name": "511.tajweed.json",
+					"bytes": 6592,
+					"sha256": "650bf976589df6dfa4ac3a8638c189154e65141d5d89afbc9d0d0883613c633b"
+				},
+				{
+					"name": "512.qvl",
+					"bytes": 14994,
+					"sha256": "3d40c30f120847126f6a698e6a375802b2e680dcbf92a4fa9a919b1faafcd3b0"
+				},
+				{
+					"name": "512.tajweed.json",
+					"bytes": 7779,
+					"sha256": "abc54ad34cf614fab1c723ece7efd1cfbb193069a14a6f0577fae35208c8d903"
+				},
+				{
+					"name": "513.qvl",
+					"bytes": 14852,
+					"sha256": "29496e99fc4eb559afb4d61f1571a49b68465e327b496e6e9197cfb6db74e559"
+				},
+				{
+					"name": "513.tajweed.json",
+					"bytes": 8137,
+					"sha256": "7de8afc716f6b158213257d63de1706bf8a44ca7e9d745340e9bf94cfea852df"
+				},
+				{
+					"name": "514.qvl",
+					"bytes": 14627,
+					"sha256": "cb160bd4ad180b85c92a110a138d721de55fd110cdfe2a03f744654c3cb207f3"
+				},
+				{
+					"name": "514.tajweed.json",
+					"bytes": 6774,
+					"sha256": "ead2f5c71800b7cee63db21144f87f3dc09b94f64949ac8cc28aed852c8d1333"
+				},
+				{
+					"name": "515.qvl",
+					"bytes": 12798,
+					"sha256": "377f6d3ee51f6db434209350a19b49967b128aadb4bccf10c53940adb2b7110f"
+				},
+				{
+					"name": "515.tajweed.json",
+					"bytes": 8454,
+					"sha256": "ffc8b36b7637b5e27527aa59596d276d4fa5f181778205d68d1aa29fabb5dd56"
+				},
+				{
+					"name": "516.qvl",
+					"bytes": 16160,
+					"sha256": "c78261d8e897eeb0dd6af89118cb967a1bd496c75162d9f6fd2369051850333c"
+				},
+				{
+					"name": "516.tajweed.json",
+					"bytes": 10292,
+					"sha256": "8a744e1449c55e62f9dcd7f241e6ba90ae8c8d77060c44580a027628baaa6440"
+				},
+				{
+					"name": "517.qvl",
+					"bytes": 15201,
+					"sha256": "8a01b49b92f46a84294cbe8a6a9d84b349452442da8089b280a28d79541e3d3e"
+				},
+				{
+					"name": "517.tajweed.json",
+					"bytes": 9971,
+					"sha256": "c8e5f36a33549aa863ea7e54d7cddc68bcd04d36615ce37c43bcc027ed38afee"
+				},
+				{
+					"name": "518.qvl",
+					"bytes": 12316,
+					"sha256": "dadd3f21464d10633c4fbafd756c04bc768e9b21cc9f2b77f4305b61be34d251"
+				},
+				{
+					"name": "518.tajweed.json",
+					"bytes": 8599,
+					"sha256": "b3ac0067b75273271a5e5d5bbd391a7431db81751c11aa617c7728d5d89487d4"
+				},
+				{
+					"name": "519.qvl",
+					"bytes": 15920,
+					"sha256": "5c124037c3322bd42cb20353a6c8b292f4a8deb0f46ad085d867ffe839b69e75"
+				},
+				{
+					"name": "519.tajweed.json",
+					"bytes": 9303,
+					"sha256": "400ee6e193bc503a728ab1681f3444eeb01e3faecf2c33eb35e8e42c82e8da8a"
+				},
+				{
+					"name": "520.qvl",
+					"bytes": 11518,
+					"sha256": "d6537bda0c1cbe15320a806c49edb608f53e1619624c36a4f28880660dd19731"
+				},
+				{
+					"name": "520.tajweed.json",
+					"bytes": 7207,
+					"sha256": "92aff40e1a7a911d4423f2864bad7fea85ac9e413604e1273a5edaffef80bc22"
+				},
+				{
+					"name": "521.qvl",
+					"bytes": 14524,
+					"sha256": "4c63c97556cbb1d75206c7f7e083e44713ed500ef1513d89a5cf68cd51677bec"
+				},
+				{
+					"name": "521.tajweed.json",
+					"bytes": 8534,
+					"sha256": "625c86de7f9da3054c549d5f33bc666092a70f3abad75ab12858c447f5667ab3"
+				},
+				{
+					"name": "522.qvl",
+					"bytes": 15181,
+					"sha256": "d298d58cd88ce938271a16814ee29dd5f58821b0969e3534640b44820e6249d1"
+				},
+				{
+					"name": "522.tajweed.json",
+					"bytes": 8727,
+					"sha256": "9e3cde0b09e053ca144e2923fc8127576d431cd32b9c460af3b306f776c40de9"
+				},
+				{
+					"name": "523.qvl",
+					"bytes": 10931,
+					"sha256": "a13effb3d60181ff598c40817548e41a7aa063590cbe97cf3283905cda351ac3"
+				},
+				{
+					"name": "523.tajweed.json",
+					"bytes": 6759,
+					"sha256": "23244e96e34102bdadcec903e7fb6997369a2069ecb950bf76cda48e939aa612"
+				},
+				{
+					"name": "524.qvl",
+					"bytes": 14747,
+					"sha256": "01890cfc2f38f7ddce219d48ddc30605d9a79e785b7851d2ccc5f1b074bf1e33"
+				},
+				{
+					"name": "524.tajweed.json",
+					"bytes": 8596,
+					"sha256": "020c80068f572ddb1236b7b239a1805e5f90194d167daa0afdcc639fd165f4d3"
+				},
+				{
+					"name": "525.qvl",
+					"bytes": 13836,
+					"sha256": "14ae266bc6b56a348b4b328bee4a8a7dc95a1c0e0b12f16064573ef54bfa8f45"
+				},
+				{
+					"name": "525.tajweed.json",
+					"bytes": 7627,
+					"sha256": "b028c1df1060325512368506bc439e9c713b674ce65e3dd966982bded12c33c1"
+				},
+				{
+					"name": "526.qvl",
+					"bytes": 12205,
+					"sha256": "51dffb16c5e76d91406829834ae524347404317baa604f7a5e1833d7f9f69d56"
+				},
+				{
+					"name": "526.tajweed.json",
+					"bytes": 7824,
+					"sha256": "412f9a3eb1498f936d38d6afb67b7fdd1ec287a97546e0c2acbc4914e4e48334"
+				},
+				{
+					"name": "527.qvl",
+					"bytes": 13579,
+					"sha256": "430790567af8688db7289ed867f46ae8260d9f716eae9fae9ccbf5525dccda9f"
+				},
+				{
+					"name": "527.tajweed.json",
+					"bytes": 7807,
+					"sha256": "364eec697b78adfc8f8d8a65b878aeeb190a39ef000f1e8e08b2338a01a4a004"
+				},
+				{
+					"name": "528.qvl",
+					"bytes": 10932,
+					"sha256": "5b02b54d38a1f0216406a2bfba9cebf4009da135b4b1caf13e9d84a10e96df11"
+				},
+				{
+					"name": "528.tajweed.json",
+					"bytes": 7136,
+					"sha256": "388db31598d7f8c5987749ee0193128b4882e92f917797f45ad7305d3f36199c"
+				},
+				{
+					"name": "529.qvl",
+					"bytes": 14624,
+					"sha256": "3f2e1676b099bd403564fc10a468cb59ade5e51cf4515522fc72706b6b668af7"
+				},
+				{
+					"name": "529.tajweed.json",
+					"bytes": 8871,
+					"sha256": "7d5e04353fbebdf209a3f6c4b429903e52732d48dbba80b1a74eaeaf11d79aae"
+				},
+				{
+					"name": "530.qvl",
+					"bytes": 14955,
+					"sha256": "d2c32417e99151982111def09fa528ff563ac9df996a40b959a5b20a00ef3ecf"
+				},
+				{
+					"name": "530.tajweed.json",
+					"bytes": 8861,
+					"sha256": "bc06336f26eaacf32dfd40ded8c12a05dc17716582a38c11073fab5c277e25b4"
+				},
+				{
+					"name": "531.qvl",
+					"bytes": 10929,
+					"sha256": "a674f5ba7f73f0bfb74aa88fa5eda5c59ccb351a05f9c0c9b3dfed008b18b05a"
+				},
+				{
+					"name": "531.tajweed.json",
+					"bytes": 7525,
+					"sha256": "b6b046a16a6764d323b792048a30d7ce08fb488b5f9fdecbc6538933d971aa25"
+				},
+				{
+					"name": "532.qvl",
+					"bytes": 13988,
+					"sha256": "78ff10aee4b5041a11966f1667f8152050f8dfcca9dc0d3d19b094c4d4b23c5a"
+				},
+				{
+					"name": "532.tajweed.json",
+					"bytes": 6828,
+					"sha256": "7cca9e9865ebb08458b0c165a7ecbfa0173422acaef5573d6771deddcf330f38"
+				},
+				{
+					"name": "533.qvl",
+					"bytes": 13922,
+					"sha256": "51e790a7bcc70ba37b7865bea7aae99f2d6ca6686034fd935686119a95b3e4e6"
+				},
+				{
+					"name": "533.tajweed.json",
+					"bytes": 5858,
+					"sha256": "86f8b9ee152e4e6468d3fee6fba47259c8908e96b1be76dfe07b4a589f968003"
+				},
+				{
+					"name": "534.qvl",
+					"bytes": 10786,
+					"sha256": "2df4fa788890db770aa210125234da35f359c8c3c862dbab69f0e4a957efbc33"
+				},
+				{
+					"name": "534.tajweed.json",
+					"bytes": 5890,
+					"sha256": "9db2f75e351ed670c1fa8eddd175dab830d866b72daf2fc973bdb35b61053b1f"
+				},
+				{
+					"name": "535.qvl",
+					"bytes": 13561,
+					"sha256": "b62a43375bb11dccdc9d8b24e98fc5d119af62fb3552d38afc2a6afca3ca9bf0"
+				},
+				{
+					"name": "535.tajweed.json",
+					"bytes": 8759,
+					"sha256": "88b94452e5060473286f2e234f4b14fed3b9b3eab693a9df3292a58d49575a2a"
+				},
+				{
+					"name": "536.qvl",
+					"bytes": 14253,
+					"sha256": "bda654edaf119c81e316ae4f8b3756429ac4c2b1f9157fef2de5153350c033bf"
+				},
+				{
+					"name": "536.tajweed.json",
+					"bytes": 7469,
+					"sha256": "8516133331b91416829f095bcc7f9c665cbb7f65460b39f194c073eba2bf7439"
+				},
+				{
+					"name": "537.qvl",
+					"bytes": 11871,
+					"sha256": "43dce42795bc474b17b278a69410bc862db77f8ff149abfb638d04851c10ecb9"
+				},
+				{
+					"name": "537.tajweed.json",
+					"bytes": 7602,
+					"sha256": "c5031cadd574b9cd1afc13f59729c912bb0f82e93daaae712af5fd5581128ae6"
+				},
+				{
+					"name": "538.qvl",
+					"bytes": 15391,
+					"sha256": "d8d84d1d388be05949b3e2f6e944479501514ff4364975dcbef68a3bd08f0fb0"
+				},
+				{
+					"name": "538.tajweed.json",
+					"bytes": 9406,
+					"sha256": "8329d15859c257c1f3df3139658f926140374564fbb56001164df5e4c5ffe9d8"
+				},
+				{
+					"name": "539.qvl",
+					"bytes": 15812,
+					"sha256": "e1abbbcce2c8d233f717f7a4609bec7eb5d4182637482ee01bdda8e672f03173"
+				},
+				{
+					"name": "539.tajweed.json",
+					"bytes": 9542,
+					"sha256": "0a9d808b7c6aba1609a4b2cc6ec425d9cab3fabdd52b1e6e9d43749aaa5487a8"
+				},
+				{
+					"name": "540.qvl",
+					"bytes": 13858,
+					"sha256": "c4813a8d910e9cb599af20399a8ad85d49a924688897d23e93c45200777d2f5e"
+				},
+				{
+					"name": "540.tajweed.json",
+					"bytes": 9775,
+					"sha256": "d449e7fd5b0df0a1f61a4b0649f2fa8b8caa4fef8588f707d189d48f544f97be"
+				},
+				{
+					"name": "541.qvl",
+					"bytes": 15013,
+					"sha256": "659e2caf2add479d4b4194f947120e4269757876bd7fc12091a8fa35a843bf3f"
+				},
+				{
+					"name": "541.tajweed.json",
+					"bytes": 8740,
+					"sha256": "b9ff95b8bc08e4b5cc8de135b1079bc64d2307debe82bf767f0d37ebd576cf7b"
+				},
+				{
+					"name": "542.qvl",
+					"bytes": 13293,
+					"sha256": "4a538863c92eb647ab1eece1c9428368d733cf0b25b1de086d850505202e14dd"
+				},
+				{
+					"name": "542.tajweed.json",
+					"bytes": 7682,
+					"sha256": "e199d391b273015fbe3b37b5f8dfc64e7438a346313424b5e84f23c32c455679"
+				},
+				{
+					"name": "543.qvl",
+					"bytes": 15554,
+					"sha256": "060618d93e440ed0e85f7107eceb7660f6d86a29717b42f8a60d152d31b29911"
+				},
+				{
+					"name": "543.tajweed.json",
+					"bytes": 7650,
+					"sha256": "dc6b68caf807422e9efc99796a29276d7db72d30ad715a4f870ab67d0ff4d10e"
+				},
+				{
+					"name": "544.qvl",
+					"bytes": 15751,
+					"sha256": "8ac3f87eb3d98a0b5c07c475827ebf0f94b5fcd57be7992d530a9b4194ed20c1"
+				},
+				{
+					"name": "544.tajweed.json",
+					"bytes": 9609,
+					"sha256": "a8bb010cdb202a973d12408e947fdc4e2abed33a0f3db0d9c92b65261eec4ac7"
+				},
+				{
+					"name": "545.qvl",
+					"bytes": 12059,
+					"sha256": "4f17a2cdc6822e68b054283c849f31e460d891d40e92c25abfe75f886c0aa566"
+				},
+				{
+					"name": "545.tajweed.json",
+					"bytes": 7299,
+					"sha256": "6ada76d8fe6998a6f09052cc2cd1b52e0900ab4ca7570fedf8f9effe07a7fc82"
+				},
+				{
+					"name": "546.qvl",
+					"bytes": 14761,
+					"sha256": "b62b1aea31819c43ddaffe79200718e02d5b4e34f4560dcff5bc71578293d22a"
+				},
+				{
+					"name": "546.tajweed.json",
+					"bytes": 9222,
+					"sha256": "67ed46cb2be706bd195689d3680b21783d8fb1e2c8c6df765fdd769a2663bd14"
+				},
+				{
+					"name": "547.qvl",
+					"bytes": 14166,
+					"sha256": "e57187c9fab63fcb7d24c6c25a84f7f9c7385b11ee35ba731e25f7d444d6c1a2"
+				},
+				{
+					"name": "547.tajweed.json",
+					"bytes": 8325,
+					"sha256": "ab8c060c0a68a254d8cd976aa354ab39274d9bbaa7ff35a7df3adf48a00001db"
+				},
+				{
+					"name": "548.qvl",
+					"bytes": 13420,
+					"sha256": "51fbabc2d5da0fc18465ede7def8fe331c9e441e9f2e9aa9b82c61093d0d6a6b"
+				},
+				{
+					"name": "548.tajweed.json",
+					"bytes": 8531,
+					"sha256": "956c645590c021e1351019c9a2aaf2b86a0587a6ce205619a6965c46d0e06271"
+				},
+				{
+					"name": "549.qvl",
+					"bytes": 15704,
+					"sha256": "38ddcc8bb07a9a82971c50ac22eaa28e39c4951184e2644b6f78f0f442cf336c"
+				},
+				{
+					"name": "549.tajweed.json",
+					"bytes": 7785,
+					"sha256": "df3e242da85afc119b4634ee4d31f2b6f341883c0c875219e5987ed0efa9e76e"
+				},
+				{
+					"name": "550.qvl",
+					"bytes": 16843,
+					"sha256": "f18c2e87f679c380417678930f56e39f91eee66434d6c0a6601f8568395ee388"
+				},
+				{
+					"name": "550.tajweed.json",
+					"bytes": 10145,
+					"sha256": "bf2f90a3420556f704958b16f73d93fab60f40ba4b286f4991d53e920b06329f"
+				},
+				{
+					"name": "551.qvl",
+					"bytes": 12807,
+					"sha256": "d3d392bc0caa17dffab2fe0fe32f64cd7f1b4c3cac2f02806c9ef58944909eab"
+				},
+				{
+					"name": "551.tajweed.json",
+					"bytes": 7127,
+					"sha256": "3183f9e894e916953e4361d52a23e39f013039daa87191965902f858da8704e4"
+				},
+				{
+					"name": "552.qvl",
+					"bytes": 17057,
+					"sha256": "5bb70a7f1de94327414e84f7f6369c9ebfb8352a9fcde53b1a2a33619db89b43"
+				},
+				{
+					"name": "552.tajweed.json",
+					"bytes": 9995,
+					"sha256": "85fa49e80dfcaf0429a6c786607a8897904d58439ba3f1647838520a65da45c6"
+				},
+				{
+					"name": "553.qvl",
+					"bytes": 13249,
+					"sha256": "dff5fa11011d7d626cba2103a6840ff05c47db9e0c9ad01f39f66e040919b691"
+				},
+				{
+					"name": "553.tajweed.json",
+					"bytes": 7058,
+					"sha256": "36a07427d97bcd4055fbd8f845e0c2cbdc9697a5b71da51aeb6ac3e5f53dd7f4"
+				},
+				{
+					"name": "554.qvl",
+					"bytes": 13261,
+					"sha256": "bf8f166fa3ce9750e3c88163d19b6f41190e75ec7d4aa06102d632a5dff272f9"
+				},
+				{
+					"name": "554.tajweed.json",
+					"bytes": 8572,
+					"sha256": "5a5995569d0862c1eddaee1ba276926c5b3f9a1f32194c612ab4b2468dcde208"
+				},
+				{
+					"name": "555.qvl",
+					"bytes": 13277,
+					"sha256": "5fdc49b1f53c5be180e7b3d4deb308f29f9b0242fb881e73ab443a1a1d53b037"
+				},
+				{
+					"name": "555.tajweed.json",
+					"bytes": 7784,
+					"sha256": "7732358dcbc9514288c9aa2517e444cf7f0a116dda4376372abbb265a88d4859"
+				},
+				{
+					"name": "556.qvl",
+					"bytes": 14697,
+					"sha256": "c1c3a80e61a9e87e0db5aca3b436f24364d071432eec1e87b171a442e1525291"
+				},
+				{
+					"name": "556.tajweed.json",
+					"bytes": 8317,
+					"sha256": "0b9899a045a8c4107ad7ae013119b8e0090f041bb2e9061d0d60f7d880dbb8ee"
+				},
+				{
+					"name": "557.qvl",
+					"bytes": 13067,
+					"sha256": "77422a663bba54394bf24dd862238b11bf2a660bfe4ba92cafdb8c6ed2a8cf03"
+				},
+				{
+					"name": "557.tajweed.json",
+					"bytes": 7791,
+					"sha256": "e09da724c7dd1361f03197a81deed48dbd96974da5139469b6d8f75878f1cce9"
+				},
+				{
+					"name": "558.qvl",
+					"bytes": 13887,
+					"sha256": "df38b69bfcc1b99fb2eee940d75ea508b7c6d10af9f4feb7a2eaa80a0e1f0cf5"
+				},
+				{
+					"name": "558.tajweed.json",
+					"bytes": 8894,
+					"sha256": "5a01c0fc284620790e5ef8562831fbe192f86c2b18508349f10bf643e5cbca92"
+				},
+				{
+					"name": "559.qvl",
+					"bytes": 16203,
+					"sha256": "94aa7b10f4de0b962e7686e8989edcaa27c1efd43020dc4c6e108138a1d2486b"
+				},
+				{
+					"name": "559.tajweed.json",
+					"bytes": 10876,
+					"sha256": "08163cfa538175e5f0bae2d4db6bae281eb10b847e5236b062e075b38724eb81"
+				},
+				{
+					"name": "560.qvl",
+					"bytes": 13936,
+					"sha256": "f4a9837385d12b52789da98042a6fcfaec91effd120d22a629c942f26a941afc"
+				},
+				{
+					"name": "560.tajweed.json",
+					"bytes": 8436,
+					"sha256": "9bec9cc1fe593e3d050d87efcf3e1923f59c100a1af35e77affd2cf935fb5f54"
+				},
+				{
+					"name": "561.qvl",
+					"bytes": 14028,
+					"sha256": "209f2233bfee2019ebf05965878119e849c7781c108dae9fba06caa0992ecfca"
+				},
+				{
+					"name": "561.tajweed.json",
+					"bytes": 7735,
+					"sha256": "947d960e512b3ccec8403562323491d63fa835e703c9701bb2a35cb3a8f98cfa"
+				},
+				{
+					"name": "562.qvl",
+					"bytes": 13816,
+					"sha256": "29c3d79297c92d2655afa83eab3c670e78c0b7bbfaa0b5716da95d9febe651ea"
+				},
+				{
+					"name": "562.tajweed.json",
+					"bytes": 8377,
+					"sha256": "0f7940a0c04caaaebd6577813d2136cfb2a65692fc80d2300b7205c85b2041be"
+				},
+				{
+					"name": "563.qvl",
+					"bytes": 13859,
+					"sha256": "da2eb1d36b6260230fd326986e3541ac9879c2c0280b4265a4238ab9e045b95c"
+				},
+				{
+					"name": "563.tajweed.json",
+					"bytes": 9832,
+					"sha256": "299d8a372819506e952e464a21853bd94ce49628fe6f8cd8b8e2cb268e96ac91"
+				},
+				{
+					"name": "564.qvl",
+					"bytes": 12430,
+					"sha256": "7725ac29ea4173607be029145f9c6a59666fbc17f9a5f21cac366eb9625b6ad5"
+				},
+				{
+					"name": "564.tajweed.json",
+					"bytes": 6657,
+					"sha256": "05561253f9b3af55b549cd9b15a04a38f92164cf5ed714e1c0e5315ba4eb15af"
+				},
+				{
+					"name": "565.qvl",
+					"bytes": 16467,
+					"sha256": "ac72e2f08b03b9ad623a6420b74dab8e5a0e79a2d5f58f1d22d6d0701fd6a63f"
+				},
+				{
+					"name": "565.tajweed.json",
+					"bytes": 9959,
+					"sha256": "d44492fadc73ae0cc8d5c717b5f278b8c9a858bc95707e8909906337830eae95"
+				},
+				{
+					"name": "566.qvl",
+					"bytes": 13507,
+					"sha256": "f34fbe4be7d185cb4ec97e71128e1ff80aebd6637d0f32cbdb0c25316642f41b"
+				},
+				{
+					"name": "566.tajweed.json",
+					"bytes": 7647,
+					"sha256": "cdf408eac142212d22debc225071ebaaeeaf7ea374125d88a9e739372b0fe1d6"
+				},
+				{
+					"name": "567.qvl",
+					"bytes": 16238,
+					"sha256": "157b11243675c3ab34214128cf014861d2191a7a7ce203825cc99cd69b86dd04"
+				},
+				{
+					"name": "567.tajweed.json",
+					"bytes": 8122,
+					"sha256": "7b1301f95756461841848082b36c76104e70330b1c8f3734403337921685ffb9"
+				},
+				{
+					"name": "568.qvl",
+					"bytes": 12420,
+					"sha256": "86b41840b0030511b52bfbe625c9cc6bc1651eef3e17fe82ac83e15717320c04"
+				},
+				{
+					"name": "568.tajweed.json",
+					"bytes": 6721,
+					"sha256": "0674437fb4d2a3d0191537edfffc23f47c6ecdba6b55a25347bc5936f9882f47"
+				},
+				{
+					"name": "569.qvl",
+					"bytes": 14823,
+					"sha256": "ee17ed1fbfe6872590e141c04154bc4a599be352c6dc9ff591458fe0a3e298bd"
+				},
+				{
+					"name": "569.tajweed.json",
+					"bytes": 8395,
+					"sha256": "e99a89cfe083a0f617317a0e30f19a0a4703567aa09a704be6efb9d5a694631a"
+				},
+				{
+					"name": "570.qvl",
+					"bytes": 11898,
+					"sha256": "5d1d4800eb914db0cb2c0e6a72f81acaed76042cf25fe51437482f58745cf381"
+				},
+				{
+					"name": "570.tajweed.json",
+					"bytes": 7948,
+					"sha256": "c85f401c51ea1aca911f48454ae8851676a2c2f83bc3b01562438a06f1e5a680"
+				},
+				{
+					"name": "571.qvl",
+					"bytes": 13561,
+					"sha256": "5ed636d98289aabf53449549509371187d2b44685332d010083ae11e171d06ce"
+				},
+				{
+					"name": "571.tajweed.json",
+					"bytes": 8930,
+					"sha256": "c6ad73a5d37ef8ec8a5a040483b9fb721b25408f4ec7814b6583c4d30d8575c9"
+				},
+				{
+					"name": "572.qvl",
+					"bytes": 12365,
+					"sha256": "1469106c8881149a29690e165720c4d34ad4604d60406d750c77a1cebf839557"
+				},
+				{
+					"name": "572.tajweed.json",
+					"bytes": 9204,
+					"sha256": "0219dc95868b243cc481ea15848ae7356050d0552deecb8aad351ff972b61e4d"
+				},
+				{
+					"name": "573.qvl",
+					"bytes": 14022,
+					"sha256": "379eb999c87e5a89daa4960ebd84427fedb859ff23748e0c0020ff57f03c207a"
+				},
+				{
+					"name": "573.tajweed.json",
+					"bytes": 8751,
+					"sha256": "de1c339984cefe4f8e99a563a8f2e27d4082acec4c3d592baaae3d9ee415d2fb"
+				},
+				{
+					"name": "574.qvl",
+					"bytes": 12882,
+					"sha256": "debc886bd2693a66b858318c1b535664f1adeae758521f4a9641386d9e48fb6e"
+				},
+				{
+					"name": "574.tajweed.json",
+					"bytes": 6795,
+					"sha256": "e3d0ed5944c9df394d0cfcbb543ed7d30d1b7599f5ae38efb4f2702e55fdf8e6"
+				},
+				{
+					"name": "575.qvl",
+					"bytes": 13424,
+					"sha256": "6ff3028f2801aea2c6da48a33dde4823f53d15b0d208abb19d84431577842c6d"
+				},
+				{
+					"name": "575.tajweed.json",
+					"bytes": 9640,
+					"sha256": "45491a3c32d292b8678a63434dab872f2a3290ce8b8b7c14debe2a68a56a000a"
+				},
+				{
+					"name": "576.qvl",
+					"bytes": 15226,
+					"sha256": "3d8a0bd611432ad45040d8ae43e45c8bed7f8f1e18e850fd627ed4b913b6c429"
+				},
+				{
+					"name": "576.tajweed.json",
+					"bytes": 8721,
+					"sha256": "f37a2f8866262d6c33bbdda781f0cee4d16c7091dba985322c864826309c5ad0"
+				},
+				{
+					"name": "577.qvl",
+					"bytes": 12971,
+					"sha256": "126d6a48092e353bf675626eeff71564034ee021ea371a8d201e3fb1c1b7a7e8"
+				},
+				{
+					"name": "577.tajweed.json",
+					"bytes": 7476,
+					"sha256": "dafd61e1a1a9d4bd48d18ddb45637ae8bc1bf4d9d4ce8f6d5a9e9e6de76d1f1f"
+				},
+				{
+					"name": "578.qvl",
+					"bytes": 12324,
+					"sha256": "c790b78c895de8f979eb83ca7169e35b68bd61841e6f67867e9e79d8f263b820"
+				},
+				{
+					"name": "578.tajweed.json",
+					"bytes": 7965,
+					"sha256": "09b116c3ab6249ec2e5a4cbacee18ddf27bd3fde71f06d6e9e118b60dbf2838b"
+				},
+				{
+					"name": "579.qvl",
+					"bytes": 15946,
+					"sha256": "76fb7a9b045bd17499edd5ac38398d559d17c2809983a21ad00b7884c47c4252"
+				},
+				{
+					"name": "579.tajweed.json",
+					"bytes": 8756,
+					"sha256": "30d17b482c1ce8fedd16985d0cf0dc2a6ffc95823ff763d87c1ade5df88644b5"
+				},
+				{
+					"name": "580.qvl",
+					"bytes": 12254,
+					"sha256": "a1e0843337655a53d5a934352d956b1e61081c1304938dd19a5a59211fe07eb2"
+				},
+				{
+					"name": "580.tajweed.json",
+					"bytes": 6245,
+					"sha256": "676a21e8c9358a525ae71cf76e6790a6248fc0b4f87cff96ceffb4a38e567581"
+				},
+				{
+					"name": "581.qvl",
+					"bytes": 15123,
+					"sha256": "88c628bae0604f894ee8df459d0f5d8a29b148d1fb8f08f771a5a301d9536677"
+				},
+				{
+					"name": "581.tajweed.json",
+					"bytes": 8127,
+					"sha256": "7f1e571933e641d145cbaa519a6cf4d0f12246c85607bcaa603f7964520169e3"
+				},
+				{
+					"name": "582.qvl",
+					"bytes": 12463,
+					"sha256": "364f6f57f4f72c6fb9d71f1453a6f6eec61160c352ad66be03f480a0a67917b1"
+				},
+				{
+					"name": "582.tajweed.json",
+					"bytes": 5121,
+					"sha256": "24b1fb2b01a8e1d07f50f2f3676ccaada8a8b9147661885a9290af9b06d1dc13"
+				},
+				{
+					"name": "583.qvl",
+					"bytes": 12798,
+					"sha256": "032cd51a098c0b1c67e1816ea4471dcff2a89a49dbc07fe3dd17f5dfa9656b1d"
+				},
+				{
+					"name": "583.tajweed.json",
+					"bytes": 8073,
+					"sha256": "fdb1c4c1d102b63b9b685ac055f12751a9babf78b030fc5dc1da6f9af4a400a0"
+				},
+				{
+					"name": "584.qvl",
+					"bytes": 13423,
+					"sha256": "77584fec4529e889a741b3b062c2929819dd1bdcd739acf9546cd12324139fda"
+				},
+				{
+					"name": "584.tajweed.json",
+					"bytes": 7507,
+					"sha256": "4fc45d145fd71a18934ecb6634d4f35cb0be14fb14638e9998199d7136658f7b"
+				},
+				{
+					"name": "585.qvl",
+					"bytes": 12966,
+					"sha256": "f0f72a91f0d794d76702a969091164cf000dcd52caabdc97c0ae2a1e28d0d2f0"
+				},
+				{
+					"name": "585.tajweed.json",
+					"bytes": 8169,
+					"sha256": "199fa1b2e007d2820f99e41374fa985f52f3f4e8c86e764a8ea22465d171d0a3"
+				},
+				{
+					"name": "586.qvl",
+					"bytes": 10651,
+					"sha256": "b086beb5f6ea629991dba734c85e568feb1eb74f21bb09e0ec080a7c6478f85d"
+				},
+				{
+					"name": "586.tajweed.json",
+					"bytes": 6639,
+					"sha256": "4974b10d052901dea117a7078f9e5c8c1b250bd2c2d43fae53958c63897519c6"
+				},
+				{
+					"name": "587.qvl",
+					"bytes": 10020,
+					"sha256": "ce964a46a535c02190a92484bfaf4e8e09928be3ba91cd2725a372946f6dcb9f"
+				},
+				{
+					"name": "587.tajweed.json",
+					"bytes": 5822,
+					"sha256": "e232de536cc5799bbd9a6c1982a5654f1fa74137df1758052eb8bc8914bd283f"
+				},
+				{
+					"name": "588.qvl",
+					"bytes": 14234,
+					"sha256": "f92c43784edcbc1480c752f387542eab60644e5c8f579010774001cb1c1d8143"
+				},
+				{
+					"name": "588.tajweed.json",
+					"bytes": 8928,
+					"sha256": "5793c1fe65f8dd8cfca847bd101aab955aa8e1640dd1e9adb31209cc7046d31e"
+				},
+				{
+					"name": "589.qvl",
+					"bytes": 11000,
+					"sha256": "246f6bbeade11155198abc804db9f6dce0980e273ca8c1b131657bf457d58b16"
+				},
+				{
+					"name": "589.tajweed.json",
+					"bytes": 6084,
+					"sha256": "0a158ce367eace0b98e96243b243a077fe0953da8d07176d56a106c36f318165"
+				},
+				{
+					"name": "590.qvl",
+					"bytes": 11982,
+					"sha256": "51fca0f0f657e196a6e6eb19d1de591d220e6d5ff82a6e166eff0bb036e38819"
+				},
+				{
+					"name": "590.tajweed.json",
+					"bytes": 7588,
+					"sha256": "9e3735313ab5847da8b03828cf21ed15e849a416a75822f6939fe49780c1600a"
+				},
+				{
+					"name": "591.qvl",
+					"bytes": 9733,
+					"sha256": "a71c5258ae4f42ace6b5e047cf5da5cc1e193f93b3e4bd273ea90c72e7d79e14"
+				},
+				{
+					"name": "591.tajweed.json",
+					"bytes": 6999,
+					"sha256": "7e1fafcac5c4b47175f64bfe88197c3845e0308537c34a77efdfdbd56b6b94e4"
+				},
+				{
+					"name": "592.qvl",
+					"bytes": 11537,
+					"sha256": "b18d8c2c9ccc19c25af3aca926bdf46fa6cb85dfc479fbf1ae4d0aa04b4db4eb"
+				},
+				{
+					"name": "592.tajweed.json",
+					"bytes": 5724,
+					"sha256": "faa652b428abe19fd60d3254b74defdcc9024971a3dbc9f95804d214183c7e9b"
+				},
+				{
+					"name": "593.qvl",
+					"bytes": 11254,
+					"sha256": "732ad16abc5b603d270db8ec092afab9f6e7f46e30c67b8907e2c2374977476c"
+				},
+				{
+					"name": "593.tajweed.json",
+					"bytes": 6132,
+					"sha256": "6b8face2682d9f8967817028658d1c4895cabb34532046936f0d3d1f3d320df5"
+				},
+				{
+					"name": "594.qvl",
+					"bytes": 11569,
+					"sha256": "a9a30b20542423de9c65b796f8aae0b77f2d91e73c153ca0482b486b80c292e7"
+				},
+				{
+					"name": "594.tajweed.json",
+					"bytes": 6858,
+					"sha256": "6a2b4358c0c59e0a6bdf046389d5c24a8ac56b4afc2f3f5c60c284471ba692f1"
+				},
+				{
+					"name": "595.qvl",
+					"bytes": 10847,
+					"sha256": "d4e26550dfb4b515a9e1290a2fa5b9a0132d12e9cfd643c255fa922fe1dadcd1"
+				},
+				{
+					"name": "595.tajweed.json",
+					"bytes": 5548,
+					"sha256": "e5d446fa768b25657598a4779a7f74f5354f12aef57351702098f65b5360c86c"
+				},
+				{
+					"name": "596.qvl",
+					"bytes": 9358,
+					"sha256": "2ce3b497f9f721dea35b72398b970653743dd0bbad416946c2dd1b6d1ebf31ab"
+				},
+				{
+					"name": "596.tajweed.json",
+					"bytes": 4525,
+					"sha256": "2c734000eb12b4ad43b0c9c5bd5dc58580612710eb82bc7929b24ada55a7fead"
+				},
+				{
+					"name": "597.qvl",
+					"bytes": 9946,
+					"sha256": "36a72b866d589f7e8b3a69c3dea4ad9a8a23387ec176b848a35b11ba0187c07a"
+				},
+				{
+					"name": "597.tajweed.json",
+					"bytes": 6426,
+					"sha256": "00476c611294b20ea29e063eacfb1e3b45ce86cf268b7b643876b641ec762e8d"
+				},
+				{
+					"name": "598.qvl",
+					"bytes": 11342,
+					"sha256": "c017fe2252eb282e014e4dd23bd7a3be28be0db271cbe2ef5edafd11e91db1de"
+				},
+				{
+					"name": "598.tajweed.json",
+					"bytes": 5915,
+					"sha256": "26e9c8c15c3b9a27930c83ae2c46689e27602c15db613f299d9d6abc8b314ac5"
+				},
+				{
+					"name": "599.qvl",
+					"bytes": 10184,
+					"sha256": "6fcb97c4fc8be1f7e82b730efc8c2c535ebcbd1bda0242a23a6797ac91683060"
+				},
+				{
+					"name": "599.tajweed.json",
+					"bytes": 6183,
+					"sha256": "11569a40e9dbed84e0236946a2c0225083977c67ed93f9cced83f69584f9393f"
+				},
+				{
+					"name": "600.qvl",
+					"bytes": 9945,
+					"sha256": "b566c3f4e035c53d25b091a89a068cce66de9b6b0a5783470e2653e4373b920c"
+				},
+				{
+					"name": "600.tajweed.json",
+					"bytes": 5453,
+					"sha256": "32d67d6f686240d690dea2daf698b1a4f56402ea093041b1a95496517225f810"
+				},
+				{
+					"name": "601.qvl",
+					"bytes": 7536,
+					"sha256": "cf5340b808d44c59c9b9f455686923162954a9ccca84dc76dc7f415702fa0350"
+				},
+				{
+					"name": "601.tajweed.json",
+					"bytes": 4190,
+					"sha256": "d676ec7124173760a301b8f2c1d3a6a04ec61e7eaedaf80fdb69f06de8070bb9"
+				},
+				{
+					"name": "602.qvl",
+					"bytes": 6001,
+					"sha256": "80d28c5a1d1ef0b7dd3f8d18dabc7ba6aee3e9b4cab8f1f5a97983f2a666484e"
+				},
+				{
+					"name": "602.tajweed.json",
+					"bytes": 3277,
+					"sha256": "810d6539387b006306b7e15b9340babe689442d3b4603566ea523a66447343fc"
+				},
+				{
+					"name": "603.qvl",
+					"bytes": 6353,
+					"sha256": "b6c1ac49693df3c91538b3295b27efb522b7c05d16d748ed9ef8f1fd56d462a2"
+				},
+				{
+					"name": "603.tajweed.json",
+					"bytes": 3224,
+					"sha256": "23d42f11a196c2f088b4da6d5e9484697a5c83d213e645b5bd9c0e561fde5459"
+				},
+				{
+					"name": "604.qvl",
+					"bytes": 4671,
+					"sha256": "cb66fe889d82633ea343423282f59dd56b500df2ce38721bbb498d9dc0b3d5bc"
+				},
+				{
+					"name": "604.tajweed.json",
+					"bytes": 3644,
+					"sha256": "02342cd2a3bb72ef962737692728a25223bbf8fa8b3076cdf0d2e5b1186f8160"
 				}
 			]
 		}
