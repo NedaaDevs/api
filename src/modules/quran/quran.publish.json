@@ -803,11 +803,11 @@
 		}
 	},
 	"engine": {
-		"dataVersion": "v0.7.0",
+		"dataVersion": "v0.8.0",
 		"pages": {
-			"url": "engine/v0.7.0/pages.zip",
-			"bytes": 50539914,
-			"sha256": "d13d95347fd90f75c39393b523feaacdc8a11d70ff6cb6c88187c1009bae8976",
+			"url": "engine/v0.8.0/pages.zip",
+			"bytes": 50536581,
+			"sha256": "6511e1b9158280d8c9ff0beae09b6d178505555868f964fc7c79024aaa74e524",
 			"files": [
 				{
 					"name": "001.qvp",
@@ -971,8 +971,8 @@
 				},
 				{
 					"name": "017.qvp",
-					"bytes": 128865,
-					"sha256": "bf16257c4f055e655576b9756199628f83343f9a7d56ca76998a3f0bdc053bcf"
+					"bytes": 124895,
+					"sha256": "814a7cb3c15dfbb90a5f79323686fd382c07f1d0bf54d0b06cc404bfbe3cf829"
 				},
 				{
 					"name": "017.words.json",
@@ -1571,8 +1571,8 @@
 				},
 				{
 					"name": "077.qvp",
-					"bytes": 158392,
-					"sha256": "636ba9bd52795291d040cf1e040f3dd75ea7f1fd48585cd5ff6f356678c85868"
+					"bytes": 158391,
+					"sha256": "03ceee4eca1042ad59486b49c7c3154587684b2bb4d19a1fc2309a2d57861c28"
 				},
 				{
 					"name": "077.words.json",
@@ -3621,8 +3621,8 @@
 				},
 				{
 					"name": "282.qvp",
-					"bytes": 122330,
-					"sha256": "1adb13f61f8db90c00d5216a334765988aae84c02edf314e1b08a258c1454cb1"
+					"bytes": 122327,
+					"sha256": "b323ab0f8e64b49afd8f4735c80421998bc6e02a3dff47be2b2e9c7a6df18b10"
 				},
 				{
 					"name": "282.words.json",
@@ -5081,8 +5081,8 @@
 				},
 				{
 					"name": "428.qvp",
-					"bytes": 119617,
-					"sha256": "83b430f7efa15b9430ca08d2f6ca4ed15cce79742a7d84c990c3dca219e5b2a2"
+					"bytes": 119616,
+					"sha256": "2cafd923523c8d0118376959499c28c9123fc325f5b96ada6d48d80607e5fd97"
 				},
 				{
 					"name": "428.words.json",
@@ -6872,7 +6872,7 @@
 				{
 					"name": "VERSION.json",
 					"bytes": 174792,
-					"sha256": "3c15632c4fa62f7f8d480fa9f3dacdc213e900727c3f0aa08187d83a3fbc2748"
+					"sha256": "449cc2598f2d6dbf8299a69812a0d9b4e0f8115e52cead1ac0f63baf579855d9"
 				},
 				{
 					"name": "001.qvl",
@@ -7037,7 +7037,7 @@
 				{
 					"name": "017.qvl",
 					"bytes": 12848,
-					"sha256": "98403c29160f80664b3ad6861d646eac3ebfde1d64e1c0a7118669caa61a3ccb"
+					"sha256": "815beea91f5b1430f1a359ddf87e9ec7e6e77280687b65938ebe00fba1854194"
 				},
 				{
 					"name": "017.tajweed.json",
@@ -7637,7 +7637,7 @@
 				{
 					"name": "077.qvl",
 					"bytes": 15399,
-					"sha256": "5646cbcb313885b388f22e8db90f629296b9df7c8d22ab4458a5b99b8f566d48"
+					"sha256": "9209552ed56a7b73ffb9d375c7e31726f999c1d6a2626a9d192c3a50eda76d0c"
 				},
 				{
 					"name": "077.tajweed.json",
@@ -9687,7 +9687,7 @@
 				{
 					"name": "282.qvl",
 					"bytes": 12156,
-					"sha256": "1f059cd244580d88c4ec103b4b21c4e43573e6c01aff3a7bf597cc6a061c834f"
+					"sha256": "0134c9fecc8badc60906593b23c6c85b3aaff3940422b93d5dab938efaabcbf3"
 				},
 				{
 					"name": "282.tajweed.json",
@@ -11147,7 +11147,7 @@
 				{
 					"name": "428.qvl",
 					"bytes": 11101,
-					"sha256": "27004c9c38bdd120dbc0954812c1aabddbd65a93eabc8e3eef7295a152183200"
+					"sha256": "f0ddcd4289f49f8aebcdfa624ec9c76ce7bfa5bf0cc227fed1ef53d9a83b379d"
 				},
 				{
 					"name": "428.tajweed.json",
