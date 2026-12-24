@@ -1,0 +1,2447 @@
+{
+	"contentVersion": 3,
+	"colours": [
+		{
+			"id": "night",
+			"name": {
+				"en": "Night",
+				"ar": "ليلي"
+			},
+			"bg": "#141B3C",
+			"ink": "#EFE7D2",
+			"soft": "#8C9AC6",
+			"acc": "#D9A441",
+			"paper": "#1B2550",
+			"panel": "#243062"
+		},
+		{
+			"id": "ivory",
+			"name": {
+				"en": "Ivory",
+				"ar": "عاجي"
+			},
+			"bg": "#F3EEE2",
+			"ink": "#1E2A5A",
+			"soft": "#7C819A",
+			"acc": "#B3402A",
+			"paper": "#FFFEFB",
+			"panel": "#F5F1E6"
+		},
+		{
+			"id": "blush",
+			"name": {
+				"en": "Blush",
+				"ar": "وردي"
+			},
+			"bg": "#F4DDD3",
+			"ink": "#6E1F2A",
+			"soft": "#A0707A",
+			"acc": "#C8643C",
+			"paper": "#FFFAF8",
+			"panel": "#FBEDE7"
+		},
+		{
+			"id": "olive",
+			"name": {
+				"en": "Olive",
+				"ar": "زيتوني"
+			},
+			"bg": "#2E3524",
+			"ink": "#E9DDBF",
+			"soft": "#A3A883",
+			"acc": "#C8643C",
+			"paper": "#384029",
+			"panel": "#434C33"
+		},
+		{
+			"id": "sage",
+			"name": {
+				"en": "Sage",
+				"ar": "أخضر فاتح"
+			},
+			"bg": "#DDE3D6",
+			"ink": "#23382B",
+			"soft": "#6C7F6F",
+			"acc": "#B3402A",
+			"paper": "#F6F8F2",
+			"panel": "#E8EEE3"
+		},
+		{
+			"id": "plum",
+			"name": {
+				"en": "Plum",
+				"ar": "برقوقي"
+			},
+			"bg": "#3A1F3D",
+			"ink": "#F1E3D3",
+			"soft": "#B093B0",
+			"acc": "#E0A458",
+			"paper": "#48294B",
+			"panel": "#56345A"
+		},
+		{
+			"id": "teal",
+			"name": {
+				"en": "Teal",
+				"ar": "أزرق مخضر"
+			},
+			"bg": "#0F4A4A",
+			"ink": "#EAF1E4",
+			"soft": "#8DB8B0",
+			"acc": "#E8B9A0",
+			"paper": "#155757",
+			"panel": "#1D6464"
+		},
+		{
+			"id": "sand",
+			"name": {
+				"en": "Sand",
+				"ar": "رملي"
+			},
+			"bg": "#E9DCC3",
+			"ink": "#4A2E1B",
+			"soft": "#8F7A62",
+			"acc": "#1F3F8F",
+			"paper": "#FBF6EA",
+			"panel": "#F2E8D3"
+		}
+	],
+	"grounds": [
+		{
+			"id": "fanoos-night",
+			"status": "offered",
+			"name": {
+				"en": "Glowing lantern",
+				"ar": "فانوس مضيء"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "af094a3c1a50a17a1cd9311159c2b91151a409bcf38a41a2471663da9234e103",
+					"bytes": 24770,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "34a8aa417392d223e5dc8fbb3955ad08a722b993dfcd2add2d26625bcc46e4ba",
+					"bytes": 29798,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "4c2403f5f4992222e65e77503242c6ecd1907a3bbca51cd4cd44d12b5e9e5f58",
+					"bytes": 1816,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#1B2A66",
+				"ink": "#FFF1C8",
+				"soft": "#DCD3B8",
+				"acc": "#E7C06A"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 610,
+					"bottom": 1240
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 860,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "fanoos-trio",
+			"status": "offered",
+			"name": {
+				"en": "Three lanterns",
+				"ar": "ثلاثة فوانيس"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "fe009c58af3dc91bc54877a72b31119db31eec3c89745a3e170a32ea65e0a2c3",
+					"bytes": 22502,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "c8d46b728d2c5507b90be61a09943fd25274f10ca597384d6df03e7b3b48aa30",
+					"bytes": 28274,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "98021fb982c79a75dbeb2bb15b4a93b1b998c4d12bf8fcdbe88873313b8cc233",
+					"bytes": 1706,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#F3E8D4",
+				"ink": "#4A2A1C",
+				"soft": "#6B4A38",
+				"acc": "#B4532F"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 550,
+					"bottom": 1240
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 770,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "sheep-hill",
+			"status": "offered",
+			"name": {
+				"en": "Two sheep on a hill",
+				"ar": "خروفان على التلة"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "2c7af96f0b3ceef8d3bc51399e77fbeffa9dacba94bc7cc3e7676bec4b3d8925",
+					"bytes": 19824,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "7d3047cba94885363cfa2e26a9a50d08a1f6961eb1f8a0af4f77f91ea52df170",
+					"bytes": 21422,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "0f2795797a9bcc8a41b17cec6d5e4b3822b40100bf45bffabe73b999364188e4",
+					"bytes": 1532,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#F2E1BE",
+				"ink": "#4A3320",
+				"soft": "#6B5238",
+				"acc": "#8A5A1E"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 120,
+					"bottom": 790
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1120
+				}
+			}
+		},
+		{
+			"id": "sheep-dusk",
+			"status": "offered",
+			"name": {
+				"en": "Sheep and crescent",
+				"ar": "خروف وهلال"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "75db78d7df0f87c230e0d63aea1e6d7c7bd268f1d1c71fdebdf43325c9f3fa71",
+					"bytes": 21428,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "c1f09af2de874b8e8d96122e980769e1ddf64709ea41df093894c2df8b194d55",
+					"bytes": 26524,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "47eeb7859ad1a8f16a94c10e8d053dd2a836ca1d05354f4da2286277ae664de2",
+					"bytes": 1900,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#3C3670",
+				"ink": "#FFF1D6",
+				"soft": "#E3D3C8",
+				"acc": "#F0C58A"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 320,
+					"bottom": 870
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 430,
+					"bottom": 1250
+				}
+			}
+		},
+		{
+			"id": "dallah",
+			"status": "offered",
+			"name": {
+				"en": "Coffee and dates",
+				"ar": "قهوة وتمر"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "50ca4f74543dcf9edc36fd66ac8ad9e83b3130c0391a3741be1bb4c8e419fedb",
+					"bytes": 20382,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "81a14635df287e42fb492cfc9d9f7bd1d0b1eb6f7ec5dfe779972b97df92075c",
+					"bytes": 24620,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "4d1ec8caf60ce5bc1043e4defa9464ef4b54ee0088d2e0540d923d9fea6c5483",
+					"bytes": 1586,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#F0DFD0",
+				"ink": "#4A2A1C",
+				"soft": "#6E4B38",
+				"acc": "#8F6222"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 120,
+					"bottom": 650
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 930
+				}
+			}
+		},
+		{
+			"id": "fanoos-single",
+			"status": "offered",
+			"name": {
+				"en": "Brass lantern",
+				"ar": "فانوس نحاسي"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "f81697bd22fcc23744abefc61829948df1b2c5275981a99cba24ce09eba3865f",
+					"bytes": 30306,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "be28c04af215d14190c83d1f2ff9beb5fc2e53343484729f38b2eccef35fc5e1",
+					"bytes": 29258,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "815ec4c6380e27b2269510ec0b789ab1b4c1f46271acec40f82b29fe93158ba0",
+					"bytes": 2854,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#0E2538",
+				"ink": "#FFF1B7",
+				"soft": "#D9CDA0",
+				"acc": "#E9AD59"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 810,
+					"bottom": 1270
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 1040,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "fanoos-row",
+			"status": "offered",
+			"name": {
+				"en": "Hanging lanterns",
+				"ar": "فوانيس معلّقة"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "ed6cf72bc7ceaffeac7223dd949d74b52dd9561d6130fd697e1a1c72fa68faf9",
+					"bytes": 44176,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "042cef0e67f0dbe5e311503aaec780f13f058b4949e7bc2f7b4f4de72b32d3b5",
+					"bytes": 44684,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "1a2be0051512472e4f50d395281b9161909dffc4bc4c3a4f764a51789acaf610",
+					"bytes": 4110,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#164A50",
+				"ink": "#FFF1B7",
+				"soft": "#D9D6B0",
+				"acc": "#E9AD59"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 790,
+					"bottom": 1270
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 1040,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "crescent-star",
+			"status": "offered",
+			"name": {
+				"en": "Crescent and star",
+				"ar": "هلال ونجمة"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "78a1591dfeea2ef52884937a36793703150b40d4768f78cf86ef431face94eae",
+					"bytes": 20268,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "0e6b74a61a69be4ed3ccf975b133e56afc7f29dab61c5418e6df9e30ab5443c8",
+					"bytes": 20842,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "68ac7c943ab6648df3ad5222260c16d999d26647d30651f9cb1775f7f2267845",
+					"bytes": 1948,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#1D1F40",
+				"ink": "#FFF1B7",
+				"soft": "#D3C9B8",
+				"acc": "#E9AD59"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 770,
+					"bottom": 1270
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 1020,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "mesaharati-drum",
+			"status": "offered",
+			"name": {
+				"en": "Suhoor drum",
+				"ar": "طبلة المسحراتي"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "7cb6425ae0393bd7e0ae7578d0aa024ad8549aad89997e07705f6f00a6bdebe8",
+					"bytes": 28908,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "d1983128415d3039ba842de096f1278070a7497c19f271e8b5ed7d0099a8bb04",
+					"bytes": 28138,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "795a1e608d08085083ad227eba447e7761b84480660161aac0ca07b5559e34b8",
+					"bytes": 2594,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#FBE3BD",
+				"ink": "#763B32",
+				"soft": "#8A5446",
+				"acc": "#9A4A2E"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 630
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1080
+				}
+			}
+		},
+		{
+			"id": "dates-water",
+			"status": "offered",
+			"name": {
+				"en": "Dates and water",
+				"ar": "تمر وماء"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "1361c0eeeb131456ed6dfbe854f081dab1ed8979ceb2494222cb00c9420c24d7",
+					"bytes": 21764,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "907bfcd80039daaba1041d9600e218e391a01c70589e908a429dfe5802e5e0f4",
+					"bytes": 20352,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "bc270383816df0e8ec7b514f8e37c17ce31d65373ced89706289029ee2f2e920",
+					"bytes": 1818,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#DDEDE1",
+				"ink": "#663528",
+				"soft": "#7A5044",
+				"acc": "#8A4B2C"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 730
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1200
+				}
+			}
+		},
+		{
+			"id": "sheep-one",
+			"status": "offered",
+			"name": {
+				"en": "White sheep",
+				"ar": "خروف أبيض"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "03067bc70684429222798ff78897471dbf455fd0dded66bc4d1c26f83a484ac6",
+					"bytes": 16610,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "870b0a0de723d1ede4beb00dcc0b5c3d60a12e956f64ac597137c6a529a2ba1d",
+					"bytes": 16662,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "e6ba4dce9d59185d827b8292252035228ddd1ad183b535ae32026b4cd3e4be1a",
+					"bytes": 1454,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#C4D0B6",
+				"ink": "#393745",
+				"soft": "#4F4C5A",
+				"acc": "#5A4630"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 610
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1150
+				}
+			}
+		},
+		{
+			"id": "sheep-flock",
+			"status": "offered",
+			"name": {
+				"en": "Three sheep",
+				"ar": "ثلاثة خراف"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "7bf9d113e770f0e33066a80d73e72b15ec419b3b6a13dd81e94488c6775d95dd",
+					"bytes": 17898,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "2a09bcc0b79712326b6095a7ab2fdd3ebc56ebac13ba30f573bce08963673053",
+					"bytes": 18376,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "afb227d5d637b3b227da613a53257e39d1d6ce6a2672447f4db804e3ebcc4289",
+					"bytes": 1668,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#EAE4CB",
+				"ink": "#393745",
+				"soft": "#56525E",
+				"acc": "#6B5228"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 660
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1200
+				}
+			}
+		},
+		{
+			"id": "kaaba",
+			"status": "offered",
+			"name": {
+				"en": "The Kaaba",
+				"ar": "الكعبة المشرفة"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "816fdf9c4ce0e04a521aabb80181d95525b01ccdd002d7d08001780964e501c9",
+					"bytes": 22882,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "4d416741ec242a8cd7038e1c687aa4528c7b449d6efc77dcdd8312d2ccaa3548",
+					"bytes": 21328,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "e50ceb636c8463318290dd427a8fbb53015661f4900ed0183e7be7e9f978b044",
+					"bytes": 2326,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#F8E3C0",
+				"ink": "#181C26",
+				"soft": "#4A4438",
+				"acc": "#7A5418"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 600
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1140
+				}
+			}
+		},
+		{
+			"id": "eid-sweets",
+			"status": "offered",
+			"name": {
+				"en": "Maamoul and coffee",
+				"ar": "معمول وقهوة"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "45e537562323ffd4e0bdbd2c0cf4dc423fd52edc4c6d2d4cba040ed6431a4880",
+					"bytes": 37028,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "dc8f1db9345134b024b9e67eb1d40c0e4507e78c5d28ad574c9dd0b0339403a4",
+					"bytes": 36370,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "4c1cf6719921329deb0167704b05c182e34535d5db4ef7d3bdcdaa43f07374e9",
+					"bytes": 3058,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#F9E0C6",
+				"ink": "#165356",
+				"soft": "#39686A",
+				"acc": "#8A4B2C"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 790
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1240
+				}
+			}
+		},
+		{
+			"id": "iftar-tray",
+			"status": "offered",
+			"name": {
+				"en": "Iftar tray",
+				"ar": "صينية الإفطار"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "d2c42093b67954fef04b1009f62fac640e55859cd3f3b15ec0234ca04f8b751f",
+					"bytes": 65784,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "00a4b6034c8926830d9e6e1565a45ce6abd91e7be3dc1af30ed620fc3d5ad8fc",
+					"bytes": 63882,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "70b5e81f751a7f69f15bc57e83cb614ca06ecb7d28f7e630189a42f354e01cce",
+					"bytes": 5086,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#2C534E",
+				"ink": "#F4E6C8",
+				"soft": "#E6D8BC",
+				"acc": "#EBC78F"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 520
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1090
+				}
+			}
+		},
+		{
+			"id": "courtyard-moon",
+			"status": "offered",
+			"name": {
+				"en": "Moon in the fountain",
+				"ar": "هلال في النافورة"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "84b259b5ed7f1b082a3fc14ac59e2247d0dc327b46f4ce3d7233cc37f515ad2e",
+					"bytes": 44294,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "0f1f5316fd435c086a0a3e86f81ccf7f7d573260b3a95383f54692d82f9a6563",
+					"bytes": 49368,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "dd700ce33ba5f51f2bcba222c46c7aa9ce4305f7097c456f80d7eaadfc779cc8",
+					"bytes": 3198,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#42605F",
+				"ink": "#F7E8C6",
+				"soft": "#F4E6C8",
+				"acc": "#F7E0B0"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 840,
+					"bottom": 1270
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 1070,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "coffee-tray",
+			"status": "offered",
+			"name": {
+				"en": "Coffee tray",
+				"ar": "صينية القهوة"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "acb952bbc780d972b45c99ff7d52c8e7e3e043ac4f7e8ec21df8786c80a58945",
+					"bytes": 69362,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "4cf80d4fae463ef5fef8f1e420d648a1acbdf5c303dfd6a3fee6285e32e0b207",
+					"bytes": 68874,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "5b055daccc89340b325cc40a92a30eeb3d70c41cbf52b3c05a530a8d83cd5bdc",
+					"bytes": 5026,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#894A3C",
+				"ink": "#F6E9CF",
+				"soft": "#F6E9CF",
+				"acc": "#F8E3BC"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 500
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1060
+				}
+			}
+		},
+		{
+			"id": "eid-envelopes",
+			"status": "offered",
+			"name": {
+				"en": "Eid envelopes",
+				"ar": "ظروف العيدية"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "3f1110be440f29b9946b46c5801f322cb634d9a11b4354d169ab6d8417f36ae1",
+					"bytes": 37242,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "192e110007d24f80ae0e3ed815bf22a876035af4c13854dca19fc8fee8f789dd",
+					"bytes": 36492,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "2c9398c43dbbaeb39a0779d908ec5bb8fe73da65ec1ce7085f9b80fb3776ca42",
+					"bytes": 3172,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#5E3245",
+				"ink": "#F5E1C4",
+				"soft": "#E2CBB4",
+				"acc": "#E3B878"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 850,
+					"bottom": 1270
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 1080,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "mina-tents",
+			"status": "offered",
+			"name": {
+				"en": "Tents of Mina",
+				"ar": "خيام منى"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "4d38d964954b018ec50c99d6cc747efc1beba7cbb0ab8423e1d43133f9e3ef9a",
+					"bytes": 25820,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "dfb43e9d5bef09e3c19bb9d8bdd6266c340390f4ee7a230244237a316593505d",
+					"bytes": 24906,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "4770bcfc979891ced39080c0f127d8fdbac7dbd6935f781d074aa41ecda9af7a",
+					"bytes": 2750,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#CDB692",
+				"ink": "#49372E",
+				"soft": "#49372E",
+				"acc": "#4F3218"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 850,
+					"bottom": 1270
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 1110,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "flock-above",
+			"status": "offered",
+			"name": {
+				"en": "Grazing flock",
+				"ar": "قطيع في المرعى"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "25b006b4b1260629b0e37c7be63557db04d67a80791000efe90e5388db0f4611",
+					"bytes": 27176,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "e21f9aa7f0d08706baaa1badf089d2fc2cd15b354ccfb25dcea3f5f5e09de286",
+					"bytes": 27366,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "45f55f07f8596157bf3676089f160a05f1182318986a87a147711e70cd65c8a3",
+					"bytes": 2636,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#485F41",
+				"ink": "#F3E9CD",
+				"soft": "#F0E6CA",
+				"acc": "#F6E6BC"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 510
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 1080
+				}
+			}
+		},
+		{
+			"id": "suhoor-lantern",
+			"status": "offered",
+			"name": {
+				"en": "Suhoor lantern",
+				"ar": "فانوس السحور"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "f1fc710a56ddd8f866de1b199d67e3d4e89e6e2dc9ab456d3ff523aec4bc69f6",
+					"bytes": 37412,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "8c6f3bf609901327fe0fc3b81faf5766379c3f7870978ebb82fa41cae7323e3f",
+					"bytes": 39344,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "e82f0e8c21136c268cfa310ff4e2a0be24e11e4bd8802186f4af9555c86652d9",
+					"bytes": 2760,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#1A2F50",
+				"ink": "#FFE5AB",
+				"soft": "#F0DBB0",
+				"acc": "#EBC07A"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 500
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 980
+				}
+			}
+		},
+		{
+			"id": "mataf",
+			"status": "offered",
+			"name": {
+				"en": "Around the Kaaba",
+				"ar": "المطاف"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "a3cff88d2c68e1e1f95ccf3b30dad1e3348381f7510e4de17d27f2fc2973a831",
+					"bytes": 20302,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "45f50030a7e1e026e8afc92b136f6cb1def907ed7b95630714b1907e4a796e3e",
+					"bytes": 19928,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "7a2108c1b029c563d165f471d15ae46b82e5e469dcf673c09f15a748c2f6d788",
+					"bytes": 1586,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#DDD7CB",
+				"ink": "#1C2026",
+				"soft": "#3F4148",
+				"acc": "#6E4E1C"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 110,
+					"bottom": 470
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 270,
+					"bottom": 910
+				}
+			}
+		},
+		{
+			"id": "ramadan-night-gouache",
+			"status": "offered",
+			"name": {
+				"en": "Village night",
+				"ar": "ليل القرية"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "5e8dd171d8e7a55a9f2721e256a28a37d014d71635bfc0ef48adbd9ffdbddd93",
+					"bytes": 228646,
+					"width": 1080,
+					"height": 1350
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "892c033a9a0215d5295136158d35e0ae2fba61f0e55089b3d47fec757140174d",
+					"bytes": 9912,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#383B50",
+				"ink": "#F6EAD0",
+				"soft": "#DCCFB4",
+				"acc": "#E9B872"
+			},
+			"tone": "light",
+			"focusX": 1,
+			"zone": {
+				"post": {
+					"x": 190,
+					"w": 700,
+					"top": 490,
+					"bottom": 990
+				},
+				"story": {
+					"x": 170,
+					"w": 740,
+					"top": 690,
+					"bottom": 1440
+				}
+			}
+		},
+		{
+			"id": "ramadan-paper-moon",
+			"status": "offered",
+			"name": {
+				"en": "Paper arch",
+				"ar": "قوس من ورق"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "1be72dc84932551667bb0c16121c48958bf4e5775b1a080d2a7f9958d2d0bcbb",
+					"bytes": 161856,
+					"width": 1080,
+					"height": 1350
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "b213065e40ba2a4df1fc5c6364cc5baa5069f18760d2e53b6e0bc2ef8866c72c",
+					"bytes": 7090,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#542138",
+				"ink": "#F6E7D3",
+				"soft": "#E0C3B4",
+				"acc": "#E3B876"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 200,
+					"w": 680,
+					"top": 330,
+					"bottom": 1000
+				},
+				"story": {
+					"x": 130,
+					"w": 820,
+					"top": 460,
+					"bottom": 1460
+				}
+			}
+		},
+		{
+			"id": "great-moon",
+			"status": "offered",
+			"name": {
+				"en": "Great moon",
+				"ar": "قمر كبير"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "16fee80449df12bd30ed1e8d506749ada6647426ae01d4a8b0f618f73bd31395",
+					"bytes": 55674,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "08ecd45201e691741df18f074453ca26971698b3182c1c9249b9295c8cf637c6",
+					"bytes": 69808,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "941325a8f7d00cd96491d15bae3021a7225bb01a1bc2b11009046dc29754b55e",
+					"bytes": 2586,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#1A254C",
+				"ink": "#F4F1E6",
+				"soft": "#C9CDDD",
+				"acc": "#E9CF93"
+			},
+			"tone": "light",
+			"focusX": 1,
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 545,
+					"bottom": 1240
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 780,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "night-arches",
+			"status": "offered",
+			"name": {
+				"en": "Night arches",
+				"ar": "أقواس الليل"
+			},
+			"occasions": ["ramadan"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "e818450750eb30cd215aa37c63504349e6f71858858992ed445aef72e9ea7251",
+					"bytes": 61876,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "0949099722a5264e37cdeca66df39e02507df29784a9d0bcb73461e1b1a0199b",
+					"bytes": 74960,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "b5e5c28aa1656ad0738ba68368f8c8b01f2160bad331cf4aa599ce4b69933f59",
+					"bytes": 2124,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#222A61",
+				"ink": "#FFF3CF",
+				"soft": "#CFCBDD",
+				"acc": "#E9CF93"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 190,
+					"w": 700,
+					"top": 530,
+					"bottom": 1240
+				},
+				"story": {
+					"x": 120,
+					"w": 840,
+					"top": 740,
+					"bottom": 1620
+				}
+			}
+		},
+		{
+			"id": "eid-fitr-tiles-watercolour",
+			"status": "offered",
+			"name": {
+				"en": "Painted tiles",
+				"ar": "بلاط ملوّن"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "fd1b6d79689733ef57c046f4dac2c6d33df4ec4e68dd42f5308fc70e50722049",
+					"bytes": 234056,
+					"width": 1080,
+					"height": 1350
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "fde417ea9ebe434c2087b2abe31fbd63ef818c518567deb5a0fed63fd3d13d73",
+					"bytes": 13498,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#EBEBDE",
+				"ink": "#3A5676",
+				"soft": "#44597A",
+				"acc": "#B84F5C"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 150,
+					"w": 780,
+					"top": 320,
+					"bottom": 1090
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 470,
+					"bottom": 1590
+				}
+			}
+		},
+		{
+			"id": "eid-fitr-morning-riso",
+			"status": "offered",
+			"name": {
+				"en": "Eid morning",
+				"ar": "صباح العيد"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "57596d2a59325fe517302e130fee56d73f7a0f3d834c4baf3d2c2da758208800",
+					"bytes": 187772,
+					"width": 1080,
+					"height": 1350
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "3d470ced9b970b5f1ee875b1f1b3622ff4cd8ad4bdd907dfffb5894bec0f16e9",
+					"bytes": 9536,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#FCEAD4",
+				"ink": "#5A2A24",
+				"soft": "#7D4B41",
+				"acc": "#C9543F"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 190,
+					"w": 700,
+					"top": 480,
+					"bottom": 1020
+				},
+				"story": {
+					"x": 130,
+					"w": 820,
+					"top": 690,
+					"bottom": 1480
+				}
+			}
+		},
+		{
+			"id": "blossom-sunrise",
+			"status": "offered",
+			"name": {
+				"en": "Blossom sunrise",
+				"ar": "شروق وأزهار"
+			},
+			"occasions": ["eid-al-fitr"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "0fae404d6c39fcc657cd88342955fab01fa1ceeb472ba7c2592164ee0e9cd183",
+					"bytes": 73332,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "731a1f33fa7a616b2e38822f3f71f68e7cfe3846656be63c7845ce06e7339801",
+					"bytes": 79436,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "d9685a29e8f78a5ef167fc1f5e3fd62dc51fa4caf71bc633f35eec82aac1e8f2",
+					"bytes": 2926,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#F9E7C0",
+				"ink": "#3B2A2A",
+				"soft": "#6B5148",
+				"acc": "#B5502F"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 440,
+					"bottom": 1030
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 640,
+					"bottom": 1470
+				}
+			}
+		},
+		{
+			"id": "eid-adha-desert-dawn",
+			"status": "offered",
+			"name": {
+				"en": "Desert dawn",
+				"ar": "فجر الصحراء"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "0e66a6d9877b6766d5436a4886dff4ccfb5e4d0066b31890aa1ef0155922d16a",
+					"bytes": 149232,
+					"width": 1080,
+					"height": 1350
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "360292343fafef8bfcefc7c3758f8456d0cd69beb9a9915a7d4014c85ec67275",
+					"bytes": 5408,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#E6A373",
+				"ink": "#4A2413",
+				"soft": "#4A2413",
+				"acc": "#7A2E14"
+			},
+			"tone": "dark",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 440,
+					"bottom": 960
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 620,
+					"bottom": 1400
+				}
+			}
+		},
+		{
+			"id": "eid-adha-woven-textile",
+			"status": "offered",
+			"name": {
+				"en": "Woven wool",
+				"ar": "نسيج صوف"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "200c111ec486dce43862a9aa8ae31355c5af80571c35d116c4ec5066867010b8",
+					"bytes": 213274,
+					"width": 1080,
+					"height": 1350
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "784c2e9fbe4c7560b1479cd42c7cb5d289b14e5b439bc247e653087f233c1111",
+					"bytes": 20358,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#73060B",
+				"ink": "#F7EAD2",
+				"soft": "#E8CFB4",
+				"acc": "#E7A93F"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 410,
+					"bottom": 920
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 570,
+					"bottom": 1330
+				}
+			}
+		},
+		{
+			"id": "desert-dawn",
+			"status": "offered",
+			"name": {
+				"en": "Dunes at dusk",
+				"ar": "كثبان عند الغروب"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "eea44729c33aa51d8904e026218b8f38e76f691d610b36133986797aac43e787",
+					"bytes": 105958,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "492817c979ed29bdefd4684b155035ab1714bf4f6482e2d3b3ee0201878d13c2",
+					"bytes": 126560,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "3f94906837fee0b111bfc4d2c711d3401ac86f2db0543f09f58047edae145257",
+					"bytes": 2216,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#4D3E6B",
+				"ink": "#FFF0D8",
+				"soft": "#FFF0D8",
+				"acc": "#F2C179"
+			},
+			"tone": "light",
+			"focusX": 0,
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 380,
+					"bottom": 850
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 560,
+					"bottom": 1210
+				}
+			}
+		},
+		{
+			"id": "sadu-weave",
+			"status": "offered",
+			"name": {
+				"en": "Sadu weave",
+				"ar": "نقش السدو"
+			},
+			"occasions": ["eid-al-adha"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "24bcf8ea441733415b589241a28cb436fb7b49af9e9cd15ad2ea43783558c26d",
+					"bytes": 157620,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "aaae9871d4522e6df41e7f4a95876c30844ea6b832153fb2534ab7a5ba724138",
+					"bytes": 175680,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "1408019e3c2b6a675dfef4b28a8f05eb6cd9132779fd8120d42352c79fcf9364",
+					"bytes": 10722,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#932023",
+				"ink": "#F3E6C9",
+				"soft": "#F3E6C9",
+				"acc": "#E7B04A"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 450,
+					"bottom": 1015
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 630,
+					"bottom": 1460
+				}
+			}
+		},
+		{
+			"id": "star-tiling",
+			"status": "offered",
+			"name": {
+				"en": "Star tiles",
+				"ar": "نجوم هندسية"
+			},
+			"occasions": ["ramadan", "eid-al-fitr", "eid-al-adha"],
+			"layouts": ["poster", "stationery"],
+			"picture": {
+				"post": {
+					"version": 1,
+					"sha256": "8bfb12aeed0e62ceee6c7794325b967dc504fc9b9769dee586466c86fa7a72ce",
+					"bytes": 196098,
+					"width": 1080,
+					"height": 1350
+				},
+				"story": {
+					"version": 1,
+					"sha256": "02d50a1dbb8f16a08106189b2724dd1adfa2bd31965dda28924a0d811ab9fcc6",
+					"bytes": 133858,
+					"width": 1080,
+					"height": 1920
+				},
+				"thumb": {
+					"version": 1,
+					"sha256": "53dcb816dd426a8254b3d723afeb86ea6f34931d6a8d4d2bceead3cec1488e70",
+					"bytes": 12030,
+					"width": 240,
+					"height": 300
+				}
+			},
+			"inks": {
+				"bg": "#0B383F",
+				"ink": "#F6EAD0",
+				"soft": "#B9CDC6",
+				"acc": "#E3BE72"
+			},
+			"tone": "light",
+			"zone": {
+				"post": {
+					"x": 110,
+					"w": 860,
+					"top": 560,
+					"bottom": 1140
+				},
+				"story": {
+					"x": 110,
+					"w": 860,
+					"top": 790,
+					"bottom": 1600
+				}
+			}
+		}
+	],
+	"presets": [
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "plain",
+			"colours": "night",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "return"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "fanoos-night",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "stacked",
+			"phrase": "blessed-month",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "fanoos-trio",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "fanoos-single",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "fanoos-row",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "ruqaa",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "crescent-star",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "kufi",
+			"phrase": "blessed-month",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "mesaharati-drum",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "dates-water",
+			"colours": "ivory",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "ruqaa",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "iftar-tray",
+			"colours": "teal",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "blessed-month",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "courtyard-moon",
+			"colours": "teal",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "ruqaa",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "suhoor-lantern",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "kufi",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "ramadan-night-gouache",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "blessed-month",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "ramadan-paper-moon",
+			"colours": "plum",
+			"layout": "poster",
+			"lettering": "stacked",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "plain",
+			"colours": "sage",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "blessed-month",
+			"panel": "frame",
+			"icon": "arch",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "great-moon",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "light",
+			"phrase": "none",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "night-arches",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "stacked",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "arch",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "ramadan",
+			"ground": "moon",
+			"colours": "teal",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "blessed-month",
+			"panel": "paper",
+			"icon": "crescent",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "plain",
+			"colours": "ivory",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "accepted-deeds",
+			"panel": "paper",
+			"icon": "dome",
+			"dua": "return"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "dallah",
+			"colours": "ivory",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "eid-sweets",
+			"colours": "ivory",
+			"layout": "poster",
+			"lettering": "stacked",
+			"hand": "kufi",
+			"phrase": "returning",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "coffee-tray",
+			"colours": "blush",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "returning",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "eid-envelopes",
+			"colours": "plum",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "kufi",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "eid-fitr-tiles-watercolour",
+			"colours": "ivory",
+			"layout": "poster",
+			"lettering": "stacked",
+			"hand": "naskh",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "eid-fitr-morning-riso",
+			"colours": "blush",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "returning",
+			"panel": "paper",
+			"icon": "branch",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "plain",
+			"colours": "blush",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "branch",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "blossom-sunrise",
+			"colours": "blush",
+			"layout": "poster",
+			"lettering": "light",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "branch",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-fitr",
+			"ground": "star-tiling",
+			"colours": "teal",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "plain",
+			"colours": "sand",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "accepted-deeds",
+			"panel": "paper",
+			"icon": "kaaba",
+			"dua": "return"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "sheep-hill",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "stacked",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "sheep-dusk",
+			"colours": "night",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "sheep-one",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "kufi",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "sheep-flock",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "kaaba",
+			"colours": "ivory",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "ruqaa",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "kaaba",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "mina-tents",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "naskh",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "flock-above",
+			"colours": "olive",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "ruqaa",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "mataf",
+			"colours": "ivory",
+			"layout": "poster",
+			"lettering": "line",
+			"hand": "kufi",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "eid-adha-desert-dawn",
+			"colours": "sand",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "kaaba",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "eid-adha-woven-textile",
+			"colours": "blush",
+			"layout": "poster",
+			"lettering": "line",
+			"phrase": "every-year",
+			"panel": "paper",
+			"icon": "kaaba",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "plain",
+			"colours": "olive",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "every-year",
+			"panel": "frame",
+			"icon": "star",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "desert-dawn",
+			"colours": "plum",
+			"layout": "poster",
+			"lettering": "light",
+			"phrase": "returning",
+			"panel": "paper",
+			"icon": "kaaba",
+			"dua": "none"
+		},
+		{
+			"status": "offered",
+			"occasion": "eid-al-adha",
+			"ground": "sadu-weave",
+			"colours": "ivory",
+			"layout": "stationery",
+			"lettering": "line",
+			"phrase": "accepted",
+			"panel": "paper",
+			"icon": "kaaba",
+			"dua": "none"
+		}
+	],
+	"fonts": [
+		{
+			"id": "naskh",
+			"folder": "amiri",
+			"file": "Amiri-Regular",
+			"version": 1,
+			"sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+			"bytes": 431116
+		},
+		{
+			"id": "ruqaa",
+			"folder": "arefruqaa",
+			"file": "ArefRuqaa-Regular",
+			"version": 1,
+			"sha256": "ceb786d83ba92f35e96efcd8623c2858d288e0c543c8761ba35b1020989464f9",
+			"bytes": 110696
+		},
+		{
+			"id": "kufi",
+			"folder": "reemkufi",
+			"file": "ReemKufi",
+			"version": 1,
+			"sha256": "33ead1986cd48c138c4d906c9e5a6341877268461f97623409a2014de1cd4aa4",
+			"bytes": 127152
+		}
+	]
+}

@@ -5,6 +5,7 @@ import { Elysia } from "elysia";
 // Modules
 import { athkarModule } from "@/modules/athkar";
 import { feedbackModule } from "@/modules/feedback";
+import { greetingModule } from "@/modules/greeting";
 import { healthModule } from "@/modules/health";
 import { locationsModule } from "@/modules/locations";
 import { prayerModule } from "@/modules/prayers";
@@ -38,6 +39,10 @@ export const app = new Elysia()
 						description: "Health check endpoint",
 					},
 					{
+						name: "Greeting",
+						description: "Greeting card catalogue",
+					},
+					{
 						name: "Quran",
 						description: "Quran mushaf manifest and assets",
 					},
@@ -52,6 +57,7 @@ export const app = new Elysia()
 		app
 			.use(athkarModule)
 			.use(feedbackModule)
+			.use(greetingModule)
 			.use(healthModule)
 			.use(prayerModule)
 			.use(locationsModule)
