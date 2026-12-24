@@ -1,5 +1,5 @@
 {
-	"contentVersion": 3,
+	"contentVersion": 4,
 	"colours": [
 		{
 			"id": "night",
@@ -111,8 +111,8 @@
 			"id": "fanoos-night",
 			"status": "offered",
 			"name": {
-				"en": "Glowing lantern",
-				"ar": "فانوس مضيء"
+				"en": "Lantern 1",
+				"ar": "فانوس 1"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -165,8 +165,8 @@
 			"id": "fanoos-trio",
 			"status": "offered",
 			"name": {
-				"en": "Three lanterns",
-				"ar": "ثلاثة فوانيس"
+				"en": "Lantern 2",
+				"ar": "فانوس 2"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -219,8 +219,8 @@
 			"id": "sheep-hill",
 			"status": "offered",
 			"name": {
-				"en": "Two sheep on a hill",
-				"ar": "خروفان على التلة"
+				"en": "Sheep 1",
+				"ar": "خروف 1"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -273,8 +273,8 @@
 			"id": "sheep-dusk",
 			"status": "offered",
 			"name": {
-				"en": "Sheep and crescent",
-				"ar": "خروف وهلال"
+				"en": "Sheep 2",
+				"ar": "خروف 2"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -327,8 +327,8 @@
 			"id": "dallah",
 			"status": "offered",
 			"name": {
-				"en": "Coffee and dates",
-				"ar": "قهوة وتمر"
+				"en": "Coffee 1",
+				"ar": "قهوة 1"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster"],
@@ -381,8 +381,8 @@
 			"id": "fanoos-single",
 			"status": "offered",
 			"name": {
-				"en": "Brass lantern",
-				"ar": "فانوس نحاسي"
+				"en": "Lantern 3",
+				"ar": "فانوس 3"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -435,8 +435,8 @@
 			"id": "fanoos-row",
 			"status": "offered",
 			"name": {
-				"en": "Hanging lanterns",
-				"ar": "فوانيس معلّقة"
+				"en": "Lantern 4",
+				"ar": "فانوس 4"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -489,8 +489,8 @@
 			"id": "crescent-star",
 			"status": "offered",
 			"name": {
-				"en": "Crescent and star",
-				"ar": "هلال ونجمة"
+				"en": "Crescent 1",
+				"ar": "هلال 1"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -543,8 +543,8 @@
 			"id": "mesaharati-drum",
 			"status": "offered",
 			"name": {
-				"en": "Suhoor drum",
-				"ar": "طبلة المسحراتي"
+				"en": "Night 1",
+				"ar": "ليل 1"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -597,8 +597,8 @@
 			"id": "dates-water",
 			"status": "offered",
 			"name": {
-				"en": "Dates and water",
-				"ar": "تمر وماء"
+				"en": "Iftar 1",
+				"ar": "إفطار 1"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -651,8 +651,8 @@
 			"id": "sheep-one",
 			"status": "offered",
 			"name": {
-				"en": "White sheep",
-				"ar": "خروف أبيض"
+				"en": "Sheep 3",
+				"ar": "خروف 3"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -705,8 +705,8 @@
 			"id": "sheep-flock",
 			"status": "offered",
 			"name": {
-				"en": "Three sheep",
-				"ar": "ثلاثة خراف"
+				"en": "Sheep 4",
+				"ar": "خروف 4"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -759,8 +759,8 @@
 			"id": "kaaba",
 			"status": "offered",
 			"name": {
-				"en": "The Kaaba",
-				"ar": "الكعبة المشرفة"
+				"en": "Hajj 1",
+				"ar": "حج 1"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -813,8 +813,8 @@
 			"id": "eid-sweets",
 			"status": "offered",
 			"name": {
-				"en": "Maamoul and coffee",
-				"ar": "معمول وقهوة"
+				"en": "Coffee 2",
+				"ar": "قهوة 2"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster"],
@@ -867,8 +867,8 @@
 			"id": "iftar-tray",
 			"status": "offered",
 			"name": {
-				"en": "Iftar tray",
-				"ar": "صينية الإفطار"
+				"en": "Iftar 2",
+				"ar": "إفطار 2"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -921,8 +921,8 @@
 			"id": "courtyard-moon",
 			"status": "offered",
 			"name": {
-				"en": "Moon in the fountain",
-				"ar": "هلال في النافورة"
+				"en": "Crescent 2",
+				"ar": "هلال 2"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -975,8 +975,8 @@
 			"id": "coffee-tray",
 			"status": "offered",
 			"name": {
-				"en": "Coffee tray",
-				"ar": "صينية القهوة"
+				"en": "Coffee 3",
+				"ar": "قهوة 3"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster"],
@@ -1029,8 +1029,8 @@
 			"id": "eid-envelopes",
 			"status": "offered",
 			"name": {
-				"en": "Eid envelopes",
-				"ar": "ظروف العيدية"
+				"en": "Eid 1",
+				"ar": "عيد 1"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster"],
@@ -1083,8 +1083,8 @@
 			"id": "mina-tents",
 			"status": "offered",
 			"name": {
-				"en": "Tents of Mina",
-				"ar": "خيام منى"
+				"en": "Hajj 2",
+				"ar": "حج 2"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -1137,8 +1137,8 @@
 			"id": "flock-above",
 			"status": "offered",
 			"name": {
-				"en": "Grazing flock",
-				"ar": "قطيع في المرعى"
+				"en": "Sheep 5",
+				"ar": "خروف 5"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -1191,8 +1191,8 @@
 			"id": "suhoor-lantern",
 			"status": "offered",
 			"name": {
-				"en": "Suhoor lantern",
-				"ar": "فانوس السحور"
+				"en": "Lantern 5",
+				"ar": "فانوس 5"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -1245,8 +1245,8 @@
 			"id": "mataf",
 			"status": "offered",
 			"name": {
-				"en": "Around the Kaaba",
-				"ar": "المطاف"
+				"en": "Hajj 3",
+				"ar": "حج 3"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -1299,8 +1299,8 @@
 			"id": "ramadan-night-gouache",
 			"status": "offered",
 			"name": {
-				"en": "Village night",
-				"ar": "ليل القرية"
+				"en": "Night 2",
+				"ar": "ليل 2"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster", "stationery"],
@@ -1347,8 +1347,8 @@
 			"id": "ramadan-paper-moon",
 			"status": "offered",
 			"name": {
-				"en": "Paper arch",
-				"ar": "قوس من ورق"
+				"en": "Crescent 3",
+				"ar": "هلال 3"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster", "stationery"],
@@ -1394,8 +1394,8 @@
 			"id": "great-moon",
 			"status": "offered",
 			"name": {
-				"en": "Great moon",
-				"ar": "قمر كبير"
+				"en": "Crescent 4",
+				"ar": "هلال 4"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster", "stationery"],
@@ -1449,8 +1449,8 @@
 			"id": "night-arches",
 			"status": "offered",
 			"name": {
-				"en": "Night arches",
-				"ar": "أقواس الليل"
+				"en": "Night 3",
+				"ar": "ليل 3"
 			},
 			"occasions": ["ramadan"],
 			"layouts": ["poster"],
@@ -1503,8 +1503,8 @@
 			"id": "eid-fitr-tiles-watercolour",
 			"status": "offered",
 			"name": {
-				"en": "Painted tiles",
-				"ar": "بلاط ملوّن"
+				"en": "Pattern 2",
+				"ar": "نقش 2"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster", "stationery"],
@@ -1550,8 +1550,8 @@
 			"id": "eid-fitr-morning-riso",
 			"status": "offered",
 			"name": {
-				"en": "Eid morning",
-				"ar": "صباح العيد"
+				"en": "Eid 2",
+				"ar": "عيد 2"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster", "stationery"],
@@ -1597,8 +1597,8 @@
 			"id": "blossom-sunrise",
 			"status": "offered",
 			"name": {
-				"en": "Blossom sunrise",
-				"ar": "شروق وأزهار"
+				"en": "Eid 3",
+				"ar": "عيد 3"
 			},
 			"occasions": ["eid-al-fitr"],
 			"layouts": ["poster", "stationery"],
@@ -1651,8 +1651,8 @@
 			"id": "eid-adha-desert-dawn",
 			"status": "offered",
 			"name": {
-				"en": "Desert dawn",
-				"ar": "فجر الصحراء"
+				"en": "Desert 1",
+				"ar": "صحراء 1"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster", "stationery"],
@@ -1698,8 +1698,8 @@
 			"id": "eid-adha-woven-textile",
 			"status": "offered",
 			"name": {
-				"en": "Woven wool",
-				"ar": "نسيج صوف"
+				"en": "Weave 1",
+				"ar": "نسيج 1"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster", "stationery"],
@@ -1745,8 +1745,8 @@
 			"id": "desert-dawn",
 			"status": "offered",
 			"name": {
-				"en": "Dunes at dusk",
-				"ar": "كثبان عند الغروب"
+				"en": "Desert 2",
+				"ar": "صحراء 2"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster"],
@@ -1800,8 +1800,8 @@
 			"id": "sadu-weave",
 			"status": "offered",
 			"name": {
-				"en": "Sadu weave",
-				"ar": "نقش السدو"
+				"en": "Weave 2",
+				"ar": "نسيج 2"
 			},
 			"occasions": ["eid-al-adha"],
 			"layouts": ["poster", "stationery"],
@@ -1854,8 +1854,8 @@
 			"id": "star-tiling",
 			"status": "offered",
 			"name": {
-				"en": "Star tiles",
-				"ar": "نجوم هندسية"
+				"en": "Pattern 1",
+				"ar": "نقش 1"
 			},
 			"occasions": ["ramadan", "eid-al-fitr", "eid-al-adha"],
 			"layouts": ["poster", "stationery"],

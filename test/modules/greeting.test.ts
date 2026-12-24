@@ -135,6 +135,17 @@ describe("greeting publish data", () => {
 		}
 	});
 
+	test("grounds are named by theme and number, with no name used twice", () => {
+		const { grounds } = manifest;
+		for (const { name } of grounds) {
+			expect(name.en).toMatch(/^[A-Z][a-z]+ \d+$/);
+			expect(name.ar).toMatch(/^[\u0621-\u064A]+ \d+$/);
+			expect(name.ar.split(" ")[1]).toBe(name.en.split(" ")[1]);
+		}
+		expect(new Set(grounds.map((g) => g.name.en)).size).toBe(grounds.length);
+		expect(new Set(grounds.map((g) => g.name.ar)).size).toBe(grounds.length);
+	});
+
 	test("each ready card names colours and a ground that suit it", () => {
 		const colours = new Set(manifest.colours.map((c) => c.id));
 		const grounds = new Map(manifest.grounds.map((g) => [g.id, g]));
