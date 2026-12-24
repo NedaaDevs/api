@@ -15,7 +15,7 @@ import {
 	prayerTimesCache,
 } from "@/shared/services/cache";
 
-// biome-ignore lint/complexity/noStaticOnlyClass: <explanation>
+// biome-ignore lint/complexity/noStaticOnlyClass: follows existing service pattern
 export abstract class PrayersService {
 	static getProviders(): AdapterMeta[] {
 		return listAdapters();

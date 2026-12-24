@@ -17,12 +17,12 @@ bun run dev
 
 ## Scripts
 
-| Script | Description |
-|--------|-------------|
-| `bun run dev` | Start dev server with hot reload |
-| `bun run lint` | Run linting checks |
-| `bun run lint:fix` | Fix linting issues |
-| `bun run format` | Format code |
+| Script             | Description                      |
+| ------------------ | -------------------------------- |
+| `bun run dev`      | Start dev server with hot reload |
+| `bun run lint`     | Run linting checks               |
+| `bun run lint:fix` | Fix linting issues               |
+| `bun run format`   | Format code                      |
 
 ## API Docs
 

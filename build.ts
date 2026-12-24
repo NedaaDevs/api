@@ -1,6 +1,6 @@
+import { watch } from "node:fs";
 import { spawn } from "bun";
 import { globImportPlugin } from "bun-plugin-glob-import";
-import { watch } from "fs";
 
 const isCompile = process.argv.includes("--compile");
 const isWatch = process.argv.includes("--watch");

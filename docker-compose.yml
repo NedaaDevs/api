@@ -39,6 +39,6 @@ services:
   jaeger:
     image: jaegertracing/jaeger:latest
     ports:
-      - "127.0.0.1:16686:16686"  # UI (localhost only)
-      - "4318:4318"              # OTLP HTTP (internal)
+      - "127.0.0.1:16686:16686" # UI (localhost only)
+      - "4318:4318" # OTLP HTTP (internal)
     restart: unless-stopped
