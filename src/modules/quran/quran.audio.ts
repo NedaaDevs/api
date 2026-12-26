@@ -89,7 +89,7 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				granularity: "ayah",
 				fileFormat: "mp3",
 				ayahCount: 6236,
-				published: false,
+				published: true,
 			},
 		],
 	},
@@ -137,7 +137,7 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				granularity: "ayah",
 				fileFormat: "mp3",
 				ayahCount: 6236,
-				published: false,
+				published: true,
 			},
 			{
 				id: "abdul-basit-abdul-samad-mujawwad-hafs-949",
@@ -164,6 +164,8 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				ayahCount: 6236,
 				published: true,
 			},
+			// Stays hidden: nearly the same audio as the recording above, and
+			// its timings skip words in hundreds of ayahs.
 			{
 				id: "abdur-rahman-as-sudais-recitation",
 				style: "Murattal",
@@ -187,7 +189,7 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				granularity: "ayah",
 				fileFormat: "mp3",
 				ayahCount: 6236,
-				published: false,
+				published: true,
 			},
 		],
 	},
@@ -219,7 +221,7 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				granularity: "ayah",
 				fileFormat: "mp3",
 				ayahCount: 6236,
-				published: false,
+				published: true,
 			},
 		],
 	},
@@ -235,7 +237,7 @@ const AUDIO_IDENTITY: ReciterIdentity[] = [
 				granularity: "ayah",
 				fileFormat: "mp3",
 				ayahCount: 6236,
-				published: false,
+				published: true,
 			},
 		],
 	},
