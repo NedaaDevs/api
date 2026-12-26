@@ -38,7 +38,17 @@ describe("clientAddress", () => {
 	test("ignores a forged header from a public address", () => {
 		expect(from("198.51.100.4", "203.0.113.9")).toBe("198.51.100.4");
 		expect(from("172.32.0.1", "203.0.113.9")).toBe("172.32.0.1");
-		expect(from("2001:db8::1", "203.0.113.9")).toBe("2001:db8::1");
+		expect(from("2001:db8::1", "203.0.113.9")).toBe("2001:db8:0:0::/64");
+	});
+
+	test("counts a whole IPv6 /64 as one visitor", () => {
+		const key = "2001:db8:1:2::/64";
+		expect(from("172.18.0.5", "2001:db8:1:2::1")).toBe(key);
+		expect(from("172.18.0.5", "2001:0DB8:1:2:ffff:1:2:3")).toBe(key);
+		expect(from("2001:db8:1:2:aaaa::9")).toBe(key);
+		expect(from("172.18.0.5", "2001:db8:1:3::1")).not.toBe(key);
+		expect(from("172.18.0.5", "::ffff:203.0.113.9")).toBe("203.0.113.9");
+		expect(from("172.18.0.5", "not-an-address")).toBe("not-an-address");
 	});
 
 	test("ignores the header when not behind Cloudflare", () => {
