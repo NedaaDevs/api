@@ -6,40 +6,41 @@ import type {
 	QuranContent,
 	QuranEdition,
 	QuranEngine,
+	QuranEngineData,
 	QuranManifest,
 	QuranOrnaments,
 } from "./quran.schemas";
-
-const quranBase = `${env.CDN_URL}/quran`;
 
 type EditionPublish = Pick<
 	QuranEdition,
 	"images" | "meta" | "previews" | "darkPreviews"
 >;
-const publish = publishData as {
+export type QuranPublish = {
 	editions: Record<string, EditionPublish>;
 	ornaments: QuranOrnaments;
 	content?: QuranContent;
 	engine?: QuranEngine;
+	engineData?: QuranEngineData;
 };
 
-// Merge identity with generated publish data. Editions without publish data yet
-// (uploader not run) are dropped, so the manifest only advertises live artifacts.
-const editions = EDITION_IDENTITY.flatMap((identity): QuranEdition[] => {
-	const data = publish.editions[identity.id];
-	return data ? [{ ...identity, ...data }] : [];
-});
-
-const MANIFEST: QuranManifest = {
+export const buildManifest = (publish: QuranPublish): QuranManifest => ({
 	manifestSchema: 2,
-	baseUrl: quranBase,
-	editions,
+	baseUrl: `${env.CDN_URL}/quran`,
+	// Editions without publish data yet (uploader not run) are dropped, so the
+	// manifest only advertises live artifacts.
+	editions: EDITION_IDENTITY.flatMap((identity): QuranEdition[] => {
+		const data = publish.editions[identity.id];
+		return data ? [{ ...identity, ...data }] : [];
+	}),
 	ornaments: publish.ornaments,
-	// Omitted entirely until quran.publish.json carries a content block.
+	// Each block below is omitted entirely until quran.publish.json carries it.
 	...(publish.content && { content: publish.content }),
 	...(publish.engine && { engine: publish.engine }),
+	...(publish.engineData && { engineData: publish.engineData }),
 	audio,
-};
+});
+
+const MANIFEST = buildManifest(publishData as QuranPublish);
 
 // biome-ignore lint/complexity/noStaticOnlyClass: follows existing service pattern
 export abstract class QuranService {

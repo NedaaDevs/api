@@ -119,6 +119,37 @@ const EngineSchema = t.Object({
 	}),
 });
 
+// Engine data for engine 0.13+, which refuses the ornament file in the `engine`
+// zip: pages and ornaments download apart. Released apps read `engine` only.
+const EngineAssetSchema = t.Object({
+	url: t.String(), // relative to manifest.baseUrl
+	bytes: t.Integer({ minimum: 1 }),
+	sha256: t.String({ pattern: "^[0-9a-f]{64}$" }),
+});
+const EngineDownloadSchema = t.Composite([
+	// Apps use it as a folder name, so it must be safe as one.
+	t.Object({
+		version: t.String({ pattern: "^(?!.*\\.\\.)[A-Za-z0-9][\\w.-]*$" }),
+	}),
+	EngineAssetSchema,
+]);
+const EnginePagesSchema = t.Composite([
+	EngineDownloadSchema,
+	t.Object({
+		// A JSON array of { name, bytes, sha256 }, one entry per page file in
+		// the zip. `bytes` and `sha256` describe the decoded body.
+		fileList: EngineAssetSchema,
+	}),
+]);
+// Keyed by what an app can use ("qvp1", "qvo2"). A file that apps reading a
+// key could not read, or would draw differently, goes under a new key.
+const EngineFormat = t.String({ pattern: "^[a-z][a-z0-9]*$" });
+const ONE_PER_FORMAT = { minProperties: 1, additionalProperties: false };
+const EngineDataSchema = t.Object({
+	pages: t.Record(EngineFormat, EnginePagesSchema, ONE_PER_FORMAT),
+	ornaments: t.Record(EngineFormat, EngineDownloadSchema, ONE_PER_FORMAT),
+});
+
 // Per-word timing artifact (QUL segments) for read-along word highlighting.
 // Ayah-granular recitations only — a gapless surah file has no per-ayah offsets
 // to anchor per-word segments against.
@@ -176,6 +207,8 @@ export const QuranManifestResponse = t.Object({
 	content: t.Optional(ContentSchema),
 	// Engine page data; absent until a data set is uploaded.
 	engine: t.Optional(EngineSchema),
+	// Split engine data for engine 0.13+; absent until it is published.
+	engineData: t.Optional(EngineDataSchema),
 	// Recitation audio; absent until at least one reciter is defined.
 	audio: t.Optional(AudioSchema),
 });
@@ -190,6 +223,7 @@ export type QuranOrnaments = Static<typeof OrnamentsSchema>;
 export type QuranOrnamentOption = Static<typeof OrnamentOptionSchema>;
 export type QuranContent = Static<typeof ContentSchema>;
 export type QuranEngine = Static<typeof EngineSchema>;
+export type QuranEngineData = Static<typeof EngineDataSchema>;
 export type QuranAudio = Static<typeof AudioSchema>;
 export type QuranAudioReciter = Static<typeof AudioReciterSchema>;
 export type QuranRecitation = Static<typeof RecitationSchema>;
