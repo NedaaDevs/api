@@ -11,15 +11,20 @@ import { locationsModule } from "@/modules/locations";
 import { prayerModule } from "@/modules/prayers";
 import { quranModule } from "@/modules/quran";
 import { statsModule } from "@/modules/stats";
+import { surveysModule } from "@/modules/surveys";
 import { telemetry } from "@/observability/telemetry";
 // Plugins
 import { errorHandler } from "@/shared/plugins/error-handler";
 import { securityHeaders } from "@/shared/plugins/helmet";
 import { logger } from "@/shared/plugins/logger";
-import { globalRateLimit } from "@/shared/plugins/rate-limiter";
+import {
+	bindRateLimitServer,
+	globalRateLimit,
+} from "@/shared/plugins/rate-limiter";
 import { statsCollector } from "@/shared/plugins/stats-collector";
 
 export const app = new Elysia()
+	.onStart(({ server }) => bindRateLimitServer(server))
 	.use(telemetry)
 	.use(cors())
 	.use(securityHeaders)
@@ -46,6 +51,10 @@ export const app = new Elysia()
 						name: "Quran",
 						description: "Quran mushaf manifest and assets",
 					},
+					{
+						name: "Surveys",
+						description: "In-app survey answers and declines",
+					},
 				],
 			},
 		}),
@@ -62,7 +71,8 @@ export const app = new Elysia()
 			.use(prayerModule)
 			.use(locationsModule)
 			.use(quranModule)
-			.use(statsModule),
+			.use(statsModule)
+			.use(surveysModule),
 	);
 
 export type App = typeof app;

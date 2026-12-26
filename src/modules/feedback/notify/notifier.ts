@@ -1,3 +1,8 @@
+import {
+	sendTelegramMessage,
+	type TelegramConfig,
+} from "@/shared/services/telegram";
+
 export interface ReportSummary {
 	id: string;
 	type: string;
@@ -15,12 +20,6 @@ export interface Notifier {
 	send(summary: ReportSummary): Promise<void>;
 }
 
-export interface NotifierConfig {
-	botToken: string;
-	chatId: string;
-}
-
-const TELEGRAM_API = "https://api.telegram.org";
 const MESSAGE_MAX = 500;
 
 const truncate = (value: string, max: number): string =>
@@ -46,7 +45,7 @@ const formatSummary = (s: ReportSummary): string => {
 	return lines.join("\n");
 };
 
-export const createNotifier = (cfg: NotifierConfig | null): Notifier => {
+export const createNotifier = (cfg: TelegramConfig | null): Notifier => {
 	if (!cfg) {
 		return {
 			send: (summary) => {
@@ -60,28 +59,6 @@ export const createNotifier = (cfg: NotifierConfig | null): Notifier => {
 	}
 
 	return {
-		send: async (summary) => {
-			const res = await fetch(
-				`${TELEGRAM_API}/bot${cfg.botToken}/sendMessage`,
-				{
-					method: "POST",
-					headers: { "Content-Type": "application/json" },
-					body: JSON.stringify({
-						chat_id: cfg.chatId,
-						text: formatSummary(summary),
-					}),
-				},
-			);
-			if (!res.ok) {
-				const body = await res.text().catch(() => "");
-				throw new Error(`telegram sendMessage failed: ${res.status} ${body}`);
-			}
-			const data = (await res.json()) as { ok?: boolean; description?: string };
-			if (!data.ok) {
-				throw new Error(
-					`telegram sendMessage not ok: ${data.description ?? "unknown"}`,
-				);
-			}
-		},
+		send: (summary) => sendTelegramMessage(cfg, formatSummary(summary)),
 	};
 };

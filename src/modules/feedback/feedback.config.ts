@@ -1,10 +1,10 @@
 import { env } from "@/config/env";
-import type { NotifierConfig } from "./notify/notifier";
+import type { TelegramConfig } from "@/shared/services/telegram";
 import type { StorageConfig } from "./storage/signer";
 
 export interface FeedbackConfig {
 	storage: StorageConfig | null;
-	notifier: NotifierConfig | null;
+	notifier: TelegramConfig | null;
 	redisUrl: string | null;
 }
 
@@ -22,7 +22,7 @@ export const loadFeedbackConfig = (): FeedbackConfig => {
 				}
 			: null;
 
-	const notifier: NotifierConfig | null =
+	const notifier: TelegramConfig | null =
 		env.FEEDBACK_NOTIFICATION_BOT_TOKEN && env.TELEGRAM_CHAT_ID
 			? {
 					botToken: env.FEEDBACK_NOTIFICATION_BOT_TOKEN,

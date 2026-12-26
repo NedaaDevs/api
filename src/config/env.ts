@@ -29,6 +29,10 @@ const EnvSchema = t.Object({
 	ADMIN_API_KEY: t.String({
 		description: "Secret key for admin endpoints (cache clear, etc.)",
 	}),
+	BEHIND_CLOUDFLARE: t.BooleanString({
+		default: false,
+		description: "Read visitor addresses from Cloudflare's header",
+	}),
 	OTEL_EXPORTER_OTLP_ENDPOINT: t.Optional(
 		t.String({
 			description: "OpenTelemetry OTLP exporter endpoint",
@@ -46,6 +50,9 @@ const EnvSchema = t.Object({
 	// Feedback Notification - Telegram
 	FEEDBACK_NOTIFICATION_BOT_TOKEN: t.Optional(t.String({ description: "" })),
 	TELEGRAM_CHAT_ID: t.Optional(t.String()),
+	SURVEYS_DASHBOARD_URL: t.Optional(
+		t.String({ description: "Dashboard origin, linked in survey summaries" }),
+	),
 	// Stats - public snapshot bucket (separate from nedaa-cdn; never touches audio)
 	STATS_S3_ENDPOINT: t.Optional(
 		t.String({ description: "S3 bucket for the public stats snapshot" }),

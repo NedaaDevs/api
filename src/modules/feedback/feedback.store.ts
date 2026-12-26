@@ -139,7 +139,10 @@ export const createFeedbackStore = (dbPath = SQLITE_DB_PATH) => {
 		"UPDATE reports SET submit_token_hash = $hash WHERE id = $id AND status = 'DRAFT'",
 	);
 	const getAttachmentsStmt = db.query<AttachmentRow, [string]>(
-		"SELECT * FROM attachments WHERE report_id = ? ORDER BY created_at",
+		"SELECT * FROM attachments WHERE report_id = ? ORDER BY created_at, rowid",
+	);
+	const updateAttachmentSizeStmt = db.prepare(
+		"UPDATE attachments SET size_bytes = $size WHERE id = $id",
 	);
 	const deleteDraftsStmt = db.prepare(
 		"DELETE FROM reports WHERE status = 'DRAFT' AND created_at < ?",
@@ -207,6 +210,9 @@ export const createFeedbackStore = (dbPath = SQLITE_DB_PATH) => {
 		},
 		getAttachments(reportId: string): AttachmentRow[] {
 			return getAttachmentsStmt.all(reportId);
+		},
+		updateAttachmentSize(id: string, size: number): void {
+			updateAttachmentSizeStmt.run({ $id: id, $size: size });
 		},
 		cleanup(): void {
 			const nowSec = Math.floor(Date.now() / 1000);

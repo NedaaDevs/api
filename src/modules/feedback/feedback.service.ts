@@ -72,12 +72,18 @@ export const createFeedbackService = ({
 	queue,
 }: ServiceDeps) => {
 	const presignAll = (
-		attachments: { id: string; mime: string; s3_key: string }[],
+		attachments: {
+			id: string;
+			mime: string;
+			size_bytes: number;
+			s3_key: string;
+		}[],
 	) =>
 		attachments.map((a) => {
 			const { url, headers } = signer.presignPut({
 				key: a.s3_key,
 				contentType: a.mime,
+				contentLength: a.size_bytes,
 			});
 			return { attachmentId: a.id, url, headers };
 		});
@@ -85,7 +91,11 @@ export const createFeedbackService = ({
 	// Idempotent re-POST: refresh the token + URLs for a still-DRAFT report.
 	// A report that is already SUBMITTED has no draft to reissue — reject it
 	// rather than hand back a token whose hash was never stored.
-	const reissueDraft = (existing: ReportRow, submitToken: string) => {
+	const reissueDraft = (
+		existing: ReportRow,
+		submitToken: string,
+		sent: CreateReport["attachments"] = [],
+	) => {
 		if (existing.status === STATUS.SUBMITTED) {
 			throw new AppError(
 				"feedback report already submitted",
@@ -94,11 +104,18 @@ export const createFeedbackService = ({
 			);
 		}
 		store.updateSubmitTokenHash(existing.id, hashToken(submitToken));
+		// A retry may carry a rebuilt log; the signed size has to match it.
+		const attachments = store.getAttachments(existing.id).map((a, i) => {
+			const next = sent[i];
+			if (next?.kind !== a.kind || next.mime !== a.mime) return a;
+			store.updateAttachmentSize(a.id, next.bytes);
+			return { ...a, size_bytes: next.bytes };
+		});
 		return {
 			id: existing.id,
 			submitToken,
 			tier: existing.tier as Tier,
-			uploads: presignAll(store.getAttachments(existing.id)),
+			uploads: presignAll(attachments),
 		};
 	};
 
@@ -118,7 +135,7 @@ export const createFeedbackService = ({
 		const submitToken = genToken();
 
 		const existing = store.findByClientKey(body.clientKey);
-		if (existing) return reissueDraft(existing, submitToken);
+		if (existing) return reissueDraft(existing, submitToken, attachments);
 
 		const id = randomUUID();
 		const inserted = store.insertDraft({
@@ -138,7 +155,7 @@ export const createFeedbackService = ({
 		// instead of orphaning attachments against a non-persisted id.
 		if (!inserted) {
 			const raced = store.findByClientKey(body.clientKey);
-			if (raced) return reissueDraft(raced, submitToken);
+			if (raced) return reissueDraft(raced, submitToken, attachments);
 			throw new AppError(
 				"feedback draft conflict",
 				409,
@@ -166,6 +183,7 @@ export const createFeedbackService = ({
 				attachmentRows.map((a) => ({
 					id: a.id,
 					mime: a.mime,
+					size_bytes: a.sizeBytes,
 					s3_key: a.s3Key,
 				})),
 			),

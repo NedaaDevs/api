@@ -2,15 +2,19 @@ import { beforeEach, describe, expect, test } from "bun:test";
 import { createFeedbackService } from "@/modules/feedback/feedback.service";
 import { createFeedbackStore } from "@/modules/feedback/feedback.store";
 import type { FeedbackQueue } from "@/modules/feedback/queue/queue";
-import type { StorageSigner } from "@/modules/feedback/storage/signer";
+import {
+	createStorageSigner,
+	type StorageSigner,
+	signHeaders,
+} from "@/modules/feedback/storage/signer";
 import { AppError, CODES } from "@/shared/errors";
 
 const makeSigner = (configured = true): StorageSigner => ({
 	isConfigured: () => configured,
 	buildKey: (reportId, attachmentId, mime) =>
 		`reports/${reportId}/${attachmentId}.${mime.split("/")[1]}`,
-	presignPut: ({ key, contentType }) => ({
-		url: `https://fake.example/${key}`,
+	presignPut: ({ key, contentType, contentLength }) => ({
+		url: `https://fake.example/${key}?size=${contentLength}`,
 		headers: { "Content-Type": contentType },
 	}),
 });
@@ -103,6 +107,20 @@ describe("feedback createDraft", () => {
 		expect(second.submitToken).not.toBe(first.submitToken);
 	});
 
+	test("a retry signs the size it sends, not the first one", () => {
+		const { service, store } = makeService();
+		const b = body();
+		const logs = (bytes: number) => ({
+			...b,
+			attachments: [{ kind: "logs" as const, mime: "text/plain", bytes }],
+		});
+		const first = service.createDraft(logs(512));
+		const second = service.createDraft(logs(700));
+		expect(first.uploads[0].url).toEndWith("?size=512");
+		expect(second.uploads[0].url).toEndWith("?size=700");
+		expect(store.getAttachments(first.id)[0].size_bytes).toBe(700);
+	});
+
 	test("rejects video on the basic tier (403)", () => {
 		const { service } = makeService();
 		const err = catchAppError(() =>
@@ -159,6 +177,40 @@ describe("feedback createDraft", () => {
 		const err = catchAppError(() => service.createDraft(b));
 		expect(err.statusCode).toBe(409);
 		expect(err.code).toBe(CODES.ALREADY_SUBMITTED);
+	});
+});
+
+describe("upload links", () => {
+	const cfg = {
+		endpoint: "https://acc.r2.cloudflarestorage.com",
+		accessKeyId: "AK",
+		secretAccessKey: "SK",
+		bucket: "b",
+	};
+	const params = (url: string) =>
+		Object.fromEntries(new URL(url).searchParams.entries());
+
+	test("our signature matches Bun's for the same request", () => {
+		const bun = new Bun.S3Client(cfg).presign("reports/a b/c.txt", {
+			method: "PUT",
+			expiresIn: 900,
+			type: "text/plain",
+		});
+		expect(params(signHeaders(bun, "SK", {}))).toEqual(params(bun));
+	});
+
+	test("the size is part of the signature", () => {
+		const signer = createStorageSigner(cfg);
+		const link = (contentLength: number) =>
+			params(
+				signer.presignPut({
+					key: "reports/r/a.txt",
+					contentType: "text/plain",
+					contentLength,
+				}).url,
+			);
+		expect(link(10)["X-Amz-SignedHeaders"]).toBe("content-length;host");
+		expect(link(10)["X-Amz-Signature"]).not.toBe(link(11)["X-Amz-Signature"]);
 	});
 });
 

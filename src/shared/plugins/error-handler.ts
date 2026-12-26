@@ -19,6 +19,15 @@ export const errorHandler = new Elysia({
 		return;
 	}
 
+	// Malformed JSON. Not logged: the parser's message quotes the body.
+	if (code === "PARSE") {
+		set.status = 400;
+		return {
+			error: "Malformed request body",
+			code: CODES.VALIDATION_ERROR,
+		};
+	}
+
 	// AppError
 	if (error instanceof AppError) {
 		set.status = error.statusCode;
