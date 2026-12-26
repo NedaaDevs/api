@@ -12916,5 +12916,28 @@
 				}
 			]
 		}
+	},
+	"engineData": {
+		"pages": {
+			"qvp1": {
+				"version": "v0.8.0",
+				"url": "engine/v0.8.0/pages.zip",
+				"bytes": 50536581,
+				"sha256": "6511e1b9158280d8c9ff0beae09b6d178505555868f964fc7c79024aaa74e524",
+				"fileList": {
+					"url": "engine/v0.8.0/pages.files.json",
+					"bytes": 273226,
+					"sha256": "60d241e16e0d0af6efa93a6269e7873fe9f798bb218608988cd2e5045ca86e60"
+				}
+			}
+		},
+		"ornaments": {
+			"qvo2": {
+				"version": "v0.9.0",
+				"url": "engine/v0.9.0/ornaments.qvo",
+				"bytes": 2612177,
+				"sha256": "b6083854e5236896980c71c8213ef026835734b837072f08e42b1451ec87ac3e"
+			}
+		}
 	}
 }
