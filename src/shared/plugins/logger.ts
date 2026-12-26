@@ -1,9 +1,31 @@
 import { pino, logger as pinoLogger } from "@bogeychan/elysia-logger";
-import { Elysia } from "elysia";
+import { Elysia, ParseError, ValidationError } from "elysia";
 
 import { env } from "@/config/env";
+import { AppError } from "@/shared/errors";
 
 const isDev = env.NODE_ENV === "development";
+
+// The caller's mistake, not ours. A response that fails its own schema is ours.
+const isRefusedRequest = (error: unknown): boolean => {
+	if (error instanceof AppError) return error.statusCode < 500;
+	if (error instanceof ValidationError) return error.type !== "response";
+	return error instanceof ParseError;
+};
+
+export const logHooks: pino.LoggerOptions["hooks"] = {
+	logMethod(args, method, level) {
+		const [context] = args as unknown[];
+		const refused =
+			level === pino.levels.values.error &&
+			typeof context === "object" &&
+			context !== null &&
+			"error" in context &&
+			isRefusedRequest(context.error);
+		if (refused) this.warn(...args);
+		else method.apply(this, args);
+	},
+};
 
 const devTrace = new Elysia({
 	name: "devTrace",
@@ -50,6 +72,7 @@ export const logger = new Elysia({
 						stream: pino.multistream([{ stream: process.stdout }]),
 					}),
 			autoLogging: true,
+			hooks: logHooks,
 		}),
 	)
 	.use(isDev ? devTrace : (app) => app);
